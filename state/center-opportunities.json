@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-28T00:04:59.225551+00:00",
+  "checked_at_utc": "2026-11-28T22:30:54.187793+00:00",
   "source_host": "apps.land.gov.il",
   "status": "ok",
   "tenders": {
@@ -37,10 +37,10 @@
         "Uchlusiyot": [],
         "KhalYaadRashi": 1,
         "StatusMichraz": 1,
-        "StatusMichrazMurchav": 1,
+        "StatusMichrazMurchav": 2,
         "ReadyForHagasha": null,
         "HagashaMekuvenet": true,
-        "official_message": "המכרז טרם נפתח להגשת הצעות",
+        "official_message": "המכרז טרם נפתח להגשת הצעות,עדיין לא פורסמה חוברת למכרז",
         "submission_state": "not_open_according_to_official_message",
         "documents": [
           {
@@ -134,10 +134,10 @@
         ],
         "KhalYaadRashi": 1,
         "StatusMichraz": 1,
-        "StatusMichrazMurchav": 1,
+        "StatusMichrazMurchav": 2,
         "ReadyForHagasha": null,
         "HagashaMekuvenet": true,
-        "official_message": "המכרז טרם נפתח להגשת הצעות",
+        "official_message": "המכרז טרם נפתח להגשת הצעות,עדיין לא פורסמה חוברת למכרז",
         "submission_state": "not_open_according_to_official_message",
         "documents": [
           {
@@ -714,10 +714,10 @@
         ],
         "KhalYaadRashi": 1,
         "StatusMichraz": 1,
-        "StatusMichrazMurchav": 1,
+        "StatusMichrazMurchav": 2,
         "ReadyForHagasha": null,
         "HagashaMekuvenet": true,
-        "official_message": "המכרז טרם נפתח להגשת הצעות",
+        "official_message": "המכרז טרם נפתח להגשת הצעות,עדיין לא פורסמה חוברת למכרז",
         "submission_state": "not_open_according_to_official_message",
         "documents": [
           {
