@@ -1,11 +1,21 @@
 {
-  "checked_at_utc": "2026-11-28T22:18:04.221926+00:00",
+  "checked_at_utc": "2026-11-29T22:18:22.048521+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "פרסומים בז'ורנלים מקצועיים",
+      "official_url": "https://www.gov.il/he/departments/publications/reports/adi-professional-journals-publications",
+      "verified_original_document": false
+    },
+    {
+      "title": "תוכנית מיטות לשנים 2028-2023",
+      "official_url": "https://www.gov.il/he/departments/publications/reports/bed-plan-2023-2028",
+      "verified_original_document": false
+    },
     {
       "title": "תחלואת מעיים זיהומית, לשבוע שמסתיים ב-14/11/2026",
       "official_url": "https://www.gov.il/he/departments/publications/reports/maiim-14112026",
@@ -54,16 +64,6 @@
     {
       "title": "סטודנט/ית בריאות הנפש",
       "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs----81082142",
-      "verified_original_document": false
-    },
-    {
-      "title": "שיפוץ והתאמה לסיעוד מורכב, מבנה 108 - שמואל הרופא",
-      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/ma07-2026",
-      "verified_original_document": false
-    },
-    {
-      "title": "מידעון המערך לבטיחות הטיפול - נובמבר 2026",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/patient-safety-division-newsletter-november-2026",
       "verified_original_document": false
     }
   ],
