@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-29T22:18:20.994875+00:00",
+  "checked_at_utc": "2026-12-01T06:10:10.294427+00:00",
   "feeds": {
     "moh_publications": {
       "url": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
@@ -19,7 +19,13 @@
         "id": "d3c80c46-9d99-41a9-8b62-50b590011a60",
         "name": "goverment-domesticdebt",
         "title": "נתוני החוב הממשלתי המקומי",
-        "modified": "2026-11-29T05:00:50.848649"
+        "modified": "2026-12-01T05:00:48.968552"
+      },
+      {
+        "id": "81f981ad-bba3-4d99-ada4-a7a1c2a38eb0",
+        "name": "aluyot-pituach",
+        "title": "עלויות פיתוח בבניה העירונית",
+        "modified": "2026-12-01T01:05:17.914711"
       },
       {
         "id": "f4a5cdab-82b2-48ad-9d95-424a035cfed8",
@@ -32,12 +38,6 @@
         "name": "ogdan-education",
         "title": "אוגדן השכלות  - לצורך בדיקת תנאי סף השכלה במכרזי כ\"א בשירות המדינה",
         "modified": "2026-11-09T12:09:48.989268"
-      },
-      {
-        "id": "81f981ad-bba3-4d99-ada4-a7a1c2a38eb0",
-        "name": "aluyot-pituach",
-        "title": "עלויות פיתוח בבניה העירונית",
-        "modified": "2026-08-01T00:05:17.480827"
       },
       {
         "id": "5c02b77d-9295-4d4d-91c8-7e06e18e1a5d",

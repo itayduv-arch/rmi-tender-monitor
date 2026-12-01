@@ -1,11 +1,26 @@
 {
-  "checked_at_utc": "2026-11-29T22:18:22.048521+00:00",
+  "checked_at_utc": "2026-12-01T06:10:10.751072+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "HIV/איידס בישראל: דו\"ח אפידמיולוגי תקופתי 1981 - 2024",
+      "official_url": "https://www.gov.il/he/departments/publications/reports/aids-periodicreport2025",
+      "verified_original_document": false
+    },
+    {
+      "title": "HIV/איידס בישראל: דו\"ח אפידמיולוגי תקופתי 1981 - 2025",
+      "official_url": "https://www.gov.il/he/departments/publications/reports/aids-periodicreport2026",
+      "verified_original_document": false
+    },
+    {
+      "title": "להקמת והפעלת חדרים אקוטיים",
+      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/m42-2026",
+      "verified_original_document": false
+    },
     {
       "title": "פרסומים בז'ורנלים מקצועיים",
       "official_url": "https://www.gov.il/he/departments/publications/reports/adi-professional-journals-publications",
@@ -49,21 +64,6 @@
     {
       "title": "דרוש/ה סטודנט/ית (רכש)- מכרז קיבוצי ל 3 משרות",
       "official_url": "https://www.gov.il/he/departments/publications/drushim/job-----81158044---81123581---81060960",
-      "verified_original_document": false
-    },
-    {
-      "title": "למשרד הבריאות דרושים - מעריך/ה טכנולוגיות רפואיות (אחיות/פארארפואיים/רוקחים/מח\"ר/ב13-ב15/א5ים-א6ים/א1-א3 / 41-39) למשרה זמנית מילוי מקום עד שנה",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/job------81010202",
-      "verified_original_document": false
-    },
-    {
-      "title": "למשרד הבריאות דרושים עובד/ת מעבדה / עובד/ת מעבדה מתקדמ/ת (ביוכימאי-מיקרובי/הנדסאים/מהנדסים/ ה-א2/ 38-40) למשרה זמנית מילוי מקום עד שנה",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/job------81006491",
-      "verified_original_document": false
-    },
-    {
-      "title": "סטודנט/ית בריאות הנפש",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs----81082142",
       "verified_original_document": false
     }
   ],
