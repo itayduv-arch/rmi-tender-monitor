@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-01T06:07:23.689705+00:00",
+  "checked_at_utc": "2026-12-02T13:17:27.001076+00:00",
   "source": "official Ministry of Health registries API and official 2025 report",
   "api_url": "https://registries.health.gov.il/api/Institutions/GetInstitutions",
   "report_url": "https://www.gov.il/BlobFolder/reports/licensed-inpatient-hospital-beds-dec-2025/he/files_publications_units_info_beds2025_dec2025.pdf",
@@ -268,6 +268,18 @@
   "api_records_from_current_report_at_least_one": true,
   "current_facilities_date_status_mismatch": [
     {
+      "code": "53740",
+      "name": "ד\"ר לוינגר מרכזים רפואיים רמת החייל (לשעבר עתידים)",
+      "endDate": "2026-12-01T00:00:00",
+      "status": "בתוקף"
+    },
+    {
+      "code": "53754",
+      "name": "חדר ניתוח יום הברזל",
+      "endDate": "2026-12-01T00:00:00",
+      "status": "בתוקף"
+    },
+    {
       "code": "53743",
       "name": "חדר ניתוח פולג בע\"מ",
       "endDate": "2026-11-01T00:00:00",
@@ -277,6 +289,18 @@
       "code": "53747",
       "name": "טי.אל.וי מדיקל סנטר TLV",
       "endDate": "2026-11-01T00:00:00",
+      "status": "בתוקף"
+    },
+    {
+      "code": "53708",
+      "name": "מדילי בע\"מ",
+      "endDate": "2026-12-01T00:00:00",
+      "status": "בתוקף"
+    },
+    {
+      "code": "53726",
+      "name": "מרכז רפואי רמת אביב",
+      "endDate": "2026-12-01T00:00:00",
       "status": "בתוקף"
     },
     {

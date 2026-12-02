@@ -1,11 +1,21 @@
 {
-  "checked_at_utc": "2026-12-01T06:10:10.751072+00:00",
+  "checked_at_utc": "2026-12-02T13:19:07.324348+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "לביצוע סקרי בריאות וסקרי תזונה בעבור המרכז הלאומי לבקרת מחלות (מלבם)",
+      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/m69-2026",
+      "verified_original_document": false
+    },
+    {
+      "title": "רישום מחלות תעסוקתיות בישראל 2025",
+      "official_url": "https://www.gov.il/he/departments/publications/reports/occupationaldiseases2025",
+      "verified_original_document": false
+    },
     {
       "title": "HIV/איידס בישראל: דו\"ח אפידמיולוגי תקופתי 1981 - 2024",
       "official_url": "https://www.gov.il/he/departments/publications/reports/aids-periodicreport2025",
@@ -54,16 +64,6 @@
     {
       "title": "למשרד הבריאות דרושים רכז/ת לשכה בכיר/ה א' – (מינהלי 17-15) למשרה זמנית מילוי מקום עד שנה",
       "official_url": "https://www.gov.il/he/departments/publications/drushim/job---81085920",
-      "verified_original_document": false
-    },
-    {
-      "title": "דוח ניטור מחוללי תחלואה נשימתית לשבוע 46 שהסתיים בתאריך 21.11.2026",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/flu-21112026",
-      "verified_original_document": false
-    },
-    {
-      "title": "דרוש/ה סטודנט/ית (רכש)- מכרז קיבוצי ל 3 משרות",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/job-----81158044---81123581---81060960",
       "verified_original_document": false
     }
   ],
