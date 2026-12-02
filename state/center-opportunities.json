@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-01T06:55:10.343847+00:00",
+  "checked_at_utc": "2026-12-02T13:55:43.165308+00:00",
   "source_host": "apps.land.gov.il",
   "status": "ok",
   "tenders": {
@@ -262,8 +262,8 @@
         "MichrazID": 20260188,
         "MichrazName": "188/2026",
         "PirsumDate": "2026-08-25T00:00:00+03:00",
-        "PtichaDate": "2026-10-05T00:00:00+03:00",
-        "SgiraDate": "2026-12-07T12:00:00+02:00",
+        "PtichaDate": "2027-01-11T00:00:00+02:00",
+        "SgiraDate": "2027-03-15T12:00:00+02:00",
         "KodYeshuv": 182,
         "Shchuna": "הנוטר",
         "KodYeudMichraz": 1,
@@ -273,14 +273,23 @@
         "Uchlusiyot": [],
         "KhalYaadRashi": 1,
         "StatusMichraz": 1,
-        "StatusMichrazMurchav": 2,
+        "StatusMichrazMurchav": 1,
         "ReadyForHagasha": null,
         "HagashaMekuvenet": true,
-        "official_message": "המכרז טרם נפתח להגשת הצעות,עדיין לא פורסמה חוברת למכרז",
+        "official_message": "המכרז טרם נפתח להגשת הצעות",
         "submission_state": "not_open_according_to_official_message",
         "documents": [
           {
-            "RowID": 132880,
+            "RowID": 139819,
+            "DocName": "פרסום דחיית מועדים.pdf",
+            "Teur": "פרסום דחיית מועדים",
+            "UpdateDate": "2026-12-01T00:00:00+02:00",
+            "PirsumType": 3,
+            "MahutMismachID": 0,
+            "FileType": "application/pdf"
+          },
+          {
+            "RowID": 139820,
             "DocName": "פרסום ראשון.pdf",
             "Teur": "פרסום ראשון",
             "UpdateDate": "2026-08-25T00:00:00+03:00",
@@ -289,15 +298,15 @@
             "FileType": "application/pdf"
           }
         ],
-        "document_count": 1,
+        "document_count": 2,
         "MichrazFullDocument": {
           "MichrazID": 20260188,
-          "Size": 148602,
+          "Size": 253485,
           "FileType": "application/pdf",
           "RowID": -1,
           "Teur": "מסמך הפרסום המלא",
           "DocName": "מסמך הפרסום המלא.pdf",
-          "UpdateDate": "2026-08-26T10:59:18.883+03:00",
+          "UpdateDate": "2026-12-01T13:30:08.24+02:00",
           "Url": null,
           "MahutMismachID": 0,
           "PirsumType": 2
