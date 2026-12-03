@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "checked_at_utc": "2026-12-02T13:54:37.949776+00:00",
+  "checked_at_utc": "2026-12-03T18:11:23.212852+00:00",
   "source_host": "apps.land.gov.il",
   "api_base": "https://apps.land.gov.il/MichrazimSite/api/",
   "status": "ok",
@@ -172,7 +172,7 @@
       "pdf_count_expected": 7,
       "pdf_count_verified": 7,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-02T13:57:26.749365+00:00",
+      "browser_checked_at_utc": "2026-12-03T18:14:43.911828+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -381,7 +381,7 @@
       "pdf_count_expected": 9,
       "pdf_count_verified": 9,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-02T13:57:26.749365+00:00",
+      "browser_checked_at_utc": "2026-12-03T18:14:43.911828+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -591,7 +591,7 @@
       "pdf_count_expected": 9,
       "pdf_count_verified": 9,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-02T13:57:26.749365+00:00",
+      "browser_checked_at_utc": "2026-12-03T18:14:43.911828+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -707,7 +707,7 @@
       "pdf_count_expected": 4,
       "pdf_count_verified": 4,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-02T13:57:26.749365+00:00",
+      "browser_checked_at_utc": "2026-12-03T18:14:43.911828+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
