@@ -1,11 +1,31 @@
 {
-  "checked_at_utc": "2026-12-02T13:19:07.324348+00:00",
+  "checked_at_utc": "2026-12-03T17:33:01.925939+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "ללשכת הבריאות המחוזית ירושלים דרוש/ה סטודנט/ית נכסים ולוגיסטיקה (סטודנטים שנא-תואר שני)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81125968",
+      "verified_original_document": false
+    },
+    {
+      "title": "מכרז פומבי לא מקוון - למשרת אחראי/ת תחנה אא' (הדס ביתר עילית) בלשכת הבריאות ירושלים (אחיות ד13-ד14)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81013390",
+      "verified_original_document": false
+    },
+    {
+      "title": "מכרז פומבי למשרת אחראי/ת תחנה א' (מבשרת) בלשכת הבריאות ירושלים (אחיות ב12-ב13)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---80023760",
+      "verified_original_document": false
+    },
+    {
+      "title": "דוח ניטור מחוללי תחלואה נשימתית לשבוע 47 שהסתיים בתאריך 28.11.2026",
+      "official_url": "https://www.gov.il/he/departments/publications/reports/flu-28112026",
+      "verified_original_document": false
+    },
     {
       "title": "לביצוע סקרי בריאות וסקרי תזונה בעבור המרכז הלאומי לבקרת מחלות (מלבם)",
       "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/m69-2026",
@@ -44,26 +64,6 @@
     {
       "title": "תחלואת מעיים זיהומית, לשבוע שמסתיים ב-14/11/2026",
       "official_url": "https://www.gov.il/he/departments/publications/reports/maiim-14112026",
-      "verified_original_document": false
-    },
-    {
-      "title": "עו\"ס מרכז/ת אחראי/ת מחלות ממושכות (ניהול 3א-ניהול 3ו)-לתקופה זמנית עד שנה",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-80024486",
-      "verified_original_document": false
-    },
-    {
-      "title": "סרטן השד: דוח בקרת איכות על התוכנית הלאומית לגילוי סרטן השד, 2024-2016",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/breast-cancer-2016-2024",
-      "verified_original_document": false
-    },
-    {
-      "title": "אזרח/ית ותיק/ה (בריאות הסביבה)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/job------81137093",
-      "verified_original_document": false
-    },
-    {
-      "title": "למשרד הבריאות דרושים רכז/ת לשכה בכיר/ה א' – (מינהלי 17-15) למשרה זמנית מילוי מקום עד שנה",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/job---81085920",
       "verified_original_document": false
     }
   ],
