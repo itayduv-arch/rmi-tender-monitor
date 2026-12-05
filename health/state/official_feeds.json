@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-04T22:46:13.334758+00:00",
+  "checked_at_utc": "2026-12-05T22:30:57.667773+00:00",
   "feeds": {
     "moh_publications": {
       "url": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
@@ -19,7 +19,7 @@
         "id": "d3c80c46-9d99-41a9-8b62-50b590011a60",
         "name": "goverment-domesticdebt",
         "title": "נתוני החוב הממשלתי המקומי",
-        "modified": "2026-12-04T05:00:52.883632"
+        "modified": "2026-12-05T05:00:58.245656"
       },
       {
         "id": "7e492810-88cc-4538-bb17-42cc4a7be9d3",
