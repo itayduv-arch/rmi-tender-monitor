@@ -1,11 +1,21 @@
 {
-  "checked_at_utc": "2026-12-05T22:30:59.528908+00:00",
+  "checked_at_utc": "2026-12-06T22:31:28.681925+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "נוהל שינוי שליטה – בתי חולים - להערות הציבור",
+      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/cfb-27122026",
+      "verified_original_document": false
+    },
+    {
+      "title": "קול קורא של משרד הבריאות לגיוס מטפלים בבתי אבות בעקבות מלחמת חרבות הברזל",
+      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/retirement-home-recruitment",
+      "verified_original_document": false
+    },
     {
       "title": "ללשכת הבריאות המחוזית ירושלים דרוש/ה סטודנט/ית נכסים ולוגיסטיקה (סטודנטים שנא-תואר שני)",
       "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81125968",
@@ -54,16 +64,6 @@
     {
       "title": "פרסומים בז'ורנלים מקצועיים",
       "official_url": "https://www.gov.il/he/departments/publications/reports/adi-professional-journals-publications",
-      "verified_original_document": false
-    },
-    {
-      "title": "תוכנית מיטות לשנים 2028-2023",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/bed-plan-2023-2028",
-      "verified_original_document": false
-    },
-    {
-      "title": "תחלואת מעיים זיהומית, לשבוע שמסתיים ב-14/11/2026",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/maiim-14112026",
       "verified_original_document": false
     }
   ],

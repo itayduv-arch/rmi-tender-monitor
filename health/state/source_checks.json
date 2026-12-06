@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T22:29:19.773866+00:00",
+  "checked_at_utc": "2026-12-06T22:29:45.647638+00:00",
   "classification": "access-and-evidence-diagnostics-not-current-licence-proof",
   "direct_official_documents": {
     "projects_procedure_2025": {
@@ -225,7 +225,7 @@
   },
   "mr_portal": {
     "listing_http_status": 200,
-    "listing_title": "תוצאות חיפוש | נמצאו 22408 תוצאות עבור ערך במכרזים",
+    "listing_title": "תוצאות חיפוש | נמצאו 22412 תוצאות עבור ערך במכרזים",
     "searches": [
       {
         "term": "כירורגיה בינונית",
@@ -608,6 +608,10 @@
             "url": "https://mr.gov.il/ilgstorefront/he/p/617634"
           },
           {
+            "text": "הכנה תכנית אדריכלית, פיקוח עליון עד קבלת אישור איכלוס לתוספת של אגף כיתות לבית ספר שבכפר הנוער כדורי",
+            "url": "https://mr.gov.il/ilgstorefront/he/p/4000624164"
+          },
+          {
             "text": "מכרז אתגר - פלטפורמה דיגיטלית מבוססת בינה מלאכותית להקמה, הסדרה ופיתוח של עסקים קטנים",
             "url": "https://mr.gov.il/ilgstorefront/he/p/4000624828"
           },
@@ -622,10 +626,6 @@
           {
             "text": "למתן שירותי ייעוץ בנושא מדידת מים ואישור דגם למדי מים לשימוש חוקי בישראל עבור רשות המים",
             "url": "https://mr.gov.il/ilgstorefront/he/p/4000623343"
-          },
-          {
-            "text": "הכנה תכנית אדריכלית, פיקוח עליון עד קבלת אישור איכלוס לתוספת של אגף כיתות לבית ספר שבכפר הנוער כדורי",
-            "url": "https://mr.gov.il/ilgstorefront/he/p/4000624164"
           },
           {
             "text": "לרכישה, הקמה ותחזוקה של מדי גשם משדרים עבור רשות המים",
@@ -768,7 +768,7 @@
     "Historical inspections do not confirm current general-anaesthesia activity or authorisation."
   ],
   "registry_api_complete": true,
-  "registry_snapshot_at_utc": "2026-12-05T22:29:14.069326+00:00",
+  "registry_snapshot_at_utc": "2026-12-06T22:29:36.803694+00:00",
   "report2025_available": true,
   "registry_snapshot_recent_48h": true
 }
