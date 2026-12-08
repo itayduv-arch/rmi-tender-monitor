@@ -1,11 +1,61 @@
 {
-  "checked_at_utc": "2026-12-06T22:31:28.681925+00:00",
+  "checked_at_utc": "2026-12-08T04:40:55.873934+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "סטודנט/ית(קנביס רפואי)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/job----81107325",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית (רכש מחשוב) - קיבוצי ל 2 משרות",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs----81077371---81077372",
+      "verified_original_document": false
+    },
+    {
+      "title": "דרוש/ה סטודנט/ית למכרז קיבוצי 3 משרות (אגף רגולציה כלכלית)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81092155---81091935---81082101",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית (נציבות קבילות הציבור)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-81124900",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית (לשכת מנכ\"ל )",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs----81082150",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית (לשכת משנה למנכ\"ל)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/job------81116527",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית (תכנון תקצוב ותמחור)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-----81063804",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית רוקחות/מדעי החיים/ביואימפורמטיקה",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/job----81075069",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית (פסיכולוגיה)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-------81028740",
+      "verified_original_document": false
+    },
+    {
+      "title": "רשימת הדגים המאושרים ליבוא לישראל",
+      "official_url": "https://www.gov.il/he/departments/publications/reports/fcs-fishlist",
+      "verified_original_document": false
+    },
     {
       "title": "נוהל שינוי שליטה – בתי חולים - להערות הציבור",
       "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/cfb-27122026",
@@ -14,56 +64,6 @@
     {
       "title": "קול קורא של משרד הבריאות לגיוס מטפלים בבתי אבות בעקבות מלחמת חרבות הברזל",
       "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/retirement-home-recruitment",
-      "verified_original_document": false
-    },
-    {
-      "title": "ללשכת הבריאות המחוזית ירושלים דרוש/ה סטודנט/ית נכסים ולוגיסטיקה (סטודנטים שנא-תואר שני)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81125968",
-      "verified_original_document": false
-    },
-    {
-      "title": "מכרז פומבי לא מקוון - למשרת אחראי/ת תחנה אא' (הדס ביתר עילית) בלשכת הבריאות ירושלים (אחיות ד13-ד14)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81013390",
-      "verified_original_document": false
-    },
-    {
-      "title": "מכרז פומבי למשרת אחראי/ת תחנה א' (מבשרת) בלשכת הבריאות ירושלים (אחיות ב12-ב13)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---80023760",
-      "verified_original_document": false
-    },
-    {
-      "title": "דוח ניטור מחוללי תחלואה נשימתית לשבוע 47 שהסתיים בתאריך 28.11.2026",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/flu-28112026",
-      "verified_original_document": false
-    },
-    {
-      "title": "לביצוע סקרי בריאות וסקרי תזונה בעבור המרכז הלאומי לבקרת מחלות (מלבם)",
-      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/m69-2026",
-      "verified_original_document": false
-    },
-    {
-      "title": "רישום מחלות תעסוקתיות בישראל 2025",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/occupationaldiseases2025",
-      "verified_original_document": false
-    },
-    {
-      "title": "HIV/איידס בישראל: דו\"ח אפידמיולוגי תקופתי 1981 - 2024",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/aids-periodicreport2025",
-      "verified_original_document": false
-    },
-    {
-      "title": "HIV/איידס בישראל: דו\"ח אפידמיולוגי תקופתי 1981 - 2025",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/aids-periodicreport2026",
-      "verified_original_document": false
-    },
-    {
-      "title": "להקמת והפעלת חדרים אקוטיים",
-      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/m42-2026",
-      "verified_original_document": false
-    },
-    {
-      "title": "פרסומים בז'ורנלים מקצועיים",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/adi-professional-journals-publications",
       "verified_original_document": false
     }
   ],
