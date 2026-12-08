@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-06T22:48:59.870900+00:00",
+  "checked_at_utc": "2026-12-08T05:04:24.700226+00:00",
   "source_host": "apps.land.gov.il",
   "status": "ok",
   "tenders": {
@@ -1072,18 +1072,18 @@
       "official_url": "https://apps.land.gov.il/MichrazimSite/#/michraz/20260099",
       "official_detail_confirmed": true,
       "search_index_fields": {
-        "MichrazID": null,
-        "MichrazName": null,
-        "KodYeshuv": null,
-        "Shchuna": null,
-        "KodYeudMichraz": null,
-        "PirsumDate": null,
-        "PtichaDate": null,
-        "SgiraDate": null,
-        "PublishedChoveret": null,
-        "YechidotDiur": null,
+        "MichrazID": 20260099,
+        "MichrazName": "99/2026",
+        "KodYeshuv": 2045,
+        "Shchuna": "נחלה",
+        "KodYeudMichraz": 1,
+        "PirsumDate": "2026-04-30T00:00:00+03:00",
+        "PtichaDate": "2026-10-04T00:00:00+03:00",
+        "SgiraDate": "2026-12-07T12:00:00+02:00",
+        "PublishedChoveret": true,
+        "YechidotDiur": 4,
         "Mismach": null,
-        "StatusMichraz": null,
+        "StatusMichraz": 3,
         "StatusMichrazMurchav": null
       },
       "details": {
@@ -1105,11 +1105,11 @@
         ],
         "KhalYaadRashi": 1,
         "StatusMichraz": 1,
-        "StatusMichrazMurchav": 2,
+        "StatusMichrazMurchav": 3,
         "ReadyForHagasha": true,
         "HagashaMekuvenet": true,
-        "official_message": "תקין",
-        "submission_state": "likely_open_requires_form_confirmation",
+        "official_message": "המכרז נסגר להגשת הצעות",
+        "submission_state": "not_open_according_to_official_message",
         "documents": [
           {
             "RowID": 1,

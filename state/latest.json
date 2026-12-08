@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "checked_at_utc": "2026-12-06T22:47:57.277655+00:00",
+  "checked_at_utc": "2026-12-08T05:03:20.068766+00:00",
   "source_host": "apps.land.gov.il",
   "api_base": "https://apps.land.gov.il/MichrazimSite/api/",
   "status": "ok",
@@ -172,7 +172,7 @@
       "pdf_count_expected": 7,
       "pdf_count_verified": 7,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-06T22:51:22.395997+00:00",
+      "browser_checked_at_utc": "2026-12-08T05:07:00.891197+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -381,7 +381,7 @@
       "pdf_count_expected": 9,
       "pdf_count_verified": 9,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-06T22:51:22.395997+00:00",
+      "browser_checked_at_utc": "2026-12-08T05:07:00.891197+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -591,7 +591,7 @@
       "pdf_count_expected": 9,
       "pdf_count_verified": 9,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-06T22:51:22.395997+00:00",
+      "browser_checked_at_utc": "2026-12-08T05:07:00.891197+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -707,7 +707,7 @@
       "pdf_count_expected": 4,
       "pdf_count_verified": 4,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-06T22:51:22.395997+00:00",
+      "browser_checked_at_utc": "2026-12-08T05:07:00.891197+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -1017,17 +1017,6 @@
           "PtichaDate": "2024-03-25T14:00:00+02:00"
         },
         {
-          "MichrazID": 20230011,
-          "MichrazName": "11/2023",
-          "Shchuna": "גני אזר",
-          "KodYeshuv": 8600,
-          "KodYeudMichraz": 2,
-          "PirsumDate": "2023-03-02T00:00:00+02:00",
-          "SgiraDate": "2023-08-28T12:00:00+03:00",
-          "PublishedChoveret": true,
-          "PtichaDate": "2023-06-07T00:00:00+03:00"
-        },
-        {
           "MichrazID": 20230049,
           "MichrazName": "49/2023",
           "Shchuna": "גני אז\"ר",
@@ -1059,6 +1048,17 @@
           "SgiraDate": "2023-09-13T12:00:00+03:00",
           "PublishedChoveret": true,
           "PtichaDate": "2023-06-01T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20230011,
+          "MichrazName": "11/2023",
+          "Shchuna": "גני אזר",
+          "KodYeshuv": 8600,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2023-03-02T00:00:00+02:00",
+          "SgiraDate": "2023-08-28T12:00:00+03:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2023-06-07T00:00:00+03:00"
         }
       ]
     },
@@ -1230,17 +1230,6 @@
           "PtichaDate": "2015-11-30T00:00:00+02:00"
         },
         {
-          "MichrazID": 20150026,
-          "MichrazName": "26/2015",
-          "Shchuna": " ",
-          "KodYeshuv": 8600,
-          "KodYeudMichraz": 1,
-          "PirsumDate": "2015-01-29T00:00:00+02:00",
-          "SgiraDate": "2015-06-29T12:00:00+03:00",
-          "PublishedChoveret": true,
-          "PtichaDate": "2015-03-30T00:00:00+03:00"
-        },
-        {
           "MichrazID": 20150027,
           "MichrazName": "27/2015",
           "Shchuna": " ",
@@ -1252,15 +1241,15 @@
           "PtichaDate": "2015-03-30T00:00:00+03:00"
         },
         {
-          "MichrazID": 20140245,
-          "MichrazName": "245/2014",
-          "Shchuna": " הצנחנים לנכים",
+          "MichrazID": 20150026,
+          "MichrazName": "26/2015",
+          "Shchuna": " ",
           "KodYeshuv": 8600,
           "KodYeudMichraz": 1,
-          "PirsumDate": "2014-08-06T00:00:00+03:00",
-          "SgiraDate": "2014-12-15T12:00:00+02:00",
+          "PirsumDate": "2015-01-29T00:00:00+02:00",
+          "SgiraDate": "2015-06-29T12:00:00+03:00",
           "PublishedChoveret": true,
-          "PtichaDate": "2014-10-06T00:00:00+03:00"
+          "PtichaDate": "2015-03-30T00:00:00+03:00"
         },
         {
           "MichrazID": 20140246,
@@ -1272,6 +1261,17 @@
           "SgiraDate": "2014-12-15T12:00:00+02:00",
           "PublishedChoveret": true,
           "PtichaDate": "2014-09-29T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20140245,
+          "MichrazName": "245/2014",
+          "Shchuna": " הצנחנים לנכים",
+          "KodYeshuv": 8600,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2014-08-06T00:00:00+03:00",
+          "SgiraDate": "2014-12-15T12:00:00+02:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2014-10-06T00:00:00+03:00"
         },
         {
           "MichrazID": 20140247,
@@ -1361,7 +1361,7 @@
     "No submission-open claim without direct official confirmation of an active application form.",
     "A newly detected tender is a candidate until its official details have been verified."
   ],
-  "search_rows": 10251,
+  "search_rows": 10257,
   "pdf_complete": true,
   "verified_coverage": "All named tender detail endpoints and complete RMI search were readable.",
   "changes_count": 0,
