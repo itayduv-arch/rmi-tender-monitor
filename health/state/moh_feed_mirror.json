@@ -1,77 +1,15 @@
 {
-  "checked_at_utc": "2026-12-08T04:40:55.873934+00:00",
+  "checked_at_utc": "2026-12-09T01:30:53.840341+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
-  "items": [
-    {
-      "title": "סטודנט/ית(קנביס רפואי)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/job----81107325",
-      "verified_original_document": false
-    },
-    {
-      "title": "סטודנט/ית (רכש מחשוב) - קיבוצי ל 2 משרות",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs----81077371---81077372",
-      "verified_original_document": false
-    },
-    {
-      "title": "דרוש/ה סטודנט/ית למכרז קיבוצי 3 משרות (אגף רגולציה כלכלית)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81092155---81091935---81082101",
-      "verified_original_document": false
-    },
-    {
-      "title": "סטודנט/ית (נציבות קבילות הציבור)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-81124900",
-      "verified_original_document": false
-    },
-    {
-      "title": "סטודנט/ית (לשכת מנכ\"ל )",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs----81082150",
-      "verified_original_document": false
-    },
-    {
-      "title": "סטודנט/ית (לשכת משנה למנכ\"ל)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/job------81116527",
-      "verified_original_document": false
-    },
-    {
-      "title": "סטודנט/ית (תכנון תקצוב ותמחור)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-----81063804",
-      "verified_original_document": false
-    },
-    {
-      "title": "סטודנט/ית רוקחות/מדעי החיים/ביואימפורמטיקה",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/job----81075069",
-      "verified_original_document": false
-    },
-    {
-      "title": "סטודנט/ית (פסיכולוגיה)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-------81028740",
-      "verified_original_document": false
-    },
-    {
-      "title": "רשימת הדגים המאושרים ליבוא לישראל",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/fcs-fishlist",
-      "verified_original_document": false
-    },
-    {
-      "title": "נוהל שינוי שליטה – בתי חולים - להערות הציבור",
-      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/cfb-27122026",
-      "verified_original_document": false
-    },
-    {
-      "title": "קול קורא של משרד הבריאות לגיוס מטפלים בבתי אבות בעקבות מלחמת חרבות הברזל",
-      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/retirement-home-recruitment",
-      "verified_original_document": false
-    }
-  ],
+  "items": [],
   "matching_items": [],
   "notes": [
     "Do not treat Feeder titles as a Ministry of Health licence or signed allocation announcement. Open the linked official notice and documents when accessible."
   ],
-  "mirror_http_status": 200,
-  "mirror_titles_extracted": 12,
-  "mirror_readable": true
+  "mirror_http_status": 503,
+  "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications"
 }
