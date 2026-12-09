@@ -40,6 +40,11 @@ LOCATION_CODES = {
 # official search fields, and keep them as review candidates (not a complete scan).
 LOCATION_NAME_ALIASES = {
     "גני יהודה": ("גני יהודה", "גני-יהודה", "סביון-גני יהודה", "גנות יכין"),
+    "נוף ים": ("נוף ים", "נוף-ים", "נוף־ים"),
+    "הרצליה פיתוח": ("הרצליה פיתוח", "הרצליה-פיתוח"),
+    "הרצליה ב׳": ("הרצליה ב׳", "הרצליה ב\u0027", "הרצליה ב"),
+    "אפולוניה": ("אפולוניה", "תעש נוף ים", "תע״ש נוף ים"),
+    "ארסוף": ("ארסוף",),
     "בית נחמיה": ("בית נחמיה",),
     "גינתון": ("גינתון",),
     "בית חנן": ("בית חנן",),
@@ -256,12 +261,15 @@ def discover(items: list[dict], prev: dict | None) -> dict:
     candidates = {city: [] for city in (*LOCATION_CODES, *LOCATION_NAME_ALIASES)}
     candidates["כפר אז״ר"]=[]
     ramat_gan_review=[]
+    herzliya_review=[]
     for row in items:
         purpose=row.get("KodYeudMichraz")
         code=str(row.get("KodYeshuv") or "")
         name=row.get("Shchuna")
         if code=="8600" and purpose in (1,2):
             ramat_gan_review.append(row)
+        if code=="6400" and purpose in (1,2):
+            herzliya_review.append(row)
         # Even historical Kfar Azar records may be in 'mixed use' categories:
         # only their original official RMI details can confirm residential relevance.
         if is_kfar_azar_neighborhood(name) and (code=="8600" or not code):
@@ -305,10 +313,18 @@ def discover(items: list[dict], prev: dict | None) -> dict:
             "residential_candidates": [pack(rec) for rec in review],
             "total_municipality_residential":len(ramat_gan_review),
         },
+        "herzliya_municipality_review": {
+            "municipality": "הרצליה",
+            "code": 6400,
+            "purpose": "Review-only municipality pool; locality code is a discovery clue, not proof of Nof Yam or private self-build eligibility.",
+            "residential_candidates": [pack(rec) for rec in sorted(herzliya_review,key=lambda x:str(x.get("PirsumDate") or ""),reverse=True)[:50]],
+            "total_municipality_residential": len(herzliya_review),
+        },
         "coverage_warning": (
             "Kfar Azar belongs to Ramat Gan; aliases גני אזר/גני אז״ר are included, "
             "and broader Ramat Gan residential entries are reviewed separately. "
             "Ganei Yehuda name matches are reviewed separately and all Savyon code 587 residential rows remain in the Savyon review pool. "
+            "Nof Yam and nearby name matches are separate from the Herzliya municipality review pool (code 6400 is a discovery clue). "
             "A record without a locality label may require parcel/map confirmation; "
             "zero verified entries does not prove no tender exists. "
             "CBS locality codes and name aliases for newly watched villages are discovery "

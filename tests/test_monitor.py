@@ -143,5 +143,21 @@ class MonitorTests(unittest.TestCase):
         self.assertEqual(d["candidate_count"]["גני יהודה"], 2)
         self.assertEqual(d["candidate_count"]["סביון"], 2)
 
+    def test_nof_yam_and_herzliya_review_are_separate(self):
+        rows = [
+            {"MichrazID":20260911,"KodYeshuv":6400,"KodYeudMichraz":1,"Shchuna":"נוף-ים"},
+            {"MichrazID":20260912,"KodYeshuv":6400,"KodYeudMichraz":2,"Shchuna":""},
+            {"MichrazID":20260913,"KodYeshuv":6400,"KodYeudMichraz":1,"Shchuna":"אפולוניה"},
+            {"MichrazID":20260914,"KodYeshuv":6400,"KodYeudMichraz":9,"Shchuna":"נוף ים"},
+            {"MichrazID":20260915,"KodYeshuv":9999,"KodYeudMichraz":1,"Shchuna":"ארסוף"},
+        ]
+        d = discover(rows, None)
+        self.assertEqual(d["candidate_count"]["נוף ים"], 1)
+        self.assertEqual(d["candidate_count"]["אפולוניה"], 1)
+        self.assertEqual(d["candidate_count"]["ארסוף"], 1)
+        self.assertEqual(d["herzliya_municipality_review"]["total_municipality_residential"], 3)
+        self.assertNotIn(20260912, [x["MichrazID"] for x in d["candidates"]["נוף ים"]])
+        self.assertEqual(d["candidate_count"]["סביון"], 0)
+
 if __name__ == "__main__":
     unittest.main()
