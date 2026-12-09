@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "checked_at_utc": "2026-12-08T05:03:20.068766+00:00",
+  "checked_at_utc": "2026-12-09T01:51:35.511313+00:00",
   "source_host": "apps.land.gov.il",
   "api_base": "https://apps.land.gov.il/MichrazimSite/api/",
   "status": "ok",
@@ -172,7 +172,7 @@
       "pdf_count_expected": 7,
       "pdf_count_verified": 7,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-08T05:07:00.891197+00:00",
+      "browser_checked_at_utc": "2026-12-09T01:55:05.039868+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -381,7 +381,7 @@
       "pdf_count_expected": 9,
       "pdf_count_verified": 9,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-08T05:07:00.891197+00:00",
+      "browser_checked_at_utc": "2026-12-09T01:55:05.039868+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -591,7 +591,7 @@
       "pdf_count_expected": 9,
       "pdf_count_verified": 9,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-08T05:07:00.891197+00:00",
+      "browser_checked_at_utc": "2026-12-09T01:55:05.039868+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -707,7 +707,7 @@
       "pdf_count_expected": 4,
       "pdf_count_verified": 4,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-08T05:07:00.891197+00:00",
+      "browser_checked_at_utc": "2026-12-09T01:55:05.039868+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -1361,7 +1361,7 @@
     "No submission-open claim without direct official confirmation of an active application form.",
     "A newly detected tender is a candidate until its official details have been verified."
   ],
-  "search_rows": 10257,
+  "search_rows": 10258,
   "pdf_complete": true,
   "verified_coverage": "All named tender detail endpoints and complete RMI search were readable.",
   "changes_count": 0,
