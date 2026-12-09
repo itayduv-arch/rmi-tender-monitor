@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "checked_at_utc": "2026-12-09T01:51:35.511313+00:00",
+  "checked_at_utc": "2026-12-09T05:20:12.538086+00:00",
   "source_host": "apps.land.gov.il",
   "api_base": "https://apps.land.gov.il/MichrazimSite/api/",
   "status": "ok",
@@ -172,7 +172,7 @@
       "pdf_count_expected": 7,
       "pdf_count_verified": 7,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-09T01:55:05.039868+00:00",
+      "browser_checked_at_utc": "2026-12-09T05:23:42.474049+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -381,7 +381,7 @@
       "pdf_count_expected": 9,
       "pdf_count_verified": 9,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-09T01:55:05.039868+00:00",
+      "browser_checked_at_utc": "2026-12-09T05:23:42.474049+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -591,7 +591,7 @@
       "pdf_count_expected": 9,
       "pdf_count_verified": 9,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-09T01:55:05.039868+00:00",
+      "browser_checked_at_utc": "2026-12-09T05:23:42.474049+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -707,7 +707,7 @@
       "pdf_count_expected": 4,
       "pdf_count_verified": 4,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-09T01:55:05.039868+00:00",
+      "browser_checked_at_utc": "2026-12-09T05:23:42.474049+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -1004,6 +1004,11 @@
           "PtichaDate": "2024-11-18T00:00:00+02:00"
         }
       ],
+      "נוף ים": [],
+      "הרצליה פיתוח": [],
+      "הרצליה ב׳": [],
+      "אפולוניה": [],
+      "ארסוף": [],
       "כפר אז״ר": [
         {
           "MichrazID": 20240007,
@@ -1090,6 +1095,11 @@
       "בית חנן": 0,
       "כפר דניאל": 0,
       "גני יהודה": 1,
+      "נוף ים": 0,
+      "הרצליה פיתוח": 0,
+      "הרצליה ב׳": 0,
+      "אפולוניה": 0,
+      "ארסוף": 0,
       "כפר אז״ר": 5
     },
     "municipality_review": {
@@ -1353,7 +1363,378 @@
       ],
       "total_municipality_residential": 23
     },
-    "coverage_warning": "Kfar Azar belongs to Ramat Gan; aliases גני אזר/גני אז״ר are included, and broader Ramat Gan residential entries are reviewed separately. Ganei Yehuda name matches are reviewed separately and all Savyon code 587 residential rows remain in the Savyon review pool. A record without a locality label may require parcel/map confirmation; zero verified entries does not prove no tender exists. CBS locality codes and name aliases for newly watched villages are discovery clues; confirm with RMI tender details and never treat a zero count as exhaustive."
+    "herzliya_municipality_review": {
+      "municipality": "הרצליה",
+      "code": 6400,
+      "purpose": "Review-only municipality pool; locality code is a discovery clue, not proof of Nof Yam or private self-build eligibility.",
+      "residential_candidates": [
+        {
+          "MichrazID": 20250345,
+          "MichrazName": "345/2025",
+          "Shchuna": "נווה ישראל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2025-09-17T00:00:00+03:00",
+          "SgiraDate": "2026-09-07T12:00:00+03:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2026-06-10T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20250209,
+          "MichrazName": "209/2025",
+          "Shchuna": "קרית מסלול",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2025-05-06T00:00:00+03:00",
+          "SgiraDate": "2025-12-31T13:00:00+02:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2025-11-03T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20230184,
+          "MichrazName": "184/2023",
+          "Shchuna": "אולפני הרצליה",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2023-11-22T00:00:00+02:00",
+          "SgiraDate": "2024-05-20T12:00:00+03:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2024-03-04T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20220227,
+          "MichrazName": "227/2022",
+          "Shchuna": "תמ\"ל 1068",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2022-07-19T00:00:00+03:00",
+          "SgiraDate": "2022-12-26T12:00:00+02:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2022-12-05T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20190287,
+          "MichrazName": "287/2019",
+          "Shchuna": " ",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2019-10-31T00:00:00+02:00",
+          "SgiraDate": "2020-02-03T12:00:00+02:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2019-11-18T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20160101,
+          "MichrazName": "101/2016",
+          "Shchuna": " גליל ים",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2016-06-28T00:00:00+03:00",
+          "SgiraDate": "2016-12-26T12:00:00+02:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2016-07-25T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20150171,
+          "MichrazName": "171/2015",
+          "Shchuna": " גליל ים ",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2015-09-07T00:00:00+03:00",
+          "SgiraDate": "2016-12-14T12:00:00+02:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2016-10-20T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20100162,
+          "MichrazName": "162/2010",
+          "Shchuna": " מתחם זרובבל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2010-07-02T00:00:00+03:00",
+          "SgiraDate": "2010-08-08T12:00:00+03:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2010-07-05T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20100068,
+          "MichrazName": "68/2010",
+          "Shchuna": " מתחם זרובבל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2010-04-18T00:00:00+03:00",
+          "SgiraDate": "2010-05-23T12:00:00+03:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2010-04-21T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20100013,
+          "MichrazName": "13/2010",
+          "Shchuna": " מתחם זרובבל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2010-01-25T00:00:00+02:00",
+          "SgiraDate": "2010-03-07T12:00:00+02:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2010-01-26T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20090194,
+          "MichrazName": "194/2009",
+          "Shchuna": " נווה עמל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2009-08-11T00:00:00+03:00",
+          "SgiraDate": "2009-10-25T12:00:00+02:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2009-08-24T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20090138,
+          "MichrazName": "138/2009",
+          "Shchuna": " ",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2009-06-04T00:00:00+03:00",
+          "SgiraDate": "2009-07-12T12:00:00+03:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2009-06-07T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20080387,
+          "MichrazName": "387/2008",
+          "Shchuna": " נווה עמל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2008-12-31T00:00:00+02:00",
+          "SgiraDate": "2009-02-22T12:00:00+02:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2009-01-19T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20070244,
+          "MichrazName": "244/2007",
+          "Shchuna": " ",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2007-10-21T00:00:00+02:00",
+          "SgiraDate": "2007-12-02T12:00:00+02:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2007-10-28T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20070080,
+          "MichrazName": "80/2007",
+          "Shchuna": "רח' קיבוץ גלויות נווה עמל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2007-04-12T00:00:00+03:00",
+          "SgiraDate": "2007-05-27T12:00:00+03:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2007-04-17T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20070077,
+          "MichrazName": "77/2007",
+          "Shchuna": " רחוב קיבוץ גלויות",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2007-03-29T00:00:00+02:00",
+          "SgiraDate": "2007-05-27T12:00:00+03:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2007-04-16T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20070076,
+          "MichrazName": "76/2007",
+          "Shchuna": " רחוב היורה",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2007-03-29T00:00:00+02:00",
+          "SgiraDate": "2007-05-27T12:00:00+03:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2007-04-16T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20060301,
+          "MichrazName": "301/2006",
+          "Shchuna": " נוה עמל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2006-12-07T00:00:00+02:00",
+          "SgiraDate": "2007-01-14T12:00:00+02:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2006-12-11T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20060205,
+          "MichrazName": "205/2006",
+          "Shchuna": "רח' מגן דוד נחלת ",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2006-08-16T00:00:00+03:00",
+          "SgiraDate": "2006-11-05T12:00:00+02:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2006-08-21T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20050279,
+          "MichrazName": "279/2005",
+          "Shchuna": " נווה עמל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2005-11-10T00:00:00+02:00",
+          "SgiraDate": "2005-12-18T12:00:00+02:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2005-11-13T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20050082,
+          "MichrazName": "82/2005",
+          "Shchuna": " נוה עמל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2005-05-08T00:00:00+03:00",
+          "SgiraDate": "2005-06-19T12:00:00+03:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2005-05-15T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20040220,
+          "MichrazName": "220/2004",
+          "Shchuna": " רח' הפרטיזנים ",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2004-08-09T00:00:00+03:00",
+          "SgiraDate": "2004-09-26T12:00:00+02:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2004-08-16T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20040018,
+          "MichrazName": "18/2004",
+          "Shchuna": " נווה עמל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2004-02-23T00:00:00+02:00",
+          "SgiraDate": "2004-03-28T12:00:00+02:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2004-02-29T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20010197,
+          "MichrazName": "197/2001",
+          "Shchuna": " חתם סופר פינת רח'",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2001-07-23T00:00:00+03:00",
+          "SgiraDate": "2001-09-23T12:00:00+03:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2001-08-06T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20000190,
+          "MichrazName": "190/2000",
+          "Shchuna": "נוה עמל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2000-08-24T00:00:00+03:00",
+          "SgiraDate": "2000-10-29T12:00:00+02:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2000-09-04T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20000030,
+          "MichrazName": "30/2000",
+          "Shchuna": "הלבנה פינת הפועל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2000-02-24T00:00:00+02:00",
+          "SgiraDate": "2000-05-07T12:00:00+03:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2000-03-06T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20000022,
+          "MichrazName": "22/2000",
+          "Shchuna": " הלבנה פינת הפועל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2000-02-24T00:00:00+02:00",
+          "SgiraDate": "2000-05-07T12:00:00+03:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2000-02-28T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20000200,
+          "MichrazName": "200/2000",
+          "Shchuna": " הלבונה פינת הפועל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": null,
+          "SgiraDate": "2000-10-29T12:00:00+02:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2000-09-04T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20000102,
+          "MichrazName": "102/2000",
+          "Shchuna": " נווה עמל",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": null,
+          "SgiraDate": "2000-07-23T12:00:00+03:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2000-06-23T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20000124,
+          "MichrazName": "124/2000",
+          "Shchuna": " מורדי הגיטאות",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": null,
+          "SgiraDate": "2000-07-30T12:00:00+03:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2000-06-18T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20000199,
+          "MichrazName": "199/2000",
+          "Shchuna": " רח' הלבונה",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": null,
+          "SgiraDate": "2000-10-29T12:00:00+02:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2000-09-04T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20000237,
+          "MichrazName": "237/2000",
+          "Shchuna": "רח' הלבונה פינת",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": null,
+          "SgiraDate": "2000-12-03T12:00:00+02:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2000-10-30T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20000120,
+          "MichrazName": "120/2000",
+          "Shchuna": " לוחמי הגיטאות",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": null,
+          "SgiraDate": "2000-07-23T12:00:00+03:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2000-06-18T00:00:00+03:00"
+        }
+      ],
+      "total_municipality_residential": 33
+    },
+    "coverage_warning": "Kfar Azar belongs to Ramat Gan; aliases גני אזר/גני אז״ר are included, and broader Ramat Gan residential entries are reviewed separately. Ganei Yehuda name matches are reviewed separately and all Savyon code 587 residential rows remain in the Savyon review pool. Nof Yam and nearby name matches are separate from the Herzliya municipality review pool (code 6400 is a discovery clue). A record without a locality label may require parcel/map confirmation; zero verified entries does not prove no tender exists. CBS locality codes and name aliases for newly watched villages are discovery clues; confirm with RMI tender details and never treat a zero count as exhaustive."
   },
   "changes": [],
   "errors": [],
