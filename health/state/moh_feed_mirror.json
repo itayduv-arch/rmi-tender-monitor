@@ -1,15 +1,77 @@
 {
-  "checked_at_utc": "2026-12-09T01:30:53.840341+00:00",
+  "checked_at_utc": "2026-12-10T05:59:22.657781+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
-  "items": [],
+  "items": [
+    {
+      "title": "דוח בקרת איכות על התוכנית הלאומית לגילוי סרטן השד, 2021-2015",
+      "official_url": "https://www.gov.il/he/departments/publications/reports/breast-cancer-2015-2021",
+      "verified_original_document": false
+    },
+    {
+      "title": "מנהל/ת ענף (סקר ילודים)- מ\"מ עד שנה",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-81161519",
+      "verified_original_document": false
+    },
+    {
+      "title": "אזרח/ית ותיק/ה (עבודה סוציאלית)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/job----81161618",
+      "verified_original_document": false
+    },
+    {
+      "title": "דוח הצוות לבחינת העומס על עבודת המתמחים",
+      "official_url": "https://www.gov.il/he/departments/publications/reports/committee-examining-workload-interns-report",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית (חטיבת הרפואה)- קיבוצי ל-2 משרות",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81085686-81086586",
+      "verified_original_document": false
+    },
+    {
+      "title": "מרכז/ת בכיר/ה מאגר ממתינים והשתלת רקמות- מילוי מקום עד שנה",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-----81023696",
+      "verified_original_document": false
+    },
+    {
+      "title": "הסיכון ל - NAION בטיפול ב - GLP-1 RA בכלל ו- Semaglutide בפרט - ניתוח הספרות הרפואית והמלצות לקווי הנחיה",
+      "official_url": "https://www.gov.il/he/departments/publications/reports/naion",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית(קנביס רפואי)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/job----81107325",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית (רכש מחשוב) - קיבוצי ל 2 משרות",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs----81077371---81077372",
+      "verified_original_document": false
+    },
+    {
+      "title": "דרוש/ה סטודנט/ית למכרז קיבוצי 3 משרות (אגף רגולציה כלכלית)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81092155---81091935---81082101",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית (נציבות קבילות הציבור)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-81124900",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית (לשכת מנכ\"ל )",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs----81082150",
+      "verified_original_document": false
+    }
+  ],
   "matching_items": [],
   "notes": [
     "Do not treat Feeder titles as a Ministry of Health licence or signed allocation announcement. Open the linked official notice and documents when accessible."
   ],
-  "mirror_http_status": 503,
-  "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications"
+  "mirror_http_status": 200,
+  "mirror_titles_extracted": 12,
+  "mirror_readable": true
 }
