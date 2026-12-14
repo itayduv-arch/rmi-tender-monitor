@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "checked_at_utc": "2026-12-13T06:26:39.490056+00:00",
+  "checked_at_utc": "2026-12-14T06:28:00.938569+00:00",
   "source_host": "apps.land.gov.il",
   "api_base": "https://apps.land.gov.il/MichrazimSite/api/",
   "status": "ok",
@@ -172,7 +172,7 @@
       "pdf_count_expected": 7,
       "pdf_count_verified": 7,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-13T06:29:55.775492+00:00",
+      "browser_checked_at_utc": "2026-12-14T06:31:00.985290+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -381,7 +381,7 @@
       "pdf_count_expected": 9,
       "pdf_count_verified": 9,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-13T06:29:55.775492+00:00",
+      "browser_checked_at_utc": "2026-12-14T06:31:00.985290+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -591,7 +591,7 @@
       "pdf_count_expected": 9,
       "pdf_count_verified": 9,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-13T06:29:55.775492+00:00",
+      "browser_checked_at_utc": "2026-12-14T06:31:00.985290+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -707,7 +707,7 @@
       "pdf_count_expected": 4,
       "pdf_count_verified": 4,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-13T06:29:55.775492+00:00",
+      "browser_checked_at_utc": "2026-12-14T06:31:00.985290+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -1022,17 +1022,6 @@
           "PtichaDate": "2024-03-25T14:00:00+02:00"
         },
         {
-          "MichrazID": 20230011,
-          "MichrazName": "11/2023",
-          "Shchuna": "גני אזר",
-          "KodYeshuv": 8600,
-          "KodYeudMichraz": 2,
-          "PirsumDate": "2023-03-02T00:00:00+02:00",
-          "SgiraDate": "2023-08-28T12:00:00+03:00",
-          "PublishedChoveret": true,
-          "PtichaDate": "2023-06-07T00:00:00+03:00"
-        },
-        {
           "MichrazID": 20230049,
           "MichrazName": "49/2023",
           "Shchuna": "גני אז\"ר",
@@ -1064,6 +1053,17 @@
           "SgiraDate": "2023-09-13T12:00:00+03:00",
           "PublishedChoveret": true,
           "PtichaDate": "2023-06-01T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20230011,
+          "MichrazName": "11/2023",
+          "Shchuna": "גני אזר",
+          "KodYeshuv": 8600,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2023-03-02T00:00:00+02:00",
+          "SgiraDate": "2023-08-28T12:00:00+03:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2023-06-07T00:00:00+03:00"
         }
       ]
     },
@@ -1240,17 +1240,6 @@
           "PtichaDate": "2015-11-30T00:00:00+02:00"
         },
         {
-          "MichrazID": 20150026,
-          "MichrazName": "26/2015",
-          "Shchuna": " ",
-          "KodYeshuv": 8600,
-          "KodYeudMichraz": 1,
-          "PirsumDate": "2015-01-29T00:00:00+02:00",
-          "SgiraDate": "2015-06-29T12:00:00+03:00",
-          "PublishedChoveret": true,
-          "PtichaDate": "2015-03-30T00:00:00+03:00"
-        },
-        {
           "MichrazID": 20150027,
           "MichrazName": "27/2015",
           "Shchuna": " ",
@@ -1262,15 +1251,15 @@
           "PtichaDate": "2015-03-30T00:00:00+03:00"
         },
         {
-          "MichrazID": 20140245,
-          "MichrazName": "245/2014",
-          "Shchuna": " הצנחנים לנכים",
+          "MichrazID": 20150026,
+          "MichrazName": "26/2015",
+          "Shchuna": " ",
           "KodYeshuv": 8600,
           "KodYeudMichraz": 1,
-          "PirsumDate": "2014-08-06T00:00:00+03:00",
-          "SgiraDate": "2014-12-15T12:00:00+02:00",
+          "PirsumDate": "2015-01-29T00:00:00+02:00",
+          "SgiraDate": "2015-06-29T12:00:00+03:00",
           "PublishedChoveret": true,
-          "PtichaDate": "2014-10-06T00:00:00+03:00"
+          "PtichaDate": "2015-03-30T00:00:00+03:00"
         },
         {
           "MichrazID": 20140246,
@@ -1282,6 +1271,17 @@
           "SgiraDate": "2014-12-15T12:00:00+02:00",
           "PublishedChoveret": true,
           "PtichaDate": "2014-09-29T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20140245,
+          "MichrazName": "245/2014",
+          "Shchuna": " הצנחנים לנכים",
+          "KodYeshuv": 8600,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2014-08-06T00:00:00+03:00",
+          "SgiraDate": "2014-12-15T12:00:00+02:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2014-10-06T00:00:00+03:00"
         },
         {
           "MichrazID": 20140247,
@@ -1534,22 +1534,22 @@
           "PtichaDate": "2007-04-17T00:00:00+03:00"
         },
         {
-          "MichrazID": 20070076,
-          "MichrazName": "76/2007",
-          "Shchuna": " רחוב היורה",
+          "MichrazID": 20070077,
+          "MichrazName": "77/2007",
+          "Shchuna": " רחוב קיבוץ גלויות",
           "KodYeshuv": 6400,
-          "KodYeudMichraz": 1,
+          "KodYeudMichraz": 2,
           "PirsumDate": "2007-03-29T00:00:00+02:00",
           "SgiraDate": "2007-05-27T12:00:00+03:00",
           "PublishedChoveret": true,
           "PtichaDate": "2007-04-16T00:00:00+03:00"
         },
         {
-          "MichrazID": 20070077,
-          "MichrazName": "77/2007",
-          "Shchuna": " רחוב קיבוץ גלויות",
+          "MichrazID": 20070076,
+          "MichrazName": "76/2007",
+          "Shchuna": " רחוב היורה",
           "KodYeshuv": 6400,
-          "KodYeudMichraz": 2,
+          "KodYeudMichraz": 1,
           "PirsumDate": "2007-03-29T00:00:00+02:00",
           "SgiraDate": "2007-05-27T12:00:00+03:00",
           "PublishedChoveret": true,
@@ -1644,17 +1644,6 @@
           "PtichaDate": "2000-09-04T00:00:00+03:00"
         },
         {
-          "MichrazID": 20000022,
-          "MichrazName": "22/2000",
-          "Shchuna": " הלבנה פינת הפועל",
-          "KodYeshuv": 6400,
-          "KodYeudMichraz": 2,
-          "PirsumDate": "2000-02-24T00:00:00+02:00",
-          "SgiraDate": "2000-05-07T12:00:00+03:00",
-          "PublishedChoveret": false,
-          "PtichaDate": "2000-02-28T00:00:00+02:00"
-        },
-        {
           "MichrazID": 20000030,
           "MichrazName": "30/2000",
           "Shchuna": "הלבנה פינת הפועל",
@@ -1666,26 +1655,26 @@
           "PtichaDate": "2000-03-06T00:00:00+02:00"
         },
         {
-          "MichrazID": 20000102,
-          "MichrazName": "102/2000",
-          "Shchuna": " נווה עמל",
+          "MichrazID": 20000022,
+          "MichrazName": "22/2000",
+          "Shchuna": " הלבנה פינת הפועל",
           "KodYeshuv": 6400,
           "KodYeudMichraz": 2,
-          "PirsumDate": null,
-          "SgiraDate": "2000-07-23T12:00:00+03:00",
+          "PirsumDate": "2000-02-24T00:00:00+02:00",
+          "SgiraDate": "2000-05-07T12:00:00+03:00",
           "PublishedChoveret": false,
-          "PtichaDate": "2000-06-23T00:00:00+03:00"
+          "PtichaDate": "2000-02-28T00:00:00+02:00"
         },
         {
-          "MichrazID": 20000120,
-          "MichrazName": "120/2000",
-          "Shchuna": " לוחמי הגיטאות",
+          "MichrazID": 20000200,
+          "MichrazName": "200/2000",
+          "Shchuna": " הלבונה פינת הפועל",
           "KodYeshuv": 6400,
           "KodYeudMichraz": 2,
           "PirsumDate": null,
-          "SgiraDate": "2000-07-23T12:00:00+03:00",
+          "SgiraDate": "2000-10-29T12:00:00+02:00",
           "PublishedChoveret": false,
-          "PtichaDate": "2000-06-18T00:00:00+03:00"
+          "PtichaDate": "2000-09-04T00:00:00+03:00"
         },
         {
           "MichrazID": 20000124,
@@ -1699,20 +1688,20 @@
           "PtichaDate": "2000-06-18T00:00:00+03:00"
         },
         {
-          "MichrazID": 20000199,
-          "MichrazName": "199/2000",
-          "Shchuna": " רח' הלבונה",
+          "MichrazID": 20000102,
+          "MichrazName": "102/2000",
+          "Shchuna": " נווה עמל",
           "KodYeshuv": 6400,
           "KodYeudMichraz": 2,
           "PirsumDate": null,
-          "SgiraDate": "2000-10-29T12:00:00+02:00",
+          "SgiraDate": "2000-07-23T12:00:00+03:00",
           "PublishedChoveret": false,
-          "PtichaDate": "2000-09-04T00:00:00+03:00"
+          "PtichaDate": "2000-06-23T00:00:00+03:00"
         },
         {
-          "MichrazID": 20000200,
-          "MichrazName": "200/2000",
-          "Shchuna": " הלבונה פינת הפועל",
+          "MichrazID": 20000199,
+          "MichrazName": "199/2000",
+          "Shchuna": " רח' הלבונה",
           "KodYeshuv": 6400,
           "KodYeudMichraz": 2,
           "PirsumDate": null,
@@ -1730,6 +1719,17 @@
           "SgiraDate": "2000-12-03T12:00:00+02:00",
           "PublishedChoveret": false,
           "PtichaDate": "2000-10-30T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20000120,
+          "MichrazName": "120/2000",
+          "Shchuna": " לוחמי הגיטאות",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": null,
+          "SgiraDate": "2000-07-23T12:00:00+03:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2000-06-18T00:00:00+03:00"
         }
       ],
       "total_municipality_residential": 33
