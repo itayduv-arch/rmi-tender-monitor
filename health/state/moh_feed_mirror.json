@@ -1,11 +1,46 @@
 {
-  "checked_at_utc": "2026-12-14T05:57:27.619904+00:00",
+  "checked_at_utc": "2026-12-15T12:15:20.913367+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "להפעלה ולניהול של תוכנית להטמעת המודל הלאומי לשלומות תעסוקתית במערכת הבריאות",
+      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/m119-2026",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית(קנביס רפואי)-קיבוצי ל 2 משרות",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/job----81107325---81104003",
+      "verified_original_document": false
+    },
+    {
+      "title": "סטודנט/ית (אגף פיקוח קופ\"ח ושב\"ן)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-81069962",
+      "verified_original_document": false
+    },
+    {
+      "title": "מנהל/ת ענף (אם וילוד)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-80017622",
+      "verified_original_document": false
+    },
+    {
+      "title": "עוזר/ת - יעוץ משפטי",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-81108319",
+      "verified_original_document": false
+    },
+    {
+      "title": "אזרח/ית ותיק/ה (רישום תכשירים רפואיים)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs--81065236",
+      "verified_original_document": false
+    },
+    {
+      "title": "למתן שירותי בקרה על הפעלת קורסי מזכירות רפואיות עבר משרד הבריאות",
+      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/m35-2026",
+      "verified_original_document": false
+    },
     {
       "title": "מידע לאנשי מקצוע על מניעה וגמילה מעישון",
       "official_url": "https://www.gov.il/he/departments/publications/reports/smoking-cessation-webinars",
@@ -29,41 +64,6 @@
     {
       "title": "ביקורים במחלקה לרפואה דחופה - מאפייני הפעילות 2025",
       "official_url": "https://www.gov.il/he/departments/publications/reports/emergency-2025",
-      "verified_original_document": false
-    },
-    {
-      "title": "דוח בקרת איכות על התוכנית הלאומית לגילוי סרטן השד, 2021-2015",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/breast-cancer-2015-2021",
-      "verified_original_document": false
-    },
-    {
-      "title": "מנהל/ת ענף (סקר ילודים)- מ\"מ עד שנה",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-81161519",
-      "verified_original_document": false
-    },
-    {
-      "title": "אזרח/ית ותיק/ה (עבודה סוציאלית)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/job----81161618",
-      "verified_original_document": false
-    },
-    {
-      "title": "דוח הצוות לבחינת העומס על עבודת המתמחים",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/committee-examining-workload-interns-report",
-      "verified_original_document": false
-    },
-    {
-      "title": "סטודנט/ית (חטיבת הרפואה)- קיבוצי ל-2 משרות",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81085686-81086586",
-      "verified_original_document": false
-    },
-    {
-      "title": "מרכז/ת בכיר/ה מאגר ממתינים והשתלת רקמות- מילוי מקום עד שנה",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-----81023696",
-      "verified_original_document": false
-    },
-    {
-      "title": "הסיכון ל - NAION בטיפול ב - GLP-1 RA בכלל ו- Semaglutide בפרט - ניתוח הספרות הרפואית והמלצות לקווי הנחיה",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/naion",
       "verified_original_document": false
     }
   ],
