@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T12:11:39.071251+00:00",
+  "checked_at_utc": "2026-12-16T07:28:07.867642+00:00",
   "official_page": "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district",
   "known_official_pdf": "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_competitive-procedure-surgical-positions-northern-district.pdf",
   "source_statuses": [
@@ -24,7 +24,7 @@
       "url": "https://www.bing.com/search?format=rss&q=site%3Agov.il%20%22competitive-procedure-surgical-positions-northern-district%22",
       "official_source": false,
       "http_status": 200,
-      "bytes": 1263,
+      "bytes": 5357,
       "content_type": "text/xml; charset=utf-8",
       "indexed_official_urls": 0,
       "contains_known_notice_slug": true,
@@ -48,24 +48,24 @@
       "url": "https://www.google.com/search?q=site%3Agov.il%20%22competitive-procedure-surgical-positions-northern-district%22&hl=he&num=30",
       "official_source": false,
       "http_status": 200,
-      "bytes": 93381,
+      "bytes": 93616,
       "content_type": "text/html; charset=UTF-8",
       "indexed_official_urls": 0,
       "contains_known_notice_slug": true,
       "mentions_operative_terms": true,
-      "short_excerpt": "<!DOCTYPE html><html dir=\"rtl\" lang=\"iw-US\"><head><title>Google Search</title><style>body{background-color:#fff}</style><script nonce=\"nkZ1htFXaDmTnhVyasvN1g\">window.google = window.google || {};window.google.c = window.google.c || {cap:0};</script></head><body><noscript><style>table,div,span,p{display:none}</style><meta content=\"0;url=/httpservice/retry/enablejs?sei=gC4ha7yNLs2b0PEPluf-qAg\" http-equiv=\"refresh\"><div style=\"display:block\">יש ללחוץ על <a href=\"/httpservice/retry/enablejs?sei=gC4ha7yNLs2b0PEPluf-qAg\">כאן</a> אם לא מועברים לדף הנכון תוך מספר שניות.</div></noscript><script nonce=\"nkZ1htFXaDmTnhVyasvN1g\">(function(){var sctm=false"
+      "short_excerpt": "<!DOCTYPE html><html dir=\"rtl\" lang=\"iw-US\"><head><title>Google Search</title><style>body{background-color:#fff}</style><script nonce=\"p-gBN4MAtFA1vvXk-M-sjg\">window.google = window.google || {};window.google.c = window.google.c || {cap:0};</script></head><body><noscript><style>table,div,span,p{display:none}</style><meta content=\"0;url=/httpservice/retry/enablejs?sei=jD0ia-ScFomhkPIP9KKhuA8\" http-equiv=\"refresh\"><div style=\"display:block\">יש ללחוץ על <a href=\"/httpservice/retry/enablejs?sei=jD0ia-ScFomhkPIP9KKhuA8\">כאן</a> אם לא מועברים לדף הנכון תוך מספר שניות.</div></noscript><script nonce=\"p-gBN4MAtFA1vvXk-M-sjg\">(function(){var sctm=false"
     },
     {
       "source": "google-search-broad",
       "url": "https://www.google.com/search?q=site%3Agov.il/BlobFolder%20%22%D7%A2%D7%9E%D7%93%D7%95%D7%AA%20%D7%9B%D7%99%D7%A8%D7%95%D7%A8%D7%92%D7%99%D7%95%D7%AA%20%D7%91%D7%99%D7%A0%D7%95%D7%A0%D7%99%D7%95%D7%AA%22%20%22%D7%A6%D7%A4%D7%95%D7%9F%22&hl=he&num=30",
       "official_source": false,
       "http_status": 200,
-      "bytes": 93406,
+      "bytes": 93849,
       "content_type": "text/html; charset=UTF-8",
       "indexed_official_urls": 0,
       "contains_known_notice_slug": false,
       "mentions_operative_terms": false,
-      "short_excerpt": "<!DOCTYPE html><html dir=\"rtl\" lang=\"iw-US\"><head><title>Google Search</title><style>body{background-color:#fff}</style><script nonce=\"iBSp7TwqamfbDSntHP0POg\">window.google = window.google || {};window.google.c = window.google.c || {cap:0};</script></head><body><noscript><style>table,div,span,p{display:none}</style><meta content=\"0;url=/httpservice/retry/enablejs?sei=gC4ha5v3MZP10PEP0rDxcQ\" http-equiv=\"refresh\"><div style=\"display:block\">יש ללחוץ על <a href=\"/httpservice/retry/enablejs?sei=gC4ha5v3MZP10PEP0rDxcQ\">כאן</a> אם לא מועברים לדף הנכון תוך מספר שניות.</div></noscript><script nonce=\"iBSp7TwqamfbDSntHP0POg\">(function(){var sctm=false;("
+      "short_excerpt": "<!DOCTYPE html><html dir=\"rtl\" lang=\"iw-US\"><head><title>Google Search</title><style>body{background-color:#fff}</style><script nonce=\"JXK68r0Ubv8dtxzdSo_zng\">window.google = window.google || {};window.google.c = window.google.c || {cap:0};</script></head><body><noscript><style>table,div,span,p{display:none}</style><meta content=\"0;url=/httpservice/retry/enablejs?sei=jD0ia6LgGuXgkPIP1_aRuQc\" http-equiv=\"refresh\"><div style=\"display:block\">יש ללחוץ על <a href=\"/httpservice/retry/enablejs?sei=jD0ia6LgGuXgkPIP1_aRuQc\">כאן</a> אם לא מועברים לדף הנכון תוך מספר שניות.</div></noscript><script nonce=\"JXK68r0Ubv8dtxzdSo_zng\">(function(){var sctm=false"
     },
     {
       "source": "google-news-rss",
