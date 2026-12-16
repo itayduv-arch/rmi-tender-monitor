@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-16T07:28:46.012719+00:00",
+  "checked_at_utc": "2026-12-16T22:46:03.596956+00:00",
   "source": "github-actions-ubuntu-24.04-read-only",
   "http": {
     "institutions": {
@@ -29,7 +29,7 @@
       "status": 403,
       "final_url": "https://www.gov.il/he/pages/licensed-inpatient-hospital-beds-dec-2025",
       "content_type": "text/html; charset=UTF-8",
-      "bytes_read": 5405,
+      "bytes_read": 5406,
       "is_pdf": false,
       "html_title": "Just a moment...",
       "has_pdf_link": false,
@@ -109,9 +109,9 @@
       "status": 200,
       "final_url": "https://mr.gov.il/ilgstorefront/he/search?s=TENDER",
       "content_type": "text/html;charset=UTF-8",
-      "bytes_read": 696420,
+      "bytes_read": 695648,
       "is_pdf": false,
-      "html_title": "תוצאות חיפוש | נמצאו 22462 תוצאות עבור ערך במכרזים",
+      "html_title": "תוצאות חיפוש | נמצאו 22473 תוצאות עבור ערך במכרזים",
       "has_pdf_link": false,
       "has_medili": false
     },
@@ -298,6 +298,16 @@
         },
         {
           "status": 200,
+          "url": "https://registries.health.gov.il/api/Institutions/GetCities",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://registries.health.gov.il/api/Institutions/GetOwnerships",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
           "url": "https://registries.health.gov.il/api/Institutions/GetDepartments",
           "type": "application/json; charset=utf-8"
         },
@@ -308,17 +318,7 @@
         },
         {
           "status": 200,
-          "url": "https://registries.health.gov.il/api/Institutions/GetCities",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
           "url": "https://registries.health.gov.il/api/Institutions/GetDistricts",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
-          "url": "https://registries.health.gov.il/api/Institutions/GetOwnerships",
           "type": "application/json; charset=utf-8"
         },
         {
@@ -338,7 +338,7 @@
       "browser_document_status": 403,
       "page_url": "https://www.gov.il/he/departments/dynamiccollectors/inspections-db",
       "body_text_length": 687,
-      "body_excerpt": "Sorry, you have been blocked\nYou are unable to access www.gov.il\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6abf9e70c9addae • Your IP: Click to reveal • Performance & security by Cloudflare",
+      "body_excerpt": "Sorry, you have been blocked\nYou are unable to access www.gov.il\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6b1398749864f16 • Your IP: Click to reveal • Performance & security by Cloudflare",
       "input_placeholders": [],
       "buttons": [
         "Click to reveal"
@@ -350,7 +350,7 @@
       "browser_document_status": 403,
       "page_url": "https://www.gov.il/he/pages/licensed-inpatient-hospital-beds-dec-2025",
       "body_text_length": 687,
-      "body_excerpt": "Sorry, you have been blocked\nYou are unable to access www.gov.il\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6abfa17391fddae • Your IP: Click to reveal • Performance & security by Cloudflare",
+      "body_excerpt": "Sorry, you have been blocked\nYou are unable to access www.gov.il\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6b139b6db874f16 • Your IP: Click to reveal • Performance & security by Cloudflare",
       "input_placeholders": [],
       "buttons": [
         "Click to reveal"
@@ -362,7 +362,7 @@
       "browser_document_status": 403,
       "page_url": "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district",
       "body_text_length": 687,
-      "body_excerpt": "Sorry, you have been blocked\nYou are unable to access www.gov.il\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6abfa470e0cddae • Your IP: Click to reveal • Performance & security by Cloudflare",
+      "body_excerpt": "Sorry, you have been blocked\nYou are unable to access www.gov.il\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6b139e658634f16 • Your IP: Click to reveal • Performance & security by Cloudflare",
       "input_placeholders": [],
       "buttons": [
         "Click to reveal"
