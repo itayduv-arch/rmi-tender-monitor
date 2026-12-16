@@ -1,11 +1,16 @@
 {
-  "checked_at_utc": "2026-12-15T12:15:20.913367+00:00",
+  "checked_at_utc": "2026-12-16T07:31:57.246231+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "ללשכת הבריאות הנפתית חדרה דרוש/ה סטודנט/ית (מינהל)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81136946",
+      "verified_original_document": false
+    },
     {
       "title": "להפעלה ולניהול של תוכנית להטמעת המודל הלאומי לשלומות תעסוקתית במערכת הבריאות",
       "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/m119-2026",
@@ -59,11 +64,6 @@
     {
       "title": "דוח ניטור מחוללי תחלואה נשימתית לשבוע 48 שהסתיים בתאריך 05.12.2026",
       "official_url": "https://www.gov.il/he/departments/publications/reports/flu-05122026",
-      "verified_original_document": false
-    },
-    {
-      "title": "ביקורים במחלקה לרפואה דחופה - מאפייני הפעילות 2025",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/emergency-2025",
       "verified_original_document": false
     }
   ],
