@@ -9,14 +9,14 @@ import re
 from datetime import datetime
 from html.parser import HTMLParser
 
-DATE = r"(?<!\\d)\\d{1,2}[./]\\d{1,2}[./]20\\d{2}(?!\\d)"
+DATE = r"(?<!\d)\d{1,2}[./]\d{1,2}[./]20\d{2}(?!\d)"
 LABEL = re.compile(
-    r"(?:מועד\\s+(?:אחרון\\s+ל)?הגשה|מועד\\s+ההגשה|מועד\\s+הגשת\\s+הצעות|הגשה\\s+עד)"
+    r"(?:מועד\s+(?:אחרון\s+ל)?הגשה|מועד\s+ההגשה|מועד\s+הגשת\s+הצעות|הגשה\s+עד)"
     + r"[^.!?]{0,90}?(" + DATE + r")",
 )
 EXTENSION = re.compile(
-    r"(?:הארכ(?:ת|ה)|נדח(?:ה|ית)|שינוי\\s+מועד)"
-    + r"[^.!?]{0,150}",
+    r"(?:הארכ(?:ת|ה)|נדח(?:ה|ית)|שינוי\s+מועד)"
+    + r".{0,150}",
 )
 DATE_RE = re.compile(DATE)
 
@@ -54,7 +54,7 @@ def extract_deadline_leads(document: str) -> dict:
     """
     parser = _VisibleText()
     parser.feed(document[:2_000_000])
-    visible = re.sub(r"\\s+", " ", " ".join(parser.parts))
+    visible = re.sub(r"\s+", " ", " ".join(parser.parts))
     anchors = ("הליך הקצאה תחרותי", "הליך תחרותי להקצאת")
     offsets = [visible.find(a) for a in anchors if a in visible]
     if not offsets:
