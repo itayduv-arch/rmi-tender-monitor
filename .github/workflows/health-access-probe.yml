@@ -2,6 +2,12 @@ name: Ministry of Health public source access check
 
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - 'health/deadline_signals.py'
+      - 'health/official_notice_discovery.py'
+      - 'health/tests/test_deadline_signals.py'
+      - '.github/workflows/health-access-probe.yml'
   schedule:
     - cron: '40 15 * * *' # Daily UTC 15:40 on prior local evening; buffer against observed 8-11h scheduling delay before 08:00 Asia/Jerusalem ChatGPT report
   push:
@@ -10,6 +16,7 @@ on:
       - 'health/probe.py'
       - 'health/northern_tender_watch.py'
       - 'health/official_notice_discovery.py'
+      - 'health/deadline_signals.py'
       - 'health/official_attachment_watch.py'
       - 'health/verify_sources.py'
       - 'health/extra_checks.py'
@@ -27,7 +34,21 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  deadline-qa:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Offline secondary-deadline parsing and regression tests
+        run: python -m unittest discover -s health/tests -p 'test_deadline_signals.py' -v
+
   verify:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
