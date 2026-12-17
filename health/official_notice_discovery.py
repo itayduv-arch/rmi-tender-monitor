@@ -192,19 +192,66 @@ secondary = {"url": SECONDARY_TENDER_URL, "official_source": False,
              "source_accessible": False, "official_deadline_verified": False,
              "baseline_official_deadline": BASELINE_OFFICIAL_DEADLINE,
              "date_leads": [], "new_conflicting_dates": [], "requires_official_confirmation": True}
-try:
-    response = s.get(SECONDARY_TENDER_URL, timeout=20, allow_redirects=True)
-    secondary["http_status"] = response.status_code
-    secondary["source_accessible"] = (response.status_code == 200 and
-        urlparse(response.url).hostname == "michraz360.co.il" and len(response.content) < 2_000_000)
-    if secondary["source_accessible"]:
-        parsed_secondary = extract_deadline_leads(response.text)
-        secondary.update(parsed_secondary)
-        secondary["page_parsed"] = bool(parsed_secondary["title_matched"])
-    else:
-        secondary["error"] = "Listing unavailable or redirected away from expected host"
-except requests.RequestException as exc:
-    secondary["error"] = type(exc).__name__ + ": " + str(exc)[:140]
+# Direct access is preferred. Public readers/search are fallback discovery only,
+# and can be stale; neither is authoritative for a submission deadline.
+secondary["source_attempts"] = []
+secondary["page_parsed"] = False
+for source_kind, source_url in (
+    ("direct", SECONDARY_TENDER_URL),
+    ("public-reader", "https://r.jina.ai/" + SECONDARY_TENDER_URL),
+):
+    attempt = {"source": source_kind, "url": source_url, "official": False}
+    try:
+        response = s.get(source_url, timeout=20, allow_redirects=True)
+        attempt["http_status"] = response.status_code
+        host = urlparse(response.url).hostname
+        expected_host = "michraz360.co.il" if source_kind == "direct" else "r.jina.ai"
+        readable = response.status_code == 200 and host == expected_host and len(response.content) < 2_000_000
+        attempt["readable"] = readable
+        if source_kind == "direct":
+            secondary["http_status"] = response.status_code
+            secondary["source_accessible"] = readable
+        else:
+            secondary["public_reader_accessible"] = readable
+        if readable:
+            parsed_secondary = extract_deadline_leads(response.text)
+            if parsed_secondary["title_matched"]:
+                secondary.update(parsed_secondary)
+                secondary["page_parsed"] = True
+                secondary["extraction_route"] = source_kind
+    except requests.RequestException as exc:
+        attempt["error"] = type(exc).__name__ + ": " + str(exc)[:140]
+    secondary["source_attempts"].append(attempt)
+    if secondary["page_parsed"]:
+        break
+
+# A targeted result for this exact tender can provide an additional *lead*
+# if both the origin and the reader are blocked. Never trust broader RSS items.
+if not secondary["page_parsed"]:
+    query = 'site:michraz360.co.il/michraz/42LGVSPi3O1 "הליך הקצאה"'
+    rss_url = "https://www.bing.com/search?format=rss&q=" + quote(query)
+    attempt = {"source": "targeted-rss", "url": rss_url, "official": False}
+    try:
+        rss = s.get(rss_url, timeout=15)
+        attempt["http_status"] = rss.status_code
+        if rss.status_code == 200 and len(rss.content) < 600_000:
+            for item in ET.fromstring(rss.content).findall(".//item"):
+                link = item.findtext("link") or ""
+                parsed_link = urlparse(link)
+                if parsed_link.hostname != "michraz360.co.il" or parsed_link.path != "/michraz/42LGVSPi3O1":
+                    continue
+                snippet = "<h1>" + html.escape(item.findtext("title") or "") + "</h1><p>" + html.escape(item.findtext("description") or "") + "</p>"
+                parsed_secondary = extract_deadline_leads(snippet)
+                if parsed_secondary["title_matched"]:
+                    secondary.update(parsed_secondary)
+                    secondary["page_parsed"] = True
+                    secondary["extraction_route"] = "targeted-rss"
+                    break
+    except (requests.RequestException, ET.ParseError) as exc:
+        attempt["error"] = type(exc).__name__ + ": " + str(exc)[:140]
+    secondary["source_attempts"].append(attempt)
+if not secondary["page_parsed"]:
+    secondary["error"] = "No readable, matching secondary-tender page found; official status remains unknown"
 
 # The baseline applies only if the *same original government PDF* was
 # successfully retrieved. A changed PDF needs a fresh document-level review.
