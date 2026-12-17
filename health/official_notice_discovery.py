@@ -20,6 +20,8 @@ from xml.etree import ElementTree as ET
 import requests
 from pypdf import PdfReader
 
+from deadline_signals import extract_deadline_leads
+
 ROOT = Path(__file__).resolve().parent / "state"
 ROOT.mkdir(exist_ok=True)
 REPORT_PATH = ROOT / "official_notice_discovery.json"
@@ -181,12 +183,51 @@ out["reader_content_changed_since_previous_check_unverified"] = bool(known.get("
 if out["reader_content_changed_since_previous_check_unverified"]:
     out["attention_required"] = True
 
+# A known secondary listing provides an independent deadline-change *lead*.
+# It is never authority for acceptance/closure; official PDFs and notice govern.
+SECONDARY_TENDER_URL = "https://michraz360.co.il/michraz/42LGVSPi3O1"
+BASELINE_OFFICIAL_PDF_SHA256 = "77839f978d7a256507edc3b4392ade6d6e38303ff26bae63461fc84ea0a9829e"
+BASELINE_OFFICIAL_DEADLINE = "2026-12-16"
+secondary = {"url": SECONDARY_TENDER_URL, "official_source": False,
+             "source_accessible": False, "official_deadline_verified": False,
+             "baseline_official_deadline": BASELINE_OFFICIAL_DEADLINE,
+             "date_leads": [], "new_conflicting_dates": [], "requires_official_confirmation": True}
+try:
+    response = s.get(SECONDARY_TENDER_URL, timeout=20, allow_redirects=True)
+    secondary["http_status"] = response.status_code
+    secondary["source_accessible"] = (response.status_code == 200 and
+        urlparse(response.url).hostname == "michraz360.co.il" and len(response.content) < 2_000_000)
+    if secondary["source_accessible"]:
+        parsed_secondary = extract_deadline_leads(response.text)
+        secondary.update(parsed_secondary)
+        secondary["page_parsed"] = bool(parsed_secondary["title_matched"])
+    else:
+        secondary["error"] = "Listing unavailable or redirected away from expected host"
+except requests.RequestException as exc:
+    secondary["error"] = type(exc).__name__ + ": " + str(exc)[:140]
+
+# The baseline applies only if the *same original government PDF* was
+# successfully retrieved. A changed PDF needs a fresh document-level review.
+official_pdf = next((d for d in out["verified_official_pdfs"]
+                     if d["url"] == PDF and d.get("pdf_verified")), {})
+secondary["baseline_pdf_unchanged"] = official_pdf.get("sha256") == BASELINE_OFFICIAL_PDF_SHA256
+conflicts = sorted({d["date"] for d in secondary["date_leads"]
+                    if d["date"] != BASELINE_OFFICIAL_DEADLINE}) if secondary["baseline_pdf_unchanged"] else []
+previous_conflicts = set(known.get("secondary_conflicting_dates_seen", []))
+secondary["conflicting_with_unchanged_official_pdf"] = conflicts
+secondary["new_conflicting_dates"] = sorted(set(conflicts) - previous_conflicts)
+secondary["attention_required"] = bool(secondary["new_conflicting_dates"])
+if secondary["attention_required"]:
+    out["attention_required"] = True
+out["secondary_deadline_signal"] = secondary
+
 save(REPORT_PATH, out)
 save(SNAPSHOT_PATH, {
     "last_checked_at_utc": out["checked_at_utc"],
     "seen_urls": sorted(seen_urls | candidates),
     "seen_sha256": sorted(seen_hashes | {x["sha256"] for x in out["verified_official_pdfs"] if x.get("pdf_verified")}),
     "reader_sha256": reader_hash or known.get("reader_sha256"),
+    "secondary_conflicting_dates_seen": sorted(previous_conflicts | set(conflicts)),
 })
 print(json.dumps({"checked_at_utc":out["checked_at_utc"],
                   "sources":[(x["source"],x.get("http_status"),x.get("indexed_official_urls"),x.get("error"))
