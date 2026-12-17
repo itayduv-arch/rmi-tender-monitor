@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T07:41:50.522674+00:00",
+  "checked_at_utc": "2026-12-17T19:57:59.178253+00:00",
   "source": "official Ministry of Health registries API and official 2025 report",
   "api_url": "https://registries.health.gov.il/api/Institutions/GetInstitutions",
   "report_url": "https://www.gov.il/BlobFolder/reports/licensed-inpatient-hospital-beds-dec-2025/he/files_publications_units_info_beds2025_dec2025.pdf",
@@ -11,8 +11,8 @@
       "cityName": "תל אביב - יפו",
       "districtName": "תל-אביב",
       "fullAddress": "הברזל 24, תל אביב - יפו ",
-      "startDate": "2026-09-01T00:00:00",
-      "endDate": "2026-12-01T00:00:00",
+      "startDate": "2026-12-01T00:00:00",
+      "endDate": "2027-03-01T00:00:00",
       "status": "בתוקף",
       "ownershipName": "פרטי"
     },
@@ -23,8 +23,8 @@
       "cityName": "תל אביב - יפו",
       "districtName": "תל-אביב",
       "fullAddress": "הברזל 9 א', תל אביב - יפו ",
-      "startDate": "2026-01-01T00:00:00",
-      "endDate": "2026-12-01T00:00:00",
+      "startDate": "2026-12-01T00:00:00",
+      "endDate": "2027-03-01T00:00:00",
       "status": "בתוקף",
       "ownershipName": "פרטי"
     },
@@ -35,8 +35,8 @@
       "cityName": "נתניה",
       "districtName": "מרכז",
       "fullAddress": "גבורי ישראל 7, נתניה ",
-      "startDate": "2026-09-01T00:00:00",
-      "endDate": "2026-11-01T00:00:00",
+      "startDate": "2026-11-01T00:00:00",
+      "endDate": "2027-01-01T00:00:00",
       "status": "בתוקף",
       "ownershipName": "פרטי"
     },
@@ -47,8 +47,8 @@
       "cityName": "תל אביב - יפו",
       "districtName": "תל-אביב",
       "fullAddress": "הברזל 15, רמת החייל, תל אביב - יפו ",
-      "startDate": "2026-09-01T00:00:00",
-      "endDate": "2026-11-01T00:00:00",
+      "startDate": "2027-01-01T00:00:00",
+      "endDate": "2027-04-01T00:00:00",
       "status": "בתוקף",
       "ownershipName": "פרטי"
     },
@@ -59,8 +59,8 @@
       "cityName": "רחובות",
       "districtName": "מרכז",
       "fullAddress": "יהודה הלוי 36, רחובות 76534",
-      "startDate": "2026-09-01T00:00:00",
-      "endDate": "2026-12-01T00:00:00",
+      "startDate": "2026-12-01T00:00:00",
+      "endDate": "2027-02-01T00:00:00",
       "status": "בתוקף",
       "ownershipName": "פרטי"
     },
@@ -71,8 +71,8 @@
       "cityName": "תל אביב - יפו",
       "districtName": "תל-אביב",
       "fullAddress": "ברודצקי 43, תל אביב - יפו ",
-      "startDate": "2026-10-01T00:00:00",
-      "endDate": "2027-01-01T00:00:00",
+      "startDate": "2027-01-01T00:00:00",
+      "endDate": "2027-04-01T00:00:00",
       "status": "בתוקף",
       "ownershipName": "פרטי"
     },
@@ -83,8 +83,8 @@
       "cityName": "תל אביב - יפו",
       "districtName": "תל-אביב",
       "fullAddress": "אינשטיין 40, קניון רמת אביב, תל אביב - יפו ",
-      "startDate": "2026-09-01T00:00:00",
-      "endDate": "2026-12-01T00:00:00",
+      "startDate": "2026-12-01T00:00:00",
+      "endDate": "2027-01-01T00:00:00",
       "status": "בתוקף",
       "ownershipName": "פרטי"
     },
@@ -107,8 +107,8 @@
       "cityName": "תל אביב - יפו",
       "districtName": "תל-אביב",
       "fullAddress": "הברזל 15, תל אביב - יפו ",
-      "startDate": "2026-08-01T00:00:00",
-      "endDate": "2026-11-01T00:00:00",
+      "startDate": "2026-11-01T00:00:00",
+      "endDate": "2027-02-01T00:00:00",
       "status": "בתוקף",
       "ownershipName": "פרטי"
     },
@@ -119,8 +119,8 @@
       "cityName": "תל אביב - יפו",
       "districtName": "תל-אביב",
       "fullAddress": "הברזל 31, רמת החייל, תל אביב - יפו ",
-      "startDate": "2026-08-01T00:00:00",
-      "endDate": "2026-11-01T00:00:00",
+      "startDate": "2026-11-01T00:00:00",
+      "endDate": "2027-05-01T00:00:00",
       "status": "בתוקף",
       "ownershipName": "פרטי"
     },
@@ -143,8 +143,8 @@
       "cityName": "תל אביב - יפו",
       "districtName": "תל-אביב",
       "fullAddress": "הברזל 28, רמת החייל, תל אביב - יפו ",
-      "startDate": "2026-10-01T00:00:00",
-      "endDate": "2027-01-01T00:00:00",
+      "startDate": "2027-01-01T00:00:00",
+      "endDate": "2027-04-01T00:00:00",
       "status": "בתוקף",
       "ownershipName": "פרטי"
     },
@@ -155,8 +155,8 @@
       "cityName": "תל אביב - יפו",
       "districtName": "תל-אביב",
       "fullAddress": "הברזל 15, רמת החייל, תל אביב - יפו ",
-      "startDate": "2026-08-01T00:00:00",
-      "endDate": "2026-11-01T00:00:00",
+      "startDate": "2026-11-01T00:00:00",
+      "endDate": "2027-02-01T00:00:00",
       "status": "בתוקף",
       "ownershipName": "פרטי"
     },
@@ -256,53 +256,17 @@
     "maxResults": "int",
     "institutionsList": "list"
   },
-  "api_total_rows": 2170,
+  "api_total_rows": 2173,
   "api_effective_page_size": 1000,
   "api_pages_fetched": [
     0,
     1,
     2
   ],
-  "api_received_records": 2170,
+  "api_received_records": 2173,
   "api_complete": true,
   "api_records_from_current_report_at_least_one": true,
   "current_facilities_date_status_mismatch": [
-    {
-      "code": "53740",
-      "name": "ד\"ר לוינגר מרכזים רפואיים רמת החייל (לשעבר עתידים)",
-      "endDate": "2026-12-01T00:00:00",
-      "status": "בתוקף"
-    },
-    {
-      "code": "53754",
-      "name": "חדר ניתוח יום הברזל",
-      "endDate": "2026-12-01T00:00:00",
-      "status": "בתוקף"
-    },
-    {
-      "code": "53743",
-      "name": "חדר ניתוח פולג בע\"מ",
-      "endDate": "2026-11-01T00:00:00",
-      "status": "בתוקף"
-    },
-    {
-      "code": "53747",
-      "name": "טי.אל.וי מדיקל סנטר TLV",
-      "endDate": "2026-11-01T00:00:00",
-      "status": "בתוקף"
-    },
-    {
-      "code": "53708",
-      "name": "מדילי בע\"מ",
-      "endDate": "2026-12-01T00:00:00",
-      "status": "בתוקף"
-    },
-    {
-      "code": "53726",
-      "name": "מרכז רפואי רמת אביב",
-      "endDate": "2026-12-01T00:00:00",
-      "status": "בתוקף"
-    },
     {
       "code": "53742",
       "name": "מרכז רפואי שער העיר",
@@ -310,27 +274,9 @@
       "status": "בתוקף"
     },
     {
-      "code": "53733",
-      "name": "מרפאה כירורגית שוורץ - ארד בע\"מ",
-      "endDate": "2026-11-01T00:00:00",
-      "status": "בתוקף"
-    },
-    {
-      "code": "53744",
-      "name": "מרפאה לכירורגיה קטנה של ד\"ר רם אברהמי",
-      "endDate": "2026-11-01T00:00:00",
-      "status": "בתוקף"
-    },
-    {
       "code": "53750",
       "name": "מרפאת ד\"ר דב קליין",
       "endDate": "2026-07-01T00:00:00",
-      "status": "בתוקף"
-    },
-    {
-      "code": "53713",
-      "name": "מרפאת עין טל",
-      "endDate": "2026-11-01T00:00:00",
       "status": "בתוקף"
     }
   ],

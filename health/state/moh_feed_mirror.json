@@ -1,11 +1,16 @@
 {
-  "checked_at_utc": "2026-12-17T07:43:30.461973+00:00",
+  "checked_at_utc": "2026-12-17T19:59:45.077102+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "דרוש/ה אזרח/ית ותיק/ה למעבדות בריה\"צ ת\"א",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81111491-",
+      "verified_original_document": false
+    },
     {
       "title": "דוח ניטור מחוללי תחלואה נשימתית לשבוע 49 שהסתיים בתאריך 12.12.2026",
       "official_url": "https://www.gov.il/he/departments/publications/reports/flu-12122026",
@@ -59,11 +64,6 @@
     {
       "title": "סטודנט/ית (אגף פיקוח קופ\"ח ושב\"ן)",
       "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-81069962",
-      "verified_original_document": false
-    },
-    {
-      "title": "מנהל/ת ענף (אם וילוד)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-80017622",
       "verified_original_document": false
     }
   ],
