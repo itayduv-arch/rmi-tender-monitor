@@ -23,6 +23,12 @@ class DeadlineSignalTests(unittest.TestCase):
         self.assertIn("2026-12-16", [x["date"] for x in leads])
         self.assertTrue(any(x["evidence"] == "extension_language" for x in leads))
 
+    def test_public_reader_markdown_is_only_a_date_lead(self):
+        markdown = f"Title: {TITLE}\\nURL Source: https://michraz360.co.il/michraz/42LGVSPi3O1\\nMarkdown Content:\\n# {TITLE}\\nמועד הגשה 16.01.2027"
+        parsed = extract_deadline_leads(markdown)
+        self.assertTrue(parsed["title_matched"])
+        self.assertIn("2027-01-16", [x["date"] for x in parsed["date_leads"]])
+
     def test_unrelated_tender_cannot_trigger(self):
         html = "<h1>מכרז רכש ציוד למרפאה בתל אביב</h1><p>מועד הגשה 16/01/2027</p>"
         self.assertEqual(extract_deadline_leads(html)["date_leads"], [])
