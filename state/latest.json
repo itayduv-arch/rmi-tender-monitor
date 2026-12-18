@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "checked_at_utc": "2026-12-17T20:34:43.329951+00:00",
+  "checked_at_utc": "2026-12-18T20:32:19.022114+00:00",
   "source_host": "apps.land.gov.il",
   "api_base": "https://apps.land.gov.il/MichrazimSite/api/",
   "status": "ok",
@@ -190,7 +190,7 @@
       "pdf_count_expected": 8,
       "pdf_count_verified": 8,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-17T20:37:53.659261+00:00",
+      "browser_checked_at_utc": "2026-12-18T20:35:49.730016+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -417,7 +417,7 @@
       "pdf_count_expected": 10,
       "pdf_count_verified": 10,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-17T20:37:53.659261+00:00",
+      "browser_checked_at_utc": "2026-12-18T20:35:49.730016+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -645,7 +645,7 @@
       "pdf_count_expected": 10,
       "pdf_count_verified": 10,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-17T20:37:53.659261+00:00",
+      "browser_checked_at_utc": "2026-12-18T20:35:49.730016+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -761,7 +761,7 @@
       "pdf_count_expected": 4,
       "pdf_count_verified": 4,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-17T20:37:53.659261+00:00",
+      "browser_checked_at_utc": "2026-12-18T20:35:49.730016+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -1790,462 +1790,7 @@
     },
     "coverage_warning": "Kfar Azar belongs to Ramat Gan; aliases גני אזר/גני אז״ר are included, and broader Ramat Gan residential entries are reviewed separately. Ganei Yehuda name matches are reviewed separately and all Savyon code 587 residential rows remain in the Savyon review pool. Nof Yam and nearby name matches are separate from the Herzliya municipality review pool (code 6400 is a discovery clue). A record without a locality label may require parcel/map confirmation; zero verified entries does not prove no tender exists. CBS locality codes and name aliases for newly watched villages are discovery clues; confirm with RMI tender details and never treat a zero count as exhaustive."
   },
-  "changes": [
-    {
-      "tender": "182/2025",
-      "field": "MichrazFullDocument",
-      "previous": {
-        "MichrazID": 20250182,
-        "Size": 855297,
-        "FileType": "application/pdf",
-        "RowID": -1,
-        "Teur": "מסמך הפרסום המלא",
-        "DocName": "מסמך הפרסום המלא.pdf",
-        "UpdateDate": "2026-10-29T08:58:26.147+02:00",
-        "Url": null,
-        "MahutMismachID": 0,
-        "PirsumType": 2
-      },
-      "current": {
-        "MichrazID": 20250182,
-        "Size": 960757,
-        "FileType": "application/pdf",
-        "RowID": -1,
-        "Teur": "מסמך הפרסום המלא",
-        "DocName": "מסמך הפרסום המלא.pdf",
-        "UpdateDate": "2026-12-17T14:05:37.77+02:00",
-        "Url": null,
-        "MahutMismachID": 0,
-        "PirsumType": 2
-      }
-    },
-    {
-      "tender": "182/2025",
-      "field": "PtichaDate",
-      "previous": "2026-11-25T00:00:00+02:00",
-      "current": "2027-02-14T00:00:00+02:00"
-    },
-    {
-      "tender": "182/2025",
-      "field": "SgiraDate",
-      "previous": "2026-12-30T12:00:00+02:00",
-      "current": "2027-04-19T12:00:00+03:00"
-    },
-    {
-      "tender": "182/2025",
-      "field": "StatusMichrazMurchav",
-      "previous": 2,
-      "current": 1
-    },
-    {
-      "tender": "182/2025",
-      "field": "UpdateDate",
-      "previous": "2026-10-29T08:58:20.683+02:00",
-      "current": "2026-12-17T14:05:31.63+02:00"
-    },
-    {
-      "tender": "182/2025",
-      "field": "documents",
-      "added": [
-        {
-          "RowID": 142645,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-12-17T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142646,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-10-29T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142647,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-08-09T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142648,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-04-27T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142649,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-03-16T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142650,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2025-12-09T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142651,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2025-10-22T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142652,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2025-08-27T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142653,
-          "DocName": "פרסום ראשון.pdf",
-          "Teur": "פרסום ראשון",
-          "UpdateDate": "2025-04-30T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        }
-      ],
-      "removed": [
-        {
-          "RowID": 136377,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-10-29T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 136378,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-08-09T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 136379,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-04-27T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 136380,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-03-16T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 136381,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2025-12-09T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 136382,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2025-10-22T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 136383,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2025-08-27T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 136384,
-          "DocName": "פרסום ראשון.pdf",
-          "Teur": "פרסום ראשון",
-          "UpdateDate": "2025-04-30T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        }
-      ],
-      "modified": []
-    },
-    {
-      "tender": "182/2025",
-      "field": "official_message",
-      "previous": "המכרז טרם נפתח להגשת הצעות,עדיין לא פורסמה חוברת למכרז",
-      "current": "המכרז טרם נפתח להגשת הצעות"
-    },
-    {
-      "tender": "182/2025",
-      "field": "pdf_document_content_sha256",
-      "document_key": "full_publication",
-      "previous_hash": "667cd167740b55e3e332c68455815261df56ff4d97194138cc243e66221c8628",
-      "current_hash": "99f23019566e37ba20e7e966c725c4adaa4bed3c16aec4ac2d55e0cddd3abb0f"
-    },
-    {
-      "tender": "149/2025",
-      "field": "MichrazFullDocument",
-      "previous": {
-        "MichrazID": 20250149,
-        "Size": 853837,
-        "FileType": "application/pdf",
-        "RowID": -1,
-        "Teur": "מסמך הפרסום המלא",
-        "DocName": "מסמך הפרסום המלא.pdf",
-        "UpdateDate": "2026-11-16T13:15:47.15+02:00",
-        "Url": null,
-        "MahutMismachID": 0,
-        "PirsumType": 2
-      },
-      "current": {
-        "MichrazID": 20250149,
-        "Size": 958829,
-        "FileType": "application/pdf",
-        "RowID": -1,
-        "Teur": "מסמך הפרסום המלא",
-        "DocName": "מסמך הפרסום המלא.pdf",
-        "UpdateDate": "2026-12-17T14:03:37.523+02:00",
-        "Url": null,
-        "MahutMismachID": 0,
-        "PirsumType": 2
-      }
-    },
-    {
-      "tender": "149/2025",
-      "field": "PtichaDate",
-      "previous": "2026-12-01T00:00:00+02:00",
-      "current": "2027-01-11T00:00:00+02:00"
-    },
-    {
-      "tender": "149/2025",
-      "field": "SgiraDate",
-      "previous": "2026-12-30T12:00:00+02:00",
-      "current": "2027-02-15T12:00:00+02:00"
-    },
-    {
-      "tender": "149/2025",
-      "field": "StatusMichrazMurchav",
-      "previous": 2,
-      "current": 1
-    },
-    {
-      "tender": "149/2025",
-      "field": "UpdateDate",
-      "previous": "2026-11-16T13:15:43.15+02:00",
-      "current": "2026-12-17T14:03:31.433+02:00"
-    },
-    {
-      "tender": "149/2025",
-      "field": "documents",
-      "added": [
-        {
-          "RowID": 142636,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-12-17T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142637,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-11-16T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142638,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-07-21T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142639,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-04-13T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142640,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-02-09T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142641,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2025-11-24T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142642,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2025-10-22T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142643,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2025-07-16T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 142644,
-          "DocName": "פרסום ראשון.pdf",
-          "Teur": "פרסום ראשון",
-          "UpdateDate": "2025-04-30T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        }
-      ],
-      "removed": [
-        {
-          "RowID": 138274,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-11-16T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 138275,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-07-21T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 138276,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-04-13T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 138277,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2026-02-09T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 138278,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2025-11-24T00:00:00+02:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 138279,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2025-10-22T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 138280,
-          "DocName": "פרסום דחיית מועדים.pdf",
-          "Teur": "פרסום דחיית מועדים",
-          "UpdateDate": "2025-07-16T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        },
-        {
-          "RowID": 138281,
-          "DocName": "פרסום ראשון.pdf",
-          "Teur": "פרסום ראשון",
-          "UpdateDate": "2025-04-30T00:00:00+03:00",
-          "PirsumType": 3,
-          "MahutMismachID": 0,
-          "FileType": "application/pdf"
-        }
-      ],
-      "modified": []
-    },
-    {
-      "tender": "149/2025",
-      "field": "official_message",
-      "previous": "המכרז טרם נפתח להגשת הצעות,עדיין לא פורסמה חוברת למכרז",
-      "current": "המכרז טרם נפתח להגשת הצעות"
-    },
-    {
-      "tender": "149/2025",
-      "field": "pdf_document_content_sha256",
-      "document_key": "full_publication",
-      "previous_hash": "d0db97232bcf98f2d284abf87fda6c835536b71d995f262cc917e38de298f797",
-      "current_hash": "dc5df55d825f6a1855a302fb6718cc14864dba4c82f44a845200507991112edd"
-    }
-  ],
+  "changes": [],
   "errors": [],
   "notes": [
     "No submission-open claim without direct official confirmation of an active application form.",
@@ -2254,7 +1799,7 @@
   "search_rows": 10271,
   "pdf_complete": true,
   "verified_coverage": "All named tender detail endpoints and complete RMI search were readable.",
-  "changes_count": 16,
+  "changes_count": 0,
   "browser_coverage_verified": 4,
   "browser_coverage_expected": 4,
   "browser_coverage_complete": true
