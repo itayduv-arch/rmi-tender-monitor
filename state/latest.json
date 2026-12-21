@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "checked_at_utc": "2026-12-20T20:06:22.434065+00:00",
+  "checked_at_utc": "2026-12-21T23:01:58.292321+00:00",
   "source_host": "apps.land.gov.il",
   "api_base": "https://apps.land.gov.il/MichrazimSite/api/",
   "status": "ok",
@@ -190,7 +190,7 @@
       "pdf_count_expected": 8,
       "pdf_count_verified": 8,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-20T20:10:00.489415+00:00",
+      "browser_checked_at_utc": "2026-12-21T23:05:35.469900+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -417,7 +417,7 @@
       "pdf_count_expected": 10,
       "pdf_count_verified": 10,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-20T20:10:00.489415+00:00",
+      "browser_checked_at_utc": "2026-12-21T23:05:35.469900+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -645,7 +645,7 @@
       "pdf_count_expected": 10,
       "pdf_count_verified": 10,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-20T20:10:00.489415+00:00",
+      "browser_checked_at_utc": "2026-12-21T23:05:35.469900+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -654,11 +654,11 @@
       "MichrazID": 20260112,
       "MichrazName": "112/2026",
       "PirsumDate": "2026-05-06T00:00:00+03:00",
-      "PtichaDate": "2026-12-01T00:00:00+02:00",
-      "SgiraDate": "2026-12-30T12:00:00+02:00",
-      "UpdateDate": "2026-11-29T15:31:04.087+02:00",
+      "PtichaDate": "2027-02-22T00:00:00+02:00",
+      "SgiraDate": "2027-04-26T12:00:00+03:00",
+      "UpdateDate": "2026-12-21T10:00:35.077+02:00",
       "StatusMichraz": 1,
-      "StatusMichrazMurchav": 2,
+      "StatusMichrazMurchav": 1,
       "ReadyForHagasha": null,
       "YechidotDiur": 1,
       "KodYeudMichraz": 1,
@@ -671,12 +671,12 @@
       "SchumHishtatfut": null,
       "MichrazFullDocument": {
         "MichrazID": 20260112,
-        "Size": 320871,
+        "Size": 425376,
         "FileType": "application/pdf",
         "RowID": -1,
         "Teur": "מסמך הפרסום המלא",
         "DocName": "מסמך הפרסום המלא.pdf",
-        "UpdateDate": "2026-11-29T15:31:06.967+02:00",
+        "UpdateDate": "2026-12-21T10:00:40.353+02:00",
         "Url": null,
         "MahutMismachID": 0,
         "PirsumType": 2
@@ -686,10 +686,19 @@
       "MatziaCanLimit": false,
       "location_label": "כפר טרומן",
       "official_url": "https://apps.land.gov.il/MichrazimSite/#/michraz/20260112",
-      "official_message": "המכרז טרם נפתח להגשת הצעות,עדיין לא פורסמה חוברת למכרז",
+      "official_message": "המכרז טרם נפתח להגשת הצעות",
       "documents": [
         {
-          "RowID": 139544,
+          "RowID": 143159,
+          "DocName": "פרסום דחיית מועדים.pdf",
+          "Teur": "פרסום דחיית מועדים",
+          "UpdateDate": "2026-12-21T00:00:00+02:00",
+          "PirsumType": 3,
+          "MahutMismachID": 0,
+          "FileType": "application/pdf"
+        },
+        {
+          "RowID": 143160,
           "DocName": "פרסום דחיית מועדים.pdf",
           "Teur": "פרסום דחיית מועדים",
           "UpdateDate": "2026-11-29T00:00:00+02:00",
@@ -698,7 +707,7 @@
           "FileType": "application/pdf"
         },
         {
-          "RowID": 139545,
+          "RowID": 143161,
           "DocName": "פרסום דחיית מועדים.pdf",
           "Teur": "פרסום דחיית מועדים",
           "UpdateDate": "2026-08-16T00:00:00+03:00",
@@ -707,7 +716,7 @@
           "FileType": "application/pdf"
         },
         {
-          "RowID": 139546,
+          "RowID": 143162,
           "DocName": "פרסום ראשון.pdf",
           "Teur": "פרסום ראשון",
           "UpdateDate": "2026-05-06T00:00:00+03:00",
@@ -716,40 +725,49 @@
           "FileType": "application/pdf"
         }
       ],
-      "document_count": 3,
+      "document_count": 4,
       "submission_state": "not_open_according_to_official_message",
-      "fingerprint": "c382d30ab1f0f66b5227299513725d9d9b6227aec5f960e3ac598e808f37c997",
+      "fingerprint": "d7f803602a2150fc776b8bc4435121d189e2fbaeca10aeab088bf67ef73e0c56",
       "pdf_checks": {
         "full_publication": {
-          "sha256": "3619b56a8b8e78dca43d734b8cdabb12ae7f39dcd783a43e0fa3bedfd9864d4e",
-          "bytes": 320871,
+          "sha256": "99690eb3b629c1e77d590298e2945330d4fa8572672ab2f21b0eed07e308053d",
+          "bytes": 425376,
           "document_title": "מסמך הפרסום המלא",
-          "document_update_date": "2026-11-29T15:31:06.967+02:00",
-          "pages": 3,
-          "text_excerpt_unreviewed": "מקוון מכרז\nמועדים דחיית\n פומבי במכרז הצעות לקבלת הזמנה\n חכירה זכויות לרכישת\n מתחמים 1 ב ד\"יח 1 לבניית\nטרומן בכפר קרקע צמודת/נמוכה בבנייה\n112/2026/מר מספר מכרז\n:להלן כמפורט מועדים דחיית על בזאת מודיעה ישראל מקרקעי רשות\n.01/12/2026 מתאריך החל הרשות מאתר להוריד ניתן המכרז חוברת את\n  בצהריים 12:00 בשעה 30/12/2026 לתאריך עד הינו ההצעות להגשת האחרון המועד\n.בדיוק\n.שינוי כל חל לא שפורסמו המכרז תנאי ביתר\nישראל מקרקעי רשות\nמרכז עסקי מרחב\n29/11/2026 מקוון מכרז\nמועדים דחיית\n פומבי במכרז הצעות לקבלת הזמנה\n חכירה זכויות לרכישת\n מתחמים 1 ב ד\"יח 1 לבניית\nטרומן בכפר קרקע צמודת/נמוכה בבנייה\n112/2026/מר מספר מכרז\n:להלן כמפורט מועדים דחיית על בזאת מודיעה ישראל מקרקעי רשות\n.04/10/2026 מתאריך החל הרשות מאתר להוריד ניתן המכרז חוברת את\n  בצהריים 12:00 בשעה 07/12/2026 לתאריך עד הינו ההצעות להגשת האחרון המועד\n.בדיוק\n.שינוי כל חל לא שפורסמו המכרז תנאי ביתר\nישראל מקרקעי רשות\nמרכז עסקי מרחב\n16/08/2026 מקוון מכרז\n פומבי במכרז הצעות לקבלת הזמנה\n חכירה זכויות לרכישת\n מתחמים 1 ב ד\"יח 1 לבניית\nטרומן בכפר קרקע צמודת/נמוכה בבנייה\n112/2026/מר מספר מכרז\n עם שנים  98  – ל חכירה חוזה על לחתימה הצעות בזה מזמינה\"(, הרשות: \"להלן )ישראל מקרקעי רשות\n.שנים  98  לעוד להארכה אופציה\n.המכרז בחוברת יפורסמו המכרז פרטי יתר. למגורים קרקע צמודת/נמוכה בנייה הינו המגרשים יעוד\n כל ללא בחוברת ולעיין להוריד ניתן. 01/07/2026 ביום י\"רמ של האינטרנט באתר תפורסם המכרז חוברת\n.תמורה\n.מקוונת מכרזים מערכת באמצעות תתבצע ההצעות הגשת\n המכרזים במערכת במלואן תימצאנה ההצעות להגשת האחרון במועד אשר הצעות רק תשתתפנה במכרז\n.המקוונת\n.בצהריים 12:00 השעה עד 07/09/2026 בתאריך הצעות להגשת האחרון המועד\n.ההצעות להגשת האחרון במועד אוטומטי באופן תינעל המקוונת המכרזים מערכת\n.המקוונת המכרזים במערכת הצעתו את להגיש מהמציע נמנע כלשהי טכנית תקלה בשל כי טענה תתקבל לא\n באתר ההצעה הגשת ביצוע הליך תחילת בעת\". זמין ממשל \"באתר מראש הרשמה דורשת במכרז ההשתתפות\n הליך לבצע יידרש שם\", זמין ממשל \"למערכת אוטומטי באופן המשתמש יועבר, ישראל מקרקעי רשות\n.ההצעה הגשת הליך השלמת לשם ישראל מקרקעי רשות לאתר אוטומטי באופן יועבר ההליך בסיום. הזדהות\n באמצעות )זמין בממשל ההזדהות אותה באמצעות המקוונת המכרזים במערכת תוגש אשר הצעה כל כי מודגש\n אשר ההצעה היא המשתמש אותו ידי על שתוגש האחרונה ההצעה. קודמתה את תעדכן(, המשתמש אותו\n.יפסלו, המשתמש אותו ידי על שהוגשו ככל קודמות והצעות המכרזים ועדת בפני לדיון תובא\n שתימצא ככל, הצעות להגשת האחרון המועד לרבות, הנזכרים מהמועדים אחד כל לשנות רשאית הרשות\n.הבלעדי דעתה שיקול פי על לנכון\n לגבי ולא תוכנו מבחינת לא, שהיא צורה בכל הרשות את לחייב כדי בו באמור ואין בלבד לידיעה הינו זה פרסום\n.נספחיה כל על המכרז בחוברת יופיעו אשר אלה הם המחייבים התנאים. בו הנזכרים המועדים\n.סגירתו למועד עד במכרז שינוי כל בגין י\"רמ באתר להתעדכן המציעים על\n.17:30-16:00 'ב, 13:00-8:00 'ד',ב: קהל קבלת זמני\n*.5575 / 03-9533333 טלפון, א\"ת, הממשלה קריית, 125 בגין מנחם, ישראל מקרקעי רשות\n.קהל קבלת תתקיים לא המועד וחול חג בערבי\nישראל מקרקעי רשות\nמרכז עסקי מרחב\n06/05/2026",
+          "document_update_date": "2026-12-21T10:00:40.353+02:00",
+          "pages": 4,
+          "text_excerpt_unreviewed": "מקוון מכרז\nמועדים דחיית\n פומבי במכרז הצעות לקבלת הזמנה\n חכירה זכויות לרכישת\nאחד במתחם ד\"יח 1 לבניית\nטרומן בכפר קרקע צמודת/נמוכה בבנייה\n112/2026/מר מספר מכרז\n:להלן כמפורט מועדים דחיית על בזאת מודיעה ישראל מקרקעי רשות\n.22/02/2027 מתאריך החל הרשות מאתר להוריד ניתן המכרז חוברת את\n  בצהריים 12:00 בשעה 26/04/2027 לתאריך עד הינו ההצעות להגשת האחרון המועד\n.בדיוק\n.שינוי כל חל לא שפורסמו המכרז תנאי ביתר\nישראל מקרקעי רשות\nמרכז עסקי מרחב\n21/12/2026 מקוון מכרז\nמועדים דחיית\n פומבי במכרז הצעות לקבלת הזמנה\n חכירה זכויות לרכישת\n מתחמים 1 ב ד\"יח 1 לבניית\nטרומן בכפר קרקע צמודת/נמוכה בבנייה\n112/2026/מר מספר מכרז\n:להלן כמפורט מועדים דחיית על בזאת מודיעה ישראל מקרקעי רשות\n.01/12/2026 מתאריך החל הרשות מאתר להוריד ניתן המכרז חוברת את\n  בצהריים 12:00 בשעה 30/12/2026 לתאריך עד הינו ההצעות להגשת האחרון המועד\n.בדיוק\n.שינוי כל חל לא שפורסמו המכרז תנאי ביתר\nישראל מקרקעי רשות\nמרכז עסקי מרחב\n29/11/2026 מקוון מכרז\nמועדים דחיית\n פומבי במכרז הצעות לקבלת הזמנה\n חכירה זכויות לרכישת\n מתחמים 1 ב ד\"יח 1 לבניית\nטרומן בכפר קרקע צמודת/נמוכה בבנייה\n112/2026/מר מספר מכרז\n:להלן כמפורט מועדים דחיית על בזאת מודיעה ישראל מקרקעי רשות\n.04/10/2026 מתאריך החל הרשות מאתר להוריד ניתן המכרז חוברת את\n  בצהריים 12:00 בשעה 07/12/2026 לתאריך עד הינו ההצעות להגשת האחרון המועד\n.בדיוק\n.שינוי כל חל לא שפורסמו המכרז תנאי ביתר\nישראל מקרקעי רשות\nמרכז עסקי מרחב\n16/08/2026 מקוון מכרז\n פומבי במכרז הצעות לקבלת הזמנה\n חכירה זכויות לרכישת\n מתחמים 1 ב ד\"יח 1 לבניית\nטרומן בכפר קרקע צמודת/נמוכה בבנייה\n112/2026/מר מספר מכרז\n עם שנים  98  – ל חכירה חוזה על לחתימה הצעות בזה מזמינה\"(, הרשות: \"להלן )ישראל מקרקעי רשות\n.שנים  98  לעוד להארכה אופציה\n.המכרז בחוברת יפורסמו המכרז פרטי יתר. למגורים קרקע צמודת/נמוכה בנייה הינו המגרשים יעוד\n כל ללא בחוברת ולעיין להוריד ניתן. 01/07/2026 ביום י\"רמ של האינטרנט באתר תפורסם המכרז חוברת\n.תמורה\n.מקוונת מכרזים מערכת באמצעות תתבצע ההצעות הגשת\n המכרזים במערכת במלואן תימצאנה ההצעות להגשת האחרון במועד אשר הצעות רק תשתתפנה במכרז\n.המקוונת\n.בצהריים 12:00 השעה עד 07/09/2026 בתאריך הצעות להגשת האחרון המועד\n.ההצעות להגשת האחרון במועד אוטומטי באופן תינעל המקוונת המכרזים מערכת\n.המקוונת המכרזים במערכת הצעתו את להגיש מהמציע נמנע כלשהי טכנית תקלה בשל כי טענה תתקבל לא\n באתר ההצעה הגשת ביצוע הליך תחילת בעת\". זמין ממשל \"באתר מראש הרשמה דורשת במכרז ההשתתפות\n הליך לבצע יידרש שם\", זמין ממשל \"למערכת אוטומטי באופן המשתמש יועבר, ישראל מקרקעי רשות\n.ההצעה הגשת הליך השלמת לשם ישראל מקרקעי רשות לאתר אוטומטי באופן יועבר ההליך בסיום. הזדהות\n באמצעות )זמין בממשל ההזדהות אותה באמצעות המקוונת המכרזים במערכת תוגש אשר הצעה כל כי מודגש\n אשר ההצעה היא המשתמש אותו ידי על שתוגש האחרונה ההצעה. קודמתה את תעדכן(, המשתמש אותו\n.יפסלו, המשתמש אותו ידי על שהוגשו ככל קודמות והצעות המכרזים ועדת בפני לדיון תובא\n שתימצא ככל, הצעות להגשת האחרון המועד לרבות, הנזכרים מהמועדים אחד כל לשנות רשאית הרשות\n.הבלעדי דעתה שיקול פי על לנכון\n לגבי ולא תוכנו מבחינת לא, שהיא צורה בכל הרשות את לחייב כדי בו באמור ואין בלבד לידיעה הינו זה פרסום\n.נספחיה כל על המכרז בחוברת יופיעו אשר אלה הם המחייבים התנאים. בו הנזכרים המועדים\n.סגירתו למועד עד במכרז שינוי כל בגין י\"רמ באתר להתעדכן המציעים על\n.17:30-16:00 'ב, 13:00-8:00 'ד',ב: קהל קבלת זמני\n*.5575 / 03-9533333 טלפון, א\"ת, הממשלה קריית, 125 בגין מנחם, ישראל מקרקעי רשות\n.קהל קבלת תתקיים לא המועד וחול חג בערבי\nישראל מקרקעי רשות\nמרכז עסקי מרחב\n06/05/2026",
           "text_extraction_succeeded": true
         },
-        "139544": {
-          "sha256": "c0df5478bc13e13ca618fbdb46529169f6a391a3b6af07956223917e21a4ffda",
-          "bytes": 27126,
+        "143159": {
+          "sha256": "c56d6b22da7a5b99c5d40858799faaa5ca17ea72fccebab104a9864223c6b501",
+          "bytes": 27303,
+          "document_title": "פרסום דחיית מועדים",
+          "document_update_date": "2026-12-21T00:00:00+02:00",
+          "pages": 1,
+          "text_excerpt_unreviewed": "מקוון מכרז\nמועדים דחיית\n פומבי במכרז הצעות לקבלת הזמנה\n חכירה זכויות לרכישת\nאחד במתחם ד\"יח 1 לבניית\nטרומן בכפר קרקע צמודת/נמוכה בבנייה\n112/2026/מר מספר מכרז\n:להלן כמפורט מועדים דחיית על בזאת מודיעה ישראל מקרקעי רשות\n.22/02/2027 מתאריך החל הרשות מאתר להוריד ניתן המכרז חוברת את\n  בצהריים 12:00 בשעה 26/04/2027 לתאריך עד הינו ההצעות להגשת האחרון המועד\n.בדיוק\n.שינוי כל חל לא שפורסמו המכרז תנאי ביתר\nישראל מקרקעי רשות\nמרכז עסקי מרחב",
+          "text_extraction_succeeded": true
+        },
+        "143160": {
+          "sha256": "f7599f81a84fe4ab3b94fe01005a3bcd47eabd49f369f2d71fc8a37de6821a2c",
+          "bytes": 54431,
           "document_title": "פרסום דחיית מועדים",
           "document_update_date": "2026-11-29T00:00:00+02:00",
           "pages": 1,
           "text_excerpt_unreviewed": "מקוון מכרז\nמועדים דחיית\n פומבי במכרז הצעות לקבלת הזמנה\n חכירה זכויות לרכישת\n מתחמים 1 ב ד\"יח 1 לבניית\nטרומן בכפר קרקע צמודת/נמוכה בבנייה\n112/2026/מר מספר מכרז\n:להלן כמפורט מועדים דחיית על בזאת מודיעה ישראל מקרקעי רשות\n.01/12/2026 מתאריך החל הרשות מאתר להוריד ניתן המכרז חוברת את\n  בצהריים 12:00 בשעה 30/12/2026 לתאריך עד הינו ההצעות להגשת האחרון המועד\n.בדיוק\n.שינוי כל חל לא שפורסמו המכרז תנאי ביתר\nישראל מקרקעי רשות\nמרכז עסקי מרחב",
           "text_extraction_succeeded": true
         },
-        "139545": {
-          "sha256": "714e9f89f47c2b85cb302825baa3fb48bf472eab25f3aa0602ac2d8436d971b2",
-          "bytes": 54255,
+        "143161": {
+          "sha256": "1e9084e58363a2278f26b5ba7ea453d806df42bedbbaf0da59931e9e2b93cba8",
+          "bytes": 81566,
           "document_title": "פרסום דחיית מועדים",
           "document_update_date": "2026-08-16T00:00:00+03:00",
           "pages": 1,
           "text_excerpt_unreviewed": "מקוון מכרז\nמועדים דחיית\n פומבי במכרז הצעות לקבלת הזמנה\n חכירה זכויות לרכישת\n מתחמים 1 ב ד\"יח 1 לבניית\nטרומן בכפר קרקע צמודת/נמוכה בבנייה\n112/2026/מר מספר מכרז\n:להלן כמפורט מועדים דחיית על בזאת מודיעה ישראל מקרקעי רשות\n.04/10/2026 מתאריך החל הרשות מאתר להוריד ניתן המכרז חוברת את\n  בצהריים 12:00 בשעה 07/12/2026 לתאריך עד הינו ההצעות להגשת האחרון המועד\n.בדיוק\n.שינוי כל חל לא שפורסמו המכרז תנאי ביתר\nישראל מקרקעי רשות\nמרכז עסקי מרחב",
           "text_extraction_succeeded": true
         },
-        "139546": {
-          "sha256": "c062eb37980730e7c82108ff8a640a32616bbe123ba3df7a883fc28b5b119a67",
-          "bytes": 87052,
+        "143162": {
+          "sha256": "b89c40769e945523e8fa71e7807c69e626540c91e3c63e23037f97db24a6edf2",
+          "bytes": 114361,
           "document_title": "פרסום ראשון",
           "document_update_date": "2026-05-06T00:00:00+03:00",
           "pages": 1,
@@ -758,10 +776,10 @@
         }
       },
       "pdf_errors": [],
-      "pdf_count_expected": 4,
-      "pdf_count_verified": 4,
+      "pdf_count_expected": 5,
+      "pdf_count_verified": 5,
       "browser_form_state": "official_page_explicitly_not_open",
-      "browser_checked_at_utc": "2026-12-20T20:10:00.489415+00:00",
+      "browser_checked_at_utc": "2026-12-21T23:05:35.469900+00:00",
       "browser_checked_official_page": true,
       "browser_negative_message_visible": true,
       "browser_visible_links": []
@@ -1076,17 +1094,6 @@
           "PtichaDate": "2024-03-25T14:00:00+02:00"
         },
         {
-          "MichrazID": 20230011,
-          "MichrazName": "11/2023",
-          "Shchuna": "גני אזר",
-          "KodYeshuv": 8600,
-          "KodYeudMichraz": 2,
-          "PirsumDate": "2023-03-02T00:00:00+02:00",
-          "SgiraDate": "2023-08-28T12:00:00+03:00",
-          "PublishedChoveret": true,
-          "PtichaDate": "2023-06-07T00:00:00+03:00"
-        },
-        {
           "MichrazID": 20230049,
           "MichrazName": "49/2023",
           "Shchuna": "גני אז\"ר",
@@ -1118,6 +1125,17 @@
           "SgiraDate": "2023-09-13T12:00:00+03:00",
           "PublishedChoveret": true,
           "PtichaDate": "2023-06-01T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20230011,
+          "MichrazName": "11/2023",
+          "Shchuna": "גני אזר",
+          "KodYeshuv": 8600,
+          "KodYeudMichraz": 2,
+          "PirsumDate": "2023-03-02T00:00:00+02:00",
+          "SgiraDate": "2023-08-28T12:00:00+03:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2023-06-07T00:00:00+03:00"
         }
       ]
     },
@@ -1294,17 +1312,6 @@
           "PtichaDate": "2015-11-30T00:00:00+02:00"
         },
         {
-          "MichrazID": 20150026,
-          "MichrazName": "26/2015",
-          "Shchuna": " ",
-          "KodYeshuv": 8600,
-          "KodYeudMichraz": 1,
-          "PirsumDate": "2015-01-29T00:00:00+02:00",
-          "SgiraDate": "2015-06-29T12:00:00+03:00",
-          "PublishedChoveret": true,
-          "PtichaDate": "2015-03-30T00:00:00+03:00"
-        },
-        {
           "MichrazID": 20150027,
           "MichrazName": "27/2015",
           "Shchuna": " ",
@@ -1316,15 +1323,15 @@
           "PtichaDate": "2015-03-30T00:00:00+03:00"
         },
         {
-          "MichrazID": 20140245,
-          "MichrazName": "245/2014",
-          "Shchuna": " הצנחנים לנכים",
+          "MichrazID": 20150026,
+          "MichrazName": "26/2015",
+          "Shchuna": " ",
           "KodYeshuv": 8600,
           "KodYeudMichraz": 1,
-          "PirsumDate": "2014-08-06T00:00:00+03:00",
-          "SgiraDate": "2014-12-15T12:00:00+02:00",
+          "PirsumDate": "2015-01-29T00:00:00+02:00",
+          "SgiraDate": "2015-06-29T12:00:00+03:00",
           "PublishedChoveret": true,
-          "PtichaDate": "2014-10-06T00:00:00+03:00"
+          "PtichaDate": "2015-03-30T00:00:00+03:00"
         },
         {
           "MichrazID": 20140246,
@@ -1336,6 +1343,17 @@
           "SgiraDate": "2014-12-15T12:00:00+02:00",
           "PublishedChoveret": true,
           "PtichaDate": "2014-09-29T00:00:00+03:00"
+        },
+        {
+          "MichrazID": 20140245,
+          "MichrazName": "245/2014",
+          "Shchuna": " הצנחנים לנכים",
+          "KodYeshuv": 8600,
+          "KodYeudMichraz": 1,
+          "PirsumDate": "2014-08-06T00:00:00+03:00",
+          "SgiraDate": "2014-12-15T12:00:00+02:00",
+          "PublishedChoveret": true,
+          "PtichaDate": "2014-10-06T00:00:00+03:00"
         },
         {
           "MichrazID": 20140247,
@@ -1588,22 +1606,22 @@
           "PtichaDate": "2007-04-17T00:00:00+03:00"
         },
         {
-          "MichrazID": 20070076,
-          "MichrazName": "76/2007",
-          "Shchuna": " רחוב היורה",
+          "MichrazID": 20070077,
+          "MichrazName": "77/2007",
+          "Shchuna": " רחוב קיבוץ גלויות",
           "KodYeshuv": 6400,
-          "KodYeudMichraz": 1,
+          "KodYeudMichraz": 2,
           "PirsumDate": "2007-03-29T00:00:00+02:00",
           "SgiraDate": "2007-05-27T12:00:00+03:00",
           "PublishedChoveret": true,
           "PtichaDate": "2007-04-16T00:00:00+03:00"
         },
         {
-          "MichrazID": 20070077,
-          "MichrazName": "77/2007",
-          "Shchuna": " רחוב קיבוץ גלויות",
+          "MichrazID": 20070076,
+          "MichrazName": "76/2007",
+          "Shchuna": " רחוב היורה",
           "KodYeshuv": 6400,
-          "KodYeudMichraz": 2,
+          "KodYeudMichraz": 1,
           "PirsumDate": "2007-03-29T00:00:00+02:00",
           "SgiraDate": "2007-05-27T12:00:00+03:00",
           "PublishedChoveret": true,
@@ -1698,17 +1716,6 @@
           "PtichaDate": "2000-09-04T00:00:00+03:00"
         },
         {
-          "MichrazID": 20000022,
-          "MichrazName": "22/2000",
-          "Shchuna": " הלבנה פינת הפועל",
-          "KodYeshuv": 6400,
-          "KodYeudMichraz": 2,
-          "PirsumDate": "2000-02-24T00:00:00+02:00",
-          "SgiraDate": "2000-05-07T12:00:00+03:00",
-          "PublishedChoveret": false,
-          "PtichaDate": "2000-02-28T00:00:00+02:00"
-        },
-        {
           "MichrazID": 20000030,
           "MichrazName": "30/2000",
           "Shchuna": "הלבנה פינת הפועל",
@@ -1720,26 +1727,26 @@
           "PtichaDate": "2000-03-06T00:00:00+02:00"
         },
         {
-          "MichrazID": 20000102,
-          "MichrazName": "102/2000",
-          "Shchuna": " נווה עמל",
+          "MichrazID": 20000022,
+          "MichrazName": "22/2000",
+          "Shchuna": " הלבנה פינת הפועל",
           "KodYeshuv": 6400,
           "KodYeudMichraz": 2,
-          "PirsumDate": null,
-          "SgiraDate": "2000-07-23T12:00:00+03:00",
+          "PirsumDate": "2000-02-24T00:00:00+02:00",
+          "SgiraDate": "2000-05-07T12:00:00+03:00",
           "PublishedChoveret": false,
-          "PtichaDate": "2000-06-23T00:00:00+03:00"
+          "PtichaDate": "2000-02-28T00:00:00+02:00"
         },
         {
-          "MichrazID": 20000120,
-          "MichrazName": "120/2000",
-          "Shchuna": " לוחמי הגיטאות",
+          "MichrazID": 20000200,
+          "MichrazName": "200/2000",
+          "Shchuna": " הלבונה פינת הפועל",
           "KodYeshuv": 6400,
           "KodYeudMichraz": 2,
           "PirsumDate": null,
-          "SgiraDate": "2000-07-23T12:00:00+03:00",
+          "SgiraDate": "2000-10-29T12:00:00+02:00",
           "PublishedChoveret": false,
-          "PtichaDate": "2000-06-18T00:00:00+03:00"
+          "PtichaDate": "2000-09-04T00:00:00+03:00"
         },
         {
           "MichrazID": 20000124,
@@ -1753,20 +1760,20 @@
           "PtichaDate": "2000-06-18T00:00:00+03:00"
         },
         {
-          "MichrazID": 20000199,
-          "MichrazName": "199/2000",
-          "Shchuna": " רח' הלבונה",
+          "MichrazID": 20000102,
+          "MichrazName": "102/2000",
+          "Shchuna": " נווה עמל",
           "KodYeshuv": 6400,
           "KodYeudMichraz": 2,
           "PirsumDate": null,
-          "SgiraDate": "2000-10-29T12:00:00+02:00",
+          "SgiraDate": "2000-07-23T12:00:00+03:00",
           "PublishedChoveret": false,
-          "PtichaDate": "2000-09-04T00:00:00+03:00"
+          "PtichaDate": "2000-06-23T00:00:00+03:00"
         },
         {
-          "MichrazID": 20000200,
-          "MichrazName": "200/2000",
-          "Shchuna": " הלבונה פינת הפועל",
+          "MichrazID": 20000199,
+          "MichrazName": "199/2000",
+          "Shchuna": " רח' הלבונה",
           "KodYeshuv": 6400,
           "KodYeudMichraz": 2,
           "PirsumDate": null,
@@ -1784,22 +1791,171 @@
           "SgiraDate": "2000-12-03T12:00:00+02:00",
           "PublishedChoveret": false,
           "PtichaDate": "2000-10-30T00:00:00+02:00"
+        },
+        {
+          "MichrazID": 20000120,
+          "MichrazName": "120/2000",
+          "Shchuna": " לוחמי הגיטאות",
+          "KodYeshuv": 6400,
+          "KodYeudMichraz": 2,
+          "PirsumDate": null,
+          "SgiraDate": "2000-07-23T12:00:00+03:00",
+          "PublishedChoveret": false,
+          "PtichaDate": "2000-06-18T00:00:00+03:00"
         }
       ],
       "total_municipality_residential": 33
     },
     "coverage_warning": "Kfar Azar belongs to Ramat Gan; aliases גני אזר/גני אז״ר are included, and broader Ramat Gan residential entries are reviewed separately. Ganei Yehuda name matches are reviewed separately and all Savyon code 587 residential rows remain in the Savyon review pool. Nof Yam and nearby name matches are separate from the Herzliya municipality review pool (code 6400 is a discovery clue). A record without a locality label may require parcel/map confirmation; zero verified entries does not prove no tender exists. CBS locality codes and name aliases for newly watched villages are discovery clues; confirm with RMI tender details and never treat a zero count as exhaustive."
   },
-  "changes": [],
+  "changes": [
+    {
+      "tender": "112/2026",
+      "field": "MichrazFullDocument",
+      "previous": {
+        "MichrazID": 20260112,
+        "Size": 320871,
+        "FileType": "application/pdf",
+        "RowID": -1,
+        "Teur": "מסמך הפרסום המלא",
+        "DocName": "מסמך הפרסום המלא.pdf",
+        "UpdateDate": "2026-11-29T15:31:06.967+02:00",
+        "Url": null,
+        "MahutMismachID": 0,
+        "PirsumType": 2
+      },
+      "current": {
+        "MichrazID": 20260112,
+        "Size": 425376,
+        "FileType": "application/pdf",
+        "RowID": -1,
+        "Teur": "מסמך הפרסום המלא",
+        "DocName": "מסמך הפרסום המלא.pdf",
+        "UpdateDate": "2026-12-21T10:00:40.353+02:00",
+        "Url": null,
+        "MahutMismachID": 0,
+        "PirsumType": 2
+      }
+    },
+    {
+      "tender": "112/2026",
+      "field": "PtichaDate",
+      "previous": "2026-12-01T00:00:00+02:00",
+      "current": "2027-02-22T00:00:00+02:00"
+    },
+    {
+      "tender": "112/2026",
+      "field": "SgiraDate",
+      "previous": "2026-12-30T12:00:00+02:00",
+      "current": "2027-04-26T12:00:00+03:00"
+    },
+    {
+      "tender": "112/2026",
+      "field": "StatusMichrazMurchav",
+      "previous": 2,
+      "current": 1
+    },
+    {
+      "tender": "112/2026",
+      "field": "UpdateDate",
+      "previous": "2026-11-29T15:31:04.087+02:00",
+      "current": "2026-12-21T10:00:35.077+02:00"
+    },
+    {
+      "tender": "112/2026",
+      "field": "documents",
+      "added": [
+        {
+          "RowID": 143159,
+          "DocName": "פרסום דחיית מועדים.pdf",
+          "Teur": "פרסום דחיית מועדים",
+          "UpdateDate": "2026-12-21T00:00:00+02:00",
+          "PirsumType": 3,
+          "MahutMismachID": 0,
+          "FileType": "application/pdf"
+        },
+        {
+          "RowID": 143160,
+          "DocName": "פרסום דחיית מועדים.pdf",
+          "Teur": "פרסום דחיית מועדים",
+          "UpdateDate": "2026-11-29T00:00:00+02:00",
+          "PirsumType": 3,
+          "MahutMismachID": 0,
+          "FileType": "application/pdf"
+        },
+        {
+          "RowID": 143161,
+          "DocName": "פרסום דחיית מועדים.pdf",
+          "Teur": "פרסום דחיית מועדים",
+          "UpdateDate": "2026-08-16T00:00:00+03:00",
+          "PirsumType": 3,
+          "MahutMismachID": 0,
+          "FileType": "application/pdf"
+        },
+        {
+          "RowID": 143162,
+          "DocName": "פרסום ראשון.pdf",
+          "Teur": "פרסום ראשון",
+          "UpdateDate": "2026-05-06T00:00:00+03:00",
+          "PirsumType": 3,
+          "MahutMismachID": 0,
+          "FileType": "application/pdf"
+        }
+      ],
+      "removed": [
+        {
+          "RowID": 139544,
+          "DocName": "פרסום דחיית מועדים.pdf",
+          "Teur": "פרסום דחיית מועדים",
+          "UpdateDate": "2026-11-29T00:00:00+02:00",
+          "PirsumType": 3,
+          "MahutMismachID": 0,
+          "FileType": "application/pdf"
+        },
+        {
+          "RowID": 139545,
+          "DocName": "פרסום דחיית מועדים.pdf",
+          "Teur": "פרסום דחיית מועדים",
+          "UpdateDate": "2026-08-16T00:00:00+03:00",
+          "PirsumType": 3,
+          "MahutMismachID": 0,
+          "FileType": "application/pdf"
+        },
+        {
+          "RowID": 139546,
+          "DocName": "פרסום ראשון.pdf",
+          "Teur": "פרסום ראשון",
+          "UpdateDate": "2026-05-06T00:00:00+03:00",
+          "PirsumType": 3,
+          "MahutMismachID": 0,
+          "FileType": "application/pdf"
+        }
+      ],
+      "modified": []
+    },
+    {
+      "tender": "112/2026",
+      "field": "official_message",
+      "previous": "המכרז טרם נפתח להגשת הצעות,עדיין לא פורסמה חוברת למכרז",
+      "current": "המכרז טרם נפתח להגשת הצעות"
+    },
+    {
+      "tender": "112/2026",
+      "field": "pdf_document_content_sha256",
+      "document_key": "full_publication",
+      "previous_hash": "3619b56a8b8e78dca43d734b8cdabb12ae7f39dcd783a43e0fa3bedfd9864d4e",
+      "current_hash": "99690eb3b629c1e77d590298e2945330d4fa8572672ab2f21b0eed07e308053d"
+    }
+  ],
   "errors": [],
   "notes": [
     "No submission-open claim without direct official confirmation of an active application form.",
     "A newly detected tender is a candidate until its official details have been verified."
   ],
-  "search_rows": 10273,
+  "search_rows": 10282,
   "pdf_complete": true,
   "verified_coverage": "All named tender detail endpoints and complete RMI search were readable.",
-  "changes_count": 0,
+  "changes_count": 8,
   "browser_coverage_verified": 4,
   "browser_coverage_expected": 4,
   "browser_coverage_complete": true
