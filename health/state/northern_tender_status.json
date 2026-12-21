@@ -1,11 +1,60 @@
 {
-  "checked_at_utc": "2026-12-20T19:34:32.630751+00:00",
+  "checked_at_utc": "2026-12-21T22:45:07.136881+00:00",
   "official_publication_url": "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district",
-  "publication_http_status": 403,
-  "publication_browser_status": 403,
-  "publication_page_accessible": false,
-  "publication_page_links_verified": false,
-  "publication_page_candidate_links": [],
+  "publication_http_status": 200,
+  "publication_browser_status": 200,
+  "publication_page_accessible": true,
+  "publication_page_links_verified": true,
+  "publication_page_candidate_links": [
+    {
+      "text": "דלג לתוכן האתר",
+      "href": "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district#content"
+    },
+    {
+      "text": "עברית",
+      "href": "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+    },
+    {
+      "text": "",
+      "href": "mailto:?subject=&body=https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+    },
+    {
+      "text": "",
+      "href": "https://facebook.com/sharer.php?u=https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+    },
+    {
+      "text": "",
+      "href": "https://api.whatsapp.com/send?text=https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+    },
+    {
+      "text": "",
+      "href": "https://t.me/share/url?url=https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+    },
+    {
+      "text": "",
+      "href": "https://twitter.com/intent/tweet?url=https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+    },
+    {
+      "text": "",
+      "href": "https://www.linkedin.com/shareArticle?mini=true&url=https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+    },
+    {
+      "text": "הליך תחרותי להקצאת אישורי הקמה לעמדות כירורגיות בינוניות במחוז צפון",
+      "href": "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_competitive-procedure-surgical-positions-northern-district.pdf"
+    },
+    {
+      "text": "מענה לשאלות הבהרה",
+      "href": "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_competitive-procedure-surgical-positions-northern-district-%20faq.pdf"
+    },
+    {
+      "text": "פורמט דיווח נתונים אשפוזים",
+      "href": "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_cfb-072006-a.xlsx"
+    },
+    {
+      "text": "פורמט דיווח נתונים מרפאות",
+      "href": "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_cfb-072006-b.xlsx"
+    }
+  ],
   "official_pdf_url": "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_competitive-procedure-surgical-positions-northern-district.pdf",
   "pdf_http_status": 200,
   "pdf_accessible_and_parsed": true,
@@ -16,8 +65,8 @@
   "last_verified_pdf_at_utc": "2026-11-16T13:17:40.605022+00:00",
   "last_verified_pdf_pages": 25,
   "last_verified_snapshot_path": "health/state/northern_tender_last_verified.json",
-  "coverage_complete": false,
-  "source_page_cannot_be_checked_for_amendments": true,
-  "action_needed": "Official publication page is blocked; check indexed notices and amendments separately",
-  "warning": "Publication HTML blocked. New amendments on that page cannot be ruled out."
+  "coverage_complete": true,
+  "source_page_cannot_be_checked_for_amendments": false,
+  "action_needed": "Review publication links for amended documents",
+  "warning": null
 }

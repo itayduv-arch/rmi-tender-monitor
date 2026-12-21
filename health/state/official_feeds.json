@@ -1,13 +1,34 @@
 {
-  "checked_at_utc": "2026-12-20T19:37:07.280125+00:00",
+  "checked_at_utc": "2026-12-21T22:48:12.867705+00:00",
   "feeds": {
     "moh_publications": {
       "url": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
       "official_origin": true,
-      "feed_parsed": false,
-      "matching_items": [],
-      "status": 403,
-      "content_type": "text/html; charset=UTF-8"
+      "feed_parsed": true,
+      "matching_items": [
+        {
+          "title": "הליך הקצאה תחרותי להקצאת אישורי הקמה לעמדות ניתוח בינוניות במחוז צפון",
+          "link": "https://www.gov.il/hecompetitive-procedure-surgical-positions-northern-district",
+          "published": "Mon, 16 Nov 2026 09:19:00 Z",
+          "keywords": [
+            "עמדות ניתוח",
+            "אישור הקמה"
+          ]
+        }
+      ],
+      "status": 200,
+      "content_type": "application/rss+xml; charset=utf-16",
+      "item_count": 88,
+      "first_titles": [
+        "דו\"ח מתווה הרפורמה במתכונת הסטאז' ברפואה - מאי 2025",
+        "סיכום ישיבת הוועדה המייעצת למחלות זיהומיות ולחיסונים לשנת 2026",
+        "דוח סיכום פעילות השקייה בקולחים לשנת 2025",
+        "דוח ניטור מחוללי תחלואה נשימתית לשבוע 46 שהסתיים בתאריך 21.11.2026",
+        "תחלואת מעיים זיהומית, לשבוע שמסתיים ב-14/11/2026",
+        "תוכנית מיטות לשנים 2028-2023",
+        "מידעון המערך לבטיחות הטיפול - נובמבר 2026",
+        "רישום מחלות תעסוקתיות בישראל 2025"
+      ]
     }
   },
   "open_data": {
@@ -19,7 +40,7 @@
         "id": "d3c80c46-9d99-41a9-8b62-50b590011a60",
         "name": "goverment-domesticdebt",
         "title": "נתוני החוב הממשלתי המקומי",
-        "modified": "2026-12-20T05:00:48.250076"
+        "modified": "2026-12-21T05:00:51.272683"
       },
       {
         "id": "f4a5cdab-82b2-48ad-9d95-424a035cfed8",
@@ -64,5 +85,16 @@
   "notes": [
     "RSS and open-data metadata are discovery channels, not substitutes for signed current licence or tender submission documents."
   ],
-  "discovery_candidates": []
+  "discovery_candidates": [
+    {
+      "source": "moh_publications",
+      "title": "הליך הקצאה תחרותי להקצאת אישורי הקמה לעמדות ניתוח בינוניות במחוז צפון",
+      "link": "https://www.gov.il/hecompetitive-procedure-surgical-positions-northern-district",
+      "published": "Mon, 16 Nov 2026 09:19:00 Z",
+      "keywords": [
+        "עמדות ניתוח",
+        "אישור הקמה"
+      ]
+    }
+  ]
 }

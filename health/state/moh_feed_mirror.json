@@ -1,11 +1,16 @@
 {
-  "checked_at_utc": "2026-12-20T19:37:07.740553+00:00",
+  "checked_at_utc": "2026-12-21T22:48:16.501452+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "סטודנט/ית (בריאות הסביבה)- מחוז צפון",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-811370755",
+      "verified_original_document": false
+    },
     {
       "title": "דרוש/ה אזרח/ית ותיק/ה למעבדות בריה\"צ ת\"א",
       "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81111491-",
@@ -59,11 +64,6 @@
     {
       "title": "סטודנט/ית(קנביס רפואי)-קיבוצי ל 2 משרות",
       "official_url": "https://www.gov.il/he/departments/publications/drushim/job----81107325---81104003",
-      "verified_original_document": false
-    },
-    {
-      "title": "סטודנט/ית (אגף פיקוח קופ\"ח ושב\"ן)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-81069962",
       "verified_original_document": false
     }
   ],

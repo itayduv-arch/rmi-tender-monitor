@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T19:34:32.630751+00:00",
+  "checked_at_utc": "2026-12-21T22:45:07.136881+00:00",
   "source": "github-actions-ubuntu-24.04-read-only",
   "http": {
     "institutions": {
@@ -26,23 +26,23 @@
     },
     "gov_2025_page": {
       "url": "https://www.gov.il/he/pages/licensed-inpatient-hospital-beds-dec-2025",
-      "status": 403,
+      "status": 200,
       "final_url": "https://www.gov.il/he/pages/licensed-inpatient-hospital-beds-dec-2025",
-      "content_type": "text/html; charset=UTF-8",
-      "bytes_read": 5418,
+      "content_type": "text/html",
+      "bytes_read": 3226,
       "is_pdf": false,
-      "html_title": "Just a moment...",
+      "html_title": "",
       "has_pdf_link": false,
       "has_medili": false
     },
     "northern_competitive_procedure_page": {
       "url": "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district",
-      "status": 403,
+      "status": 200,
       "final_url": "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district",
-      "content_type": "text/html; charset=UTF-8",
-      "bytes_read": 5488,
+      "content_type": "text/html",
+      "bytes_read": 3226,
       "is_pdf": false,
-      "html_title": "Just a moment...",
+      "html_title": "",
       "has_pdf_link": false,
       "has_medili": false
     },
@@ -95,12 +95,12 @@
     },
     "inspections": {
       "url": "https://www.gov.il/he/departments/dynamiccollectors/inspections-db",
-      "status": 403,
+      "status": 200,
       "final_url": "https://www.gov.il/he/departments/dynamiccollectors/inspections-db",
-      "content_type": "text/html; charset=UTF-8",
-      "bytes_read": 5399,
+      "content_type": "text/html; charset=utf-8",
+      "bytes_read": 56613,
       "is_pdf": false,
-      "html_title": "Just a moment...",
+      "html_title": "מאגר בקרות משרד הבריאות | משרד הבריאות",
       "has_pdf_link": false,
       "has_medili": false
     },
@@ -109,9 +109,9 @@
       "status": 200,
       "final_url": "https://mr.gov.il/ilgstorefront/he/search?s=TENDER",
       "content_type": "text/html;charset=UTF-8",
-      "bytes_read": 695682,
+      "bytes_read": 695494,
       "is_pdf": false,
-      "html_title": "תוצאות חיפוש | נמצאו 22494 תוצאות עבור ערך במכרזים",
+      "html_title": "תוצאות חיפוש | נמצאו 22496 תוצאות עבור ערך במכרזים",
       "has_pdf_link": false,
       "has_medili": false
     },
@@ -233,6 +233,29 @@
   "browser": {
     "institutions": {
       "url": "https://registries.health.gov.il/Institutions/Institutions/1",
+      "browser_document_status": 200,
+      "page_url": "https://registries.health.gov.il/Institutions",
+      "body_text_length": 602,
+      "body_excerpt": "חזור למאגרי מידע\nמאגרי מידע של משרד הבריאות\nחיפוש\nסינון לפי:\nנקה סינון\nסוג מוסד\nשם מוסד\nמספר רישום מוסד\nמחלקה\nמחוז\nישוב\nישוב\nבעלות\nחיפוש מוסדות\nהשוואת מוסדות גריאטריים\n מוסדות\nהורד רשימה זו\nאין תוצאות\nמעודכן לתאריך: 21/12/2026\nרישוי מוסדות רפואיים מתבצע באגף לרישוי מוסדות ומכשירים רפואיים מיוחדים במשרד הבריאות. בהתאם לפקודת העם 1940 והתקנות הנובעות מהחוק, חלה חובת רישוי של מוסדות ומכשירים רפואיים.\nשם\nסוג מוסד\nישוב\nהצג:\n5\n0 מתוך 0\nאתרי המשרד\nאתר משרד הבריאות\nאודות האתר\nתנאי שימוש\nהצהרת נגישות\nצרו איתנו קשר\n\n5400* או 08-6241010\n\nבמסנג'ר\nבדוא\"ל\nבוואטסאפ\nעקבו אחרינו\n© כל הזכויות שמורות למשרד הבריאות",
+      "input_placeholders": [
+        "בחר מאגר",
+        "מוסדות",
+        "בחר סוג מוסד",
+        "הזן שם מוסד",
+        "הזן מספר רישום מוסד",
+        "בחר מחלקה",
+        "בחר ישוב",
+        "בחר בעלות",
+        "מיין לפי"
+      ],
+      "buttons": [
+        "חזור למאגרי מידע",
+        "מאגרי מידע של משרד הבריאות",
+        "חיפוש",
+        "הורד רשימה זו",
+        "למידע נוסף",
+        "סינון"
+      ],
       "institutions_api_method": "POST",
       "institutions_api_request_data": "{\"maxResult\":50,\"pageNumber\":0}",
       "institutions_api_top_type": "dict",
@@ -254,43 +277,10 @@
         "dicts_examined": 265,
         "lists_examined": 17
       },
-      "browser_document_status": 200,
-      "page_url": "https://registries.health.gov.il/Institutions",
-      "body_text_length": 4168,
-      "body_excerpt": "חזור למאגרי מידע\nמאגרי מידע של משרד הבריאות\nחיפוש\nסינון לפי:\nנקה סינון\nסוג מוסד\nשם מוסד\nמספר רישום מוסד\nמחלקה\nמחוז\nישוב\nישוב\nבעלות\nחיפוש מוסדות\nהשוואת מוסדות גריאטריים\n מוסדות\nהורד רשימה זו\nנמצאו 2,174 תוצאות\nמעודכן לתאריך: 20/12/2026\nרישוי מוסדות רפואיים מתבצע באגף לרישוי מוסדות ומכשירים רפואיים מיוחדים במשרד הבריאות. בהתאם לפקודת העם 1940 והתקנות הנובעות מהחוק, חלה חובת רישוי של מוסדות ומכשירים רפואיים.\nשם\nסוג מוסד\nישוב\nAmerican Medical Laboratories\nמספר רישום מוסד: 41770\nמעבדות/מכונים\nהרצליה\nCHOICE\nמספר רישום מוסד: 37623\nמוסדות לטיפול במשתמשים בסמים\nבני ברק\nDiamond clinic\nמספר רישום מוסד: 55717Z\nמרפאות שיניים של תאגידים\nראשון לציון\nDMC המרכז לטיפולי שיניים בע\"מ\nמספר רישום מוסד: 557RB\nמרפאות שיניים של תאגידים\nעכו\nDR.SPORT\nמספר רישום מוסד: 577F8\nתחנות לרפואת ספורט\nכפר קרע\nEDS CLINIC המרפאה ד\"ר רמי בלבנובסקי\nמספר רישום מוסד: 557SX\nמרפאות שיניים של תאגידים\nתל אביב - יפו\nGGA - גליל ג'נטיקס אנליסיס בע\"מ\nמספר רישום מוסד: 41773\nמעבדות/מכונים\nאשדוד\nHIV\nמספר רישום מוסד: 4114M\nמעבדות/מכונים\nחולון\nIVF\nמספר רישום מוסד: 4112Y\nמעבדות/מכונים\nרמת גן\nIVF\nמספר רישום מוסד: 4130M\nמעבדות/מכונים\nעפולה\nI",
-      "input_placeholders": [
-        "בחר מאגר",
-        "מוסדות",
-        "בחר סוג מוסד",
-        "הזן שם מוסד",
-        "הזן מספר רישום מוסד",
-        "בחר מחלקה",
-        "בחר ישוב",
-        "בחר בעלות",
-        "מיין לפי"
-      ],
-      "buttons": [
-        "חזור למאגרי מידע",
-        "מאגרי מידע של משרד הבריאות",
-        "חיפוש",
-        "הורד רשימה זו",
-        "למידע נוסף",
-        "סינון",
-        "1",
-        "2",
-        "3",
-        "4",
-        "..."
-      ],
       "after_medili_enter_text_length": 4168,
-      "after_medili_excerpt": "חזור למאגרי מידע\nמאגרי מידע של משרד הבריאות\nחיפוש\nסינון לפי:\nנקה סינון\nסוג מוסד\nשם מוסד\nמספר רישום מוסד\nמחלקה\nמחוז\nישוב\nישוב\nבעלות\nחיפוש מוסדות\nהשוואת מוסדות גריאטריים\n מוסדות\nהורד רשימה זו\nנמצאו 2,174 תוצאות\nמעודכן לתאריך: 20/12/2026\nרישוי מוסדות רפואיים מתבצע באגף לרישוי מוסדות ומכשירים רפואיים מיוחדים במשרד הבריאות. בהתאם לפקודת העם 1940 והתקנות הנובעות מהחוק, חלה חובת רישוי של מוסדות ומכשירים רפואיים.\nשם\nסוג מוסד\nישוב\nAmerican Medical Laboratories\nמספר רישום מוסד: 41770\nמעבדות/מכונים\nהרצליה\nCHOICE\nמספר רישום מוסד: 37623\nמוסדות לטיפול במשתמשים בסמים\nבני ברק\nDiamond clinic\nמספר רישום מוסד: 55717Z\nמרפאות שיניים של תאגידים\nראשון לציון\nDMC המרכז לטיפולי שיניים בע\"מ\nמספר רישום מוסד: 557RB\nמרפאות שיניים של תאגידים\nעכו\nDR.SPORT\nמספר רישום מוסד: 577F8\nתחנות לרפואת ספורט\nכפר קרע\nEDS CLINIC המרפאה ד\"ר רמי בלבנובסקי\nמספר רישום מוסד: 557SX\nמרפאות שיניים של תאגידים\nתל אביב - יפו\nGGA - גליל ג'נטיקס אנליסיס בע\"מ\nמספר רישום מוסד: 41773\nמעבדות/מכונים\nאשדוד\nHIV\nמספר רישום מוסד: 4114M\nמעבדות/מכונים\nחולון\nIVF\nמספר רישום מוסד: 4112Y\nמעבדות/מכונים\nרמת גן\nIVF\nמספר רישום מוסד: 4130M\nמעבדות/מכונים\nעפולה\nIVF\nמספר רישום מוסד: 4132A\nמעבדות/מכונים\nרחובות\nIVF\nמספר רישום מוסד: 41755\nמעבדות/מכונים\nראשון לציון\nIVF\nמספר רישום מוסד: 41793\nמעבדות/מכונים\nתל אביב - יפו\nIVF - היחידה לפריה חוץ גופית\nמספר רישום מוסד: 4130X\nמעבדות/מכונים\nכפר סבא\nIVF - מעבדה להפריה חוץ גופית\nמספר רישום מוסד: 4121C\nמעבדות/מכונים\nתל אביב - יפו\nMENTOR\nמספר רישום מוסד: 15645\nמוסדות לטיפול במשתמשים בסמים\nרעננה\nM דנטל קליניק\nמספר רישום מ",
+      "after_medili_excerpt": "חזור למאגרי מידע\nמאגרי מידע של משרד הבריאות\nחיפוש\nסינון לפי:\nנקה סינון\nסוג מוסד\nשם מוסד\nמספר רישום מוסד\nמחלקה\nמחוז\nישוב\nישוב\nבעלות\nחיפוש מוסדות\nהשוואת מוסדות גריאטריים\n מוסדות\nהורד רשימה זו\nנמצאו 2,177 תוצאות\nמעודכן לתאריך: 21/12/2026\nרישוי מוסדות רפואיים מתבצע באגף לרישוי מוסדות ומכשירים רפואיים מיוחדים במשרד הבריאות. בהתאם לפקודת העם 1940 והתקנות הנובעות מהחוק, חלה חובת רישוי של מוסדות ומכשירים רפואיים.\nשם\nסוג מוסד\nישוב\nAmerican Medical Laboratories\nמספר רישום מוסד: 41770\nמעבדות/מכונים\nהרצליה\nCHOICE\nמספר רישום מוסד: 37623\nמוסדות לטיפול במשתמשים בסמים\nבני ברק\nDiamond clinic\nמספר רישום מוסד: 55717Z\nמרפאות שיניים של תאגידים\nראשון לציון\nDMC המרכז לטיפולי שיניים בע\"מ\nמספר רישום מוסד: 557RB\nמרפאות שיניים של תאגידים\nעכו\nDR.SPORT\nמספר רישום מוסד: 577F8\nתחנות לרפואת ספורט\nכפר קרע\nEDS CLINIC המרפאה ד\"ר רמי בלבנובסקי\nמספר רישום מוסד: 557SX\nמרפאות שיניים של תאגידים\nתל אביב - יפו\nGGA - גליל ג'נטיקס אנליסיס בע\"מ\nמספר רישום מוסד: 41773\nמעבדות/מכונים\nאשדוד\nHIV\nמספר רישום מוסד: 4114M\nמעבדות/מכונים\nחולון\nIVF\nמספר רישום מוסד: 4112Y\nמעבדות/מכונים\nרמת גן\nIVF\nמספר רישום מוסד: 4130M\nמעבדות/מכונים\nעפולה\nIVF\nמספר רישום מוסד: 4132A\nמעבדות/מכונים\nרחובות\nIVF\nמספר רישום מוסד: 41755\nמעבדות/מכונים\nראשון לציון\nIVF\nמספר רישום מוסד: 41793\nמעבדות/מכונים\nתל אביב - יפו\nIVF - היחידה לפריה חוץ גופית\nמספר רישום מוסד: 4130X\nמעבדות/מכונים\nכפר סבא\nIVF - מעבדה להפריה חוץ גופית\nמספר רישום מוסד: 4121C\nמעבדות/מכונים\nתל אביב - יפו\nMENTOR\nמספר רישום מוסד: 15645\nמוסדות לטיפול במשתמשים בסמים\nרעננה\nM דנטל קליניק\nמספר רישום מ",
       "medili_visible": false,
       "api_requests": [
-        {
-          "status": 200,
-          "url": "https://registries.health.gov.il/api/Registries/GetAllSubMenus",
-          "type": "application/json; charset=utf-8"
-        },
         {
           "status": 200,
           "url": "https://registries.health.gov.il/api/Registries/GetAllRegistries",
@@ -299,6 +289,31 @@
         {
           "status": 200,
           "url": "https://registries.health.gov.il/api/Registries/GetAllSubMenus",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://registries.health.gov.il/api/Registries/GetAllSubMenus",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://registries.health.gov.il/api/Institutions/GetCities",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://registries.health.gov.il/api/Institutions/GetInstituteTypes",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://registries.health.gov.il/api/Institutions/GetOwnerships",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://registries.health.gov.il/api/Institutions/GetInstitutesNamesAndCodes",
           "type": "application/json; charset=utf-8"
         },
         {
@@ -313,26 +328,6 @@
         },
         {
           "status": 200,
-          "url": "https://registries.health.gov.il/api/Institutions/GetCities",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
-          "url": "https://registries.health.gov.il/api/Institutions/GetOwnerships",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
-          "url": "https://registries.health.gov.il/api/Institutions/GetInstituteTypes",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
-          "url": "https://registries.health.gov.il/api/Institutions/GetInstitutesNamesAndCodes",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
           "url": "https://registries.health.gov.il/api/Institutions/GetInstitutions",
           "type": "application/json; charset=utf-8"
         }
@@ -340,40 +335,182 @@
     },
     "inspections": {
       "url": "https://www.gov.il/he/departments/dynamiccollectors/inspections-db",
-      "browser_document_status": 403,
+      "browser_document_status": 502,
       "page_url": "https://www.gov.il/he/departments/dynamiccollectors/inspections-db",
-      "body_text_length": 687,
-      "body_excerpt": "Sorry, you have been blocked\nYou are unable to access www.gov.il\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6d11662a831d6bf • Your IP: Click to reveal • Performance & security by Cloudflare",
-      "input_placeholders": [],
+      "body_text_length": 1001,
+      "body_excerpt": "gov.il  משרד הבריאות מאגר בקרות משרד הבריאות\nמאגר בקרות משרד הבריאות\n\nבעמוד זה מוצגים דוחות של בקרות שעורך משרד הבריאות. הבקרות נערכות מעת לעת ונבדקים היבטים שונים: תהליכים בניהול הרפואי, היבטים באיכות הטיפול, זכויות החולה, רשומות, בטיחות העובד והמטופל, עמידה בנהלים, תשתיות הנדסיות, תנאי מבנה, תברואה, ועוד.\n\nניתן לצפות בבקרות רישוי של מוסדות גריאטריים, ובקרות טיפול ראוי במוסדות גריאטריים במאגר מוסדות גריאטריים\n\n \n\nבאפשרותכם לבצע חיפוש על ידי בחירה באחת או יותר מהאפשרויות הבאות\nנושא\nבתי חולים ומרפאות כירורגיות מנתחות\nגני תקשורת ומסגרות חוץ גניות\nטיפול ראוי במוסדות גריאטריים\nמוסדות גריאטריים\nמוקדי רפואה דחופה\nמכוני גסטרואנטרולוגיה\nמכוני ממוגרפיה\nמכונים ויחידות להתפתחות הילד\nמעונות יום שיקומיים\nמרפאות דיאליזה\nמרפאות ומכונים עצמאיים בקהילה\nפגיות\nקופות חולים\nיחידה\nאגף גריאטריה\nאגף לבריאות הנפש\nאגף לרפואה כללית\nאגף לרפואה קהילתית\nהיחידה הארצית לקלינאות תקשורת\nמחלקה להתפתחות הילד ושיקומו\nנציבות קבילות הציבור לחוק ביטוח בריאות ממלכתי\nשתפו:\nדף זה עודכן לאחרונה בתאריך 06.06.2024\nעוזר ה-AI הממשלתי",
+      "input_placeholders": [
+        "כותרת",
+        "מ- תאריך הבקרה",
+        "עד תאריך הבקרה"
+      ],
       "buttons": [
-        "Click to reveal"
+        "חיפוש שירות או מידע",
+        "מידע",
+        "עוזר ה-AI הממשלתי"
       ],
       "api_requests": []
     },
     "gov_2025_page": {
       "url": "https://www.gov.il/he/pages/licensed-inpatient-hospital-beds-dec-2025",
-      "browser_document_status": 403,
+      "browser_document_status": 200,
       "page_url": "https://www.gov.il/he/pages/licensed-inpatient-hospital-beds-dec-2025",
-      "body_text_length": 687,
-      "body_excerpt": "Sorry, you have been blocked\nYou are unable to access www.gov.il\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6d116922cd3d6bf • Your IP: Click to reveal • Performance & security by Cloudflare",
-      "input_placeholders": [],
-      "buttons": [
-        "Click to reveal"
+      "body_text_length": 4445,
+      "body_excerpt": "דלג לתוכן האתר\nשירותים\nמשרדים וגופי ממשל\nמידע\nקבלת קהל\nעברית\n1299\nלאזור האישי\nמשרד הבריאות\nשירותים ומידע\nיחידות המשרד\nקבלת קהל בלשכות בריאות\nחדש באתר\nחוזרים ונהלים\nפרסומים\nקישורים נוספים\nאגף מידע\nמיטות אשפוז ועמדות ברישוי, דצמבר 2025\nדוח זה מספק נתונים מקיפים על מיטות אשפוז ועמדות ברישוי בישראל נכון לסוף 2025. הוא מפרט מגמות לאורך השנים, מציג חלוקה גאוגרפית, ומשווה את המערכת המקומית למדינות ה-OECD.\nסוג: דוחותיחידות: אגף מידעתאריך פרסום: 22.07.2026\nשתפו:\n\nהפרסום מציג תמונת מצב מעודכנת לסוף שנת 2025 על מספר מיטות האשפוז, עמדות לרפואה דחופה, דיאליזה, לידה ופגיות במוסדות הרפואה בישראל. מתוך הממצאים עולה כי שיעור המיטות הקורטיביות בישראל (2.1 ל-1,000 תושבים) נמוך בהשוואה לממוצע ה-OECD העומד על 3.5. בסוף שנת 2025 היו בישראל 17,623 מיטות לאשפוז כללי.\n\nהמידע מבוסס על תעודות הרישוי שהאגף לרישוי מוסדות רפואה במשרד הבריאות מנפיק למוסדות הרפואה בישראל. \n\nהפרסום כולל מגמות בעשור האחרון של מספר ושיעור המיטות בסוף כל שנה לפי סוג האשפוז, וכן מידע לפי מוסד ומחלקה לסוף 2025. בנוסף, מוצג מספר בתי החולים, מספר מוסדות הסיעוד ומספר מיטות האשפוז לפי סיווג והגדרות ה-OECD והשוואה למדינות ה-OECD.\n\nעיקרי הממצא",
+      "input_placeholders": [
+        "חיפוש שירות או מידע",
+        "חיפוש באתר משרד הבריאות"
       ],
-      "api_requests": []
+      "buttons": [
+        "שירותים",
+        "מידע",
+        "עברית",
+        "קישורים נוספים",
+        "עוזר ה-AI הממשלתי"
+      ],
+      "api_requests": [
+        {
+          "status": 200,
+          "url": "https://www.gov.il/ContentpageWebApi/client-config.js",
+          "type": "application/javascript"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/browsingdatawebapi/v1/trends.json",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetServices",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetChatConfig",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/contentpage/v1/api/content-pages/licensed-inpatient-hospital-beds-dec-2025",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetSharePageList",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetHeaderMoreData",
+          "type": "application/json; charset=utf-8"
+        }
+      ]
     },
     "northern_competitive_procedure_page": {
       "url": "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district",
-      "browser_document_status": 403,
+      "browser_document_status": 200,
       "page_url": "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district",
-      "body_text_length": 687,
-      "body_excerpt": "Sorry, you have been blocked\nYou are unable to access www.gov.il\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6d116c19ca5d6bf • Your IP: Click to reveal • Performance & security by Cloudflare",
-      "input_placeholders": [],
-      "buttons": [
-        "Click to reveal"
+      "body_text_length": 1993,
+      "body_excerpt": "דלג לתוכן האתר\nשירותים\nמשרדים וגופי ממשל\nמידע\nקבלת קהל\nעברית\n1299\nלאזור האישי\nמשרד הבריאות\nשירותים ומידע\nיחידות המשרד\nקבלת קהל בלשכות בריאות\nחדש באתר\nחוזרים ונהלים\nפרסומים\nקישורים נוספים\nאגף בכיר תכנון, תקצוב ותמחור\nהליך הקצאה תחרותי להקצאת אישורי הקמה לעמדות ניתוח בינוניות במחוז צפון\nבהתאם לפקודת בריאות העם, ולתקנות בריאות העם (אמות מידה לאישור הקמה למרפאות) התשע\"ז – 2017 (להלן – \"התקנות\"), חלק מהמרפאות הכירורגיות טעונות קבלת אישור הקמה מראש, בטרם הוחל בבנייתם, או הרחבתם, או שינוי בהרכב פעילותם ובכלל זה הקמת חדר ניתוח.\nסוג: שיתוף ציבור - קול קוראסטטוס: פעילתאריך אחרון להגשה: 16.01.202715:00יחידות: אגף בכיר תכנון, תקצוב ותמחורתאריך פרסום: 16.11.2026תאריך עדכון: 16.12.2026\nשתפו:\n\nבהתאם לפקודת בריאות העם, ולתקנות בריאות העם (אמות מידה לאישור הקמה למרפאות) התשע\"ז – 2017 (להלן – \"התקנות\"), חלק מהמרפאות הכירורגיות טעונות קבלת אישור הקמה מראש, בטרם הוחל בבנייתם, או הרחבתם, או שינוי בהרכב פעילותם ובכלל זה הקמת חדר ניתוח.\n\nכחלק מהסדרת תהליך מתן אישורי הקמה חדשים של מרפאות כירורגיות וחדרי ניתוח בהתאם לתקנות, מינה המנהל הכללי של משרד הבריאות ביום 21 ביוני 2022 ועדת הקצאה, שאחת ממטרותיה המרכזיו",
+      "input_placeholders": [
+        "חיפוש שירות או מידע",
+        "חיפוש באתר משרד הבריאות"
       ],
-      "page_relevant_links": [],
-      "api_requests": []
+      "buttons": [
+        "שירותים",
+        "מידע",
+        "עברית",
+        "קישורים נוספים",
+        "להורדת כל הקבצים",
+        "עוזר ה-AI הממשלתי"
+      ],
+      "page_relevant_links": [
+        {
+          "text": "דלג לתוכן האתר",
+          "href": "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district#content"
+        },
+        {
+          "text": "עברית",
+          "href": "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+        },
+        {
+          "text": "",
+          "href": "mailto:?subject=&body=https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+        },
+        {
+          "text": "",
+          "href": "https://facebook.com/sharer.php?u=https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+        },
+        {
+          "text": "",
+          "href": "https://api.whatsapp.com/send?text=https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+        },
+        {
+          "text": "",
+          "href": "https://t.me/share/url?url=https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+        },
+        {
+          "text": "",
+          "href": "https://twitter.com/intent/tweet?url=https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+        },
+        {
+          "text": "",
+          "href": "https://www.linkedin.com/shareArticle?mini=true&url=https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district"
+        },
+        {
+          "text": "הליך תחרותי להקצאת אישורי הקמה לעמדות כירורגיות בינוניות במחוז צפון",
+          "href": "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_competitive-procedure-surgical-positions-northern-district.pdf"
+        },
+        {
+          "text": "מענה לשאלות הבהרה",
+          "href": "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_competitive-procedure-surgical-positions-northern-district-%20faq.pdf"
+        },
+        {
+          "text": "פורמט דיווח נתונים אשפוזים",
+          "href": "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_cfb-072006-a.xlsx"
+        },
+        {
+          "text": "פורמט דיווח נתונים מרפאות",
+          "href": "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_cfb-072006-b.xlsx"
+        }
+      ],
+      "api_requests": [
+        {
+          "status": 200,
+          "url": "https://www.gov.il/ContentpageWebApi/client-config.js",
+          "type": "application/javascript"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetServices",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetChatConfig",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/browsingdatawebapi/v1/trends.json",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/contentpage/v1/api/content-pages/competitive-procedure-surgical-positions-northern-district",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetSharePageList",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetHeaderMoreData",
+          "type": "application/json; charset=utf-8"
+        }
+      ]
     }
   },
   "verification": {

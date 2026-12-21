@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T19:35:20.685584+00:00",
+  "checked_at_utc": "2026-12-21T22:46:06.336758+00:00",
   "source": "official Ministry of Health registries API and official 2025 report",
   "api_url": "https://registries.health.gov.il/api/Institutions/GetInstitutions",
   "report_url": "https://www.gov.il/BlobFolder/reports/licensed-inpatient-hospital-beds-dec-2025/he/files_publications_units_info_beds2025_dec2025.pdf",
@@ -256,14 +256,14 @@
     "maxResults": "int",
     "institutionsList": "list"
   },
-  "api_total_rows": 2174,
+  "api_total_rows": 2177,
   "api_effective_page_size": 1000,
   "api_pages_fetched": [
     0,
     1,
     2
   ],
-  "api_received_records": 2174,
+  "api_received_records": 2177,
   "api_complete": true,
   "api_records_from_current_report_at_least_one": true,
   "current_facilities_date_status_mismatch": [
