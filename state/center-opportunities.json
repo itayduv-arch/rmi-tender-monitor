@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T23:03:05.778728+00:00",
+  "checked_at_utc": "2026-12-22T21:29:44.870433+00:00",
   "source_host": "apps.land.gov.il",
   "status": "ok",
   "tenders": {
@@ -26,8 +26,8 @@
         "MichrazID": 20260035,
         "MichrazName": "35/2026",
         "PirsumDate": "2026-02-11T00:00:00+02:00",
-        "PtichaDate": "2026-11-29T00:00:00+02:00",
-        "SgiraDate": "2026-12-30T12:00:00+02:00",
+        "PtichaDate": "2027-02-21T00:00:00+02:00",
+        "SgiraDate": "2027-05-03T12:00:00+03:00",
         "KodYeshuv": 249,
         "Shchuna": "",
         "KodYeudMichraz": 1,
@@ -37,14 +37,23 @@
         "Uchlusiyot": [],
         "KhalYaadRashi": 1,
         "StatusMichraz": 1,
-        "StatusMichrazMurchav": 2,
+        "StatusMichrazMurchav": 1,
         "ReadyForHagasha": null,
         "HagashaMekuvenet": true,
-        "official_message": "המכרז טרם נפתח להגשת הצעות,עדיין לא פורסמה חוברת למכרז",
+        "official_message": "המכרז טרם נפתח להגשת הצעות",
         "submission_state": "not_open_according_to_official_message",
         "documents": [
           {
-            "RowID": 136790,
+            "RowID": 143616,
+            "DocName": "פרסום דחיית מועדים.pdf",
+            "Teur": "פרסום דחיית מועדים",
+            "UpdateDate": "2026-12-22T00:00:00+02:00",
+            "PirsumType": 3,
+            "MahutMismachID": 0,
+            "FileType": "application/pdf"
+          },
+          {
+            "RowID": 143617,
             "DocName": "פרסום דחיית מועדים.pdf",
             "Teur": "פרסום דחיית מועדים",
             "UpdateDate": "2026-11-02T00:00:00+02:00",
@@ -53,7 +62,7 @@
             "FileType": "application/pdf"
           },
           {
-            "RowID": 136791,
+            "RowID": 143618,
             "DocName": "פרסום דחיית מועדים.pdf",
             "Teur": "פרסום דחיית מועדים",
             "UpdateDate": "2026-08-09T00:00:00+03:00",
@@ -62,7 +71,7 @@
             "FileType": "application/pdf"
           },
           {
-            "RowID": 136792,
+            "RowID": 143619,
             "DocName": "פרסום דחיית מועדים.pdf",
             "Teur": "פרסום דחיית מועדים",
             "UpdateDate": "2026-05-19T00:00:00+03:00",
@@ -71,7 +80,7 @@
             "FileType": "application/pdf"
           },
           {
-            "RowID": 136793,
+            "RowID": 143620,
             "DocName": "פרסום ראשון.pdf",
             "Teur": "פרסום ראשון",
             "UpdateDate": "2026-02-11T00:00:00+02:00",
@@ -80,15 +89,15 @@
             "FileType": "application/pdf"
           }
         ],
-        "document_count": 4,
+        "document_count": 5,
         "MichrazFullDocument": {
           "MichrazID": 20260035,
-          "Size": 433605,
+          "Size": 539308,
           "FileType": "application/pdf",
           "RowID": -1,
           "Teur": "מסמך הפרסום המלא",
           "DocName": "מסמך הפרסום המלא.pdf",
-          "UpdateDate": "2026-11-02T08:16:02.127+02:00",
+          "UpdateDate": "2026-12-22T13:58:39.06+02:00",
           "Url": null,
           "MahutMismachID": 0,
           "PirsumType": 2
