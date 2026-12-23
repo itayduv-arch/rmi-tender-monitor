@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T21:01:51.492659+00:00",
+  "checked_at_utc": "2026-12-23T20:53:48.459686+00:00",
   "source": "github-actions-ubuntu-24.04-read-only",
   "http": {
     "institutions": {
@@ -29,7 +29,7 @@
       "status": 200,
       "final_url": "https://www.gov.il/he/pages/licensed-inpatient-hospital-beds-dec-2025",
       "content_type": "text/html",
-      "bytes_read": 3226,
+      "bytes_read": 3230,
       "is_pdf": false,
       "html_title": "",
       "has_pdf_link": false,
@@ -40,7 +40,7 @@
       "status": 200,
       "final_url": "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district",
       "content_type": "text/html",
-      "bytes_read": 3226,
+      "bytes_read": 3230,
       "is_pdf": false,
       "html_title": "",
       "has_pdf_link": false,
@@ -98,7 +98,7 @@
       "status": 200,
       "final_url": "https://www.gov.il/he/departments/dynamiccollectors/inspections-db",
       "content_type": "text/html; charset=utf-8",
-      "bytes_read": 58928,
+      "bytes_read": 58931,
       "is_pdf": false,
       "html_title": "מאגר בקרות משרד הבריאות | משרד הבריאות",
       "has_pdf_link": false,
@@ -109,9 +109,9 @@
       "status": 200,
       "final_url": "https://mr.gov.il/ilgstorefront/he/search?s=TENDER",
       "content_type": "text/html;charset=UTF-8",
-      "bytes_read": 695757,
+      "bytes_read": 695299,
       "is_pdf": false,
-      "html_title": "תוצאות חיפוש | נמצאו 22503 תוצאות עבור ערך במכרזים",
+      "html_title": "תוצאות חיפוש | נמצאו 22506 תוצאות עבור ערך במכרזים",
       "has_pdf_link": false,
       "has_medili": false
     },
@@ -236,7 +236,7 @@
       "browser_document_status": 200,
       "page_url": "https://registries.health.gov.il/Institutions",
       "body_text_length": 602,
-      "body_excerpt": "חזור למאגרי מידע\nמאגרי מידע של משרד הבריאות\nחיפוש\nסינון לפי:\nנקה סינון\nסוג מוסד\nשם מוסד\nמספר רישום מוסד\nמחלקה\nמחוז\nישוב\nישוב\nבעלות\nחיפוש מוסדות\nהשוואת מוסדות גריאטריים\n מוסדות\nהורד רשימה זו\nאין תוצאות\nמעודכן לתאריך: 22/12/2026\nרישוי מוסדות רפואיים מתבצע באגף לרישוי מוסדות ומכשירים רפואיים מיוחדים במשרד הבריאות. בהתאם לפקודת העם 1940 והתקנות הנובעות מהחוק, חלה חובת רישוי של מוסדות ומכשירים רפואיים.\nשם\nסוג מוסד\nישוב\nהצג:\n5\n0 מתוך 0\nאתרי המשרד\nאתר משרד הבריאות\nאודות האתר\nתנאי שימוש\nהצהרת נגישות\nצרו איתנו קשר\n\n5400* או 08-6241010\n\nבמסנג'ר\nבדוא\"ל\nבוואטסאפ\nעקבו אחרינו\n© כל הזכויות שמורות למשרד הבריאות",
+      "body_excerpt": "חזור למאגרי מידע\nמאגרי מידע של משרד הבריאות\nחיפוש\nסינון לפי:\nנקה סינון\nסוג מוסד\nשם מוסד\nמספר רישום מוסד\nמחלקה\nמחוז\nישוב\nישוב\nבעלות\nחיפוש מוסדות\nהשוואת מוסדות גריאטריים\n מוסדות\nהורד רשימה זו\nאין תוצאות\nמעודכן לתאריך: 23/12/2026\nרישוי מוסדות רפואיים מתבצע באגף לרישוי מוסדות ומכשירים רפואיים מיוחדים במשרד הבריאות. בהתאם לפקודת העם 1940 והתקנות הנובעות מהחוק, חלה חובת רישוי של מוסדות ומכשירים רפואיים.\nשם\nסוג מוסד\nישוב\nהצג:\n5\n0 מתוך 0\nאתרי המשרד\nאתר משרד הבריאות\nאודות האתר\nתנאי שימוש\nהצהרת נגישות\nצרו איתנו קשר\n\n5400* או 08-6241010\n\nבמסנג'ר\nבדוא\"ל\nבוואטסאפ\nעקבו אחרינו\n© כל הזכויות שמורות למשרד הבריאות",
       "input_placeholders": [
         "בחר מאגר",
         "מוסדות",
@@ -278,17 +278,17 @@
         "lists_examined": 17
       },
       "after_medili_enter_text_length": 4168,
-      "after_medili_excerpt": "חזור למאגרי מידע\nמאגרי מידע של משרד הבריאות\nחיפוש\nסינון לפי:\nנקה סינון\nסוג מוסד\nשם מוסד\nמספר רישום מוסד\nמחלקה\nמחוז\nישוב\nישוב\nבעלות\nחיפוש מוסדות\nהשוואת מוסדות גריאטריים\n מוסדות\nהורד רשימה זו\nנמצאו 2,176 תוצאות\nמעודכן לתאריך: 22/12/2026\nרישוי מוסדות רפואיים מתבצע באגף לרישוי מוסדות ומכשירים רפואיים מיוחדים במשרד הבריאות. בהתאם לפקודת העם 1940 והתקנות הנובעות מהחוק, חלה חובת רישוי של מוסדות ומכשירים רפואיים.\nשם\nסוג מוסד\nישוב\nAmerican Medical Laboratories\nמספר רישום מוסד: 41770\nמעבדות/מכונים\nהרצליה\nCHOICE\nמספר רישום מוסד: 37623\nמוסדות לטיפול במשתמשים בסמים\nבני ברק\nDiamond clinic\nמספר רישום מוסד: 55717Z\nמרפאות שיניים של תאגידים\nראשון לציון\nDMC המרכז לטיפולי שיניים בע\"מ\nמספר רישום מוסד: 557RB\nמרפאות שיניים של תאגידים\nעכו\nDR.SPORT\nמספר רישום מוסד: 577F8\nתחנות לרפואת ספורט\nכפר קרע\nEDS CLINIC המרפאה ד\"ר רמי בלבנובסקי\nמספר רישום מוסד: 557SX\nמרפאות שיניים של תאגידים\nתל אביב - יפו\nGGA - גליל ג'נטיקס אנליסיס בע\"מ\nמספר רישום מוסד: 41773\nמעבדות/מכונים\nאשדוד\nHIV\nמספר רישום מוסד: 4114M\nמעבדות/מכונים\nחולון\nIVF\nמספר רישום מוסד: 4112Y\nמעבדות/מכונים\nרמת גן\nIVF\nמספר רישום מוסד: 4130M\nמעבדות/מכונים\nעפולה\nIVF\nמספר רישום מוסד: 4132A\nמעבדות/מכונים\nרחובות\nIVF\nמספר רישום מוסד: 41755\nמעבדות/מכונים\nראשון לציון\nIVF\nמספר רישום מוסד: 41793\nמעבדות/מכונים\nתל אביב - יפו\nIVF - היחידה לפריה חוץ גופית\nמספר רישום מוסד: 4130X\nמעבדות/מכונים\nכפר סבא\nIVF - מעבדה להפריה חוץ גופית\nמספר רישום מוסד: 4121C\nמעבדות/מכונים\nתל אביב - יפו\nMENTOR\nמספר רישום מוסד: 15645\nמוסדות לטיפול במשתמשים בסמים\nרעננה\nM דנטל קליניק\nמספר רישום מ",
+      "after_medili_excerpt": "חזור למאגרי מידע\nמאגרי מידע של משרד הבריאות\nחיפוש\nסינון לפי:\nנקה סינון\nסוג מוסד\nשם מוסד\nמספר רישום מוסד\nמחלקה\nמחוז\nישוב\nישוב\nבעלות\nחיפוש מוסדות\nהשוואת מוסדות גריאטריים\n מוסדות\nהורד רשימה זו\nנמצאו 2,176 תוצאות\nמעודכן לתאריך: 23/12/2026\nרישוי מוסדות רפואיים מתבצע באגף לרישוי מוסדות ומכשירים רפואיים מיוחדים במשרד הבריאות. בהתאם לפקודת העם 1940 והתקנות הנובעות מהחוק, חלה חובת רישוי של מוסדות ומכשירים רפואיים.\nשם\nסוג מוסד\nישוב\nAmerican Medical Laboratories\nמספר רישום מוסד: 41770\nמעבדות/מכונים\nהרצליה\nCHOICE\nמספר רישום מוסד: 37623\nמוסדות לטיפול במשתמשים בסמים\nבני ברק\nDiamond clinic\nמספר רישום מוסד: 55717Z\nמרפאות שיניים של תאגידים\nראשון לציון\nDMC המרכז לטיפולי שיניים בע\"מ\nמספר רישום מוסד: 557RB\nמרפאות שיניים של תאגידים\nעכו\nDR.SPORT\nמספר רישום מוסד: 577F8\nתחנות לרפואת ספורט\nכפר קרע\nEDS CLINIC המרפאה ד\"ר רמי בלבנובסקי\nמספר רישום מוסד: 557SX\nמרפאות שיניים של תאגידים\nתל אביב - יפו\nGGA - גליל ג'נטיקס אנליסיס בע\"מ\nמספר רישום מוסד: 41773\nמעבדות/מכונים\nאשדוד\nHIV\nמספר רישום מוסד: 4114M\nמעבדות/מכונים\nחולון\nIVF\nמספר רישום מוסד: 4112Y\nמעבדות/מכונים\nרמת גן\nIVF\nמספר רישום מוסד: 4130M\nמעבדות/מכונים\nעפולה\nIVF\nמספר רישום מוסד: 4132A\nמעבדות/מכונים\nרחובות\nIVF\nמספר רישום מוסד: 41755\nמעבדות/מכונים\nראשון לציון\nIVF\nמספר רישום מוסד: 41793\nמעבדות/מכונים\nתל אביב - יפו\nIVF - היחידה לפריה חוץ גופית\nמספר רישום מוסד: 4130X\nמעבדות/מכונים\nכפר סבא\nIVF - מעבדה להפריה חוץ גופית\nמספר רישום מוסד: 4121C\nמעבדות/מכונים\nתל אביב - יפו\nMENTOR\nמספר רישום מוסד: 15645\nמוסדות לטיפול במשתמשים בסמים\nרעננה\nM דנטל קליניק\nמספר רישום מ",
       "medili_visible": false,
       "api_requests": [
         {
           "status": 200,
-          "url": "https://registries.health.gov.il/api/Registries/GetAllSubMenus",
+          "url": "https://registries.health.gov.il/api/Registries/GetAllRegistries",
           "type": "application/json; charset=utf-8"
         },
         {
           "status": 200,
-          "url": "https://registries.health.gov.il/api/Registries/GetAllRegistries",
+          "url": "https://registries.health.gov.il/api/Registries/GetAllSubMenus",
           "type": "application/json; charset=utf-8"
         },
         {
@@ -308,6 +308,11 @@
         },
         {
           "status": 200,
+          "url": "https://registries.health.gov.il/api/Institutions/GetInstitutesNamesAndCodes",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
           "url": "https://registries.health.gov.il/api/Institutions/GetInstituteTypes",
           "type": "application/json; charset=utf-8"
         },
@@ -323,11 +328,6 @@
         },
         {
           "status": 200,
-          "url": "https://registries.health.gov.il/api/Institutions/GetInstitutesNamesAndCodes",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
           "url": "https://registries.health.gov.il/api/Institutions/GetInstitutions",
           "type": "application/json; charset=utf-8"
         }
@@ -337,16 +337,16 @@
       "url": "https://www.gov.il/he/departments/dynamiccollectors/inspections-db",
       "browser_document_status": 200,
       "page_url": "https://www.gov.il/he/departments/dynamiccollectors/inspections-db?skip=0",
-      "body_text_length": 2833,
-      "body_excerpt": "דלג לתוכן האתר\nחיפוש שירות או מידע\nשירותים\nמשרדים וגופי ממשל\nמידע\nקבלת קהל\nעברית\n1299\nלאזור האישי\nמשרד הבריאות\nשירותים ומידע\nיחידות המשרד\nקבלת קהל בלשכות בריאות\nחדש באתר\nחוזרים ונהלים\nפרסומים\nמידע משפטי - חקיקה\nקישורים נוספים\ngov.il  משרד הבריאות מאגר בקרות משרד הבריאות\nמאגר בקרות משרד הבריאות\n\nבעמוד זה מוצגים דוחות של בקרות שעורך משרד הבריאות. הבקרות נערכות מעת לעת ונבדקים היבטים שונים: תהליכים בניהול הרפואי, היבטים באיכות הטיפול, זכויות החולה, רשומות, בטיחות העובד והמטופל, עמידה בנהלים, תשתיות הנדסיות, תנאי מבנה, תברואה, ועוד.\n\nניתן לצפות בבקרות רישוי של מוסדות גריאטריים, ובקרות טיפול ראוי במוסדות גריאטריים במאגר מוסדות גריאטריים\n\n \n\nבאפשרותכם לבצע חיפוש על ידי בחירה באחת או יותר מהאפשרויות הבאות\nנושא\nבתי חולים ומרפאות כירורגיות מנתחות\nגני תקשורת ומסגרות חוץ גניות\nטיפול ראוי במוסדות גריאטריים\nמוסדות גריאטריים\nמוקדי רפואה דחופה\nמכוני גסטרואנטרולוגיה\nמכוני ממוגרפיה\nמכונים ויחידות להתפתחות הילד\nמעונות יום שיקומיים\nמרפאות דיאליזה\nמרפאות ומכונים עצמאיים בקהילה\nפגיות\nקופות חולים\nשיקום\nיחידה\nאגף גריאטריה\nאגף לבריאות הנפש\nאגף לרפואה כללית\nאגף לרפואה קהילתית\nאגף שיקום\nהיחידה הארצית לקלינאות",
+      "body_text_length": 2813,
+      "body_excerpt": "דלג לתוכן האתר\nשירותים\nמשרדים וגופי ממשל\nמידע\nקבלת קהל\nעברית\n1299\nלאזור האישי\nמשרד הבריאות\nשירותים ומידע\nיחידות המשרד\nקבלת קהל בלשכות בריאות\nחדש באתר\nחוזרים ונהלים\nפרסומים\nמידע משפטי - חקיקה\nקישורים נוספים\ngov.il  משרד הבריאות מאגר בקרות משרד הבריאות\nמאגר בקרות משרד הבריאות\n\nבעמוד זה מוצגים דוחות של בקרות שעורך משרד הבריאות. הבקרות נערכות מעת לעת ונבדקים היבטים שונים: תהליכים בניהול הרפואי, היבטים באיכות הטיפול, זכויות החולה, רשומות, בטיחות העובד והמטופל, עמידה בנהלים, תשתיות הנדסיות, תנאי מבנה, תברואה, ועוד.\n\nניתן לצפות בבקרות רישוי של מוסדות גריאטריים, ובקרות טיפול ראוי במוסדות גריאטריים במאגר מוסדות גריאטריים\n\n \n\nבאפשרותכם לבצע חיפוש על ידי בחירה באחת או יותר מהאפשרויות הבאות\nנושא\nבתי חולים ומרפאות כירורגיות מנתחות\nגני תקשורת ומסגרות חוץ גניות\nטיפול ראוי במוסדות גריאטריים\nמוסדות גריאטריים\nמוקדי רפואה דחופה\nמכוני גסטרואנטרולוגיה\nמכוני ממוגרפיה\nמכונים ויחידות להתפתחות הילד\nמעונות יום שיקומיים\nמרפאות דיאליזה\nמרפאות ומכונים עצמאיים בקהילה\nפגיות\nקופות חולים\nשיקום\nיחידה\nאגף גריאטריה\nאגף לבריאות הנפש\nאגף לרפואה כללית\nאגף לרפואה קהילתית\nאגף שיקום\nהיחידה הארצית לקלינאות תקשורת\nמחלקה להתפתח",
       "input_placeholders": [
+        "חיפוש שירות או מידע",
         "חיפוש באתר משרד הבריאות",
         "כותרת",
         "מ- תאריך הבקרה",
         "עד תאריך הבקרה"
       ],
       "buttons": [
-        "חיפוש שירות או מידע",
         "שירותים",
         "מידע",
         "עברית",
@@ -360,11 +360,6 @@
           "type": "application/json; charset=utf-8"
         },
         {
-          "status": 500,
-          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/browsingdatawebapi/v1/trends.json",
-          "type": "application/json"
-        },
-        {
           "status": 200,
           "url": "https://www.gov.il/govilHF/api/GetServices",
           "type": "application/json; charset=utf-8"
@@ -372,6 +367,11 @@
         {
           "status": 200,
           "url": "https://www.gov.il/govilHF/api/GetHeaderMoreData",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/browsingdatawebapi/v1/trends.json",
           "type": "application/json; charset=utf-8"
         }
       ]
@@ -401,11 +401,6 @@
         },
         {
           "status": 200,
-          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetServices",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
           "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/browsingdatawebapi/v1/trends.json",
           "type": "application/json; charset=utf-8"
         },
@@ -417,6 +412,11 @@
         {
           "status": 200,
           "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/contentpage/v1/api/content-pages/licensed-inpatient-hospital-beds-dec-2025",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetServices",
           "type": "application/json; charset=utf-8"
         },
         {
