@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-24T20:53:11.804565+00:00",
+  "checked_at_utc": "2026-12-25T20:51:54.195837+00:00",
   "classification": "access-and-evidence-diagnostics-not-current-licence-proof",
   "direct_official_documents": {
     "projects_procedure_2025": {
@@ -338,12 +338,12 @@
             "url": "https://mr.gov.il/ilgstorefront/he/p/567582"
           },
           {
-            "text": "משטח נגד החלקה על גבי שולחן ניתוחים",
-            "url": "https://mr.gov.il/ilgstorefront/he/p/4000626462"
-          },
-          {
             "text": "מכרז אתגר - פלטפורמת בינה מלאכותית לניתוח נתונים, שורות תקציב ומסדי נתונים בסביבה מסווגת ומנותקת",
             "url": "https://mr.gov.il/ilgstorefront/he/p/4000625236"
+          },
+          {
+            "text": "משטח נגד החלקה על גבי שולחן ניתוחים",
+            "url": "https://mr.gov.il/ilgstorefront/he/p/4000626462"
           },
           {
             "text": "מכרז 7/2026 - לרכישת שירותי מידע עסקי וניתוח נתונים",
@@ -704,7 +704,7 @@
     "Historical inspections do not confirm current general-anaesthesia activity or authorisation."
   ],
   "registry_api_complete": true,
-  "registry_snapshot_at_utc": "2026-12-24T20:53:04.551049+00:00",
+  "registry_snapshot_at_utc": "2026-12-25T20:51:47.474589+00:00",
   "report2025_available": true,
   "registry_snapshot_recent_48h": true
 }
