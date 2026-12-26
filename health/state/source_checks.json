@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-25T20:51:54.195837+00:00",
+  "checked_at_utc": "2026-12-26T19:44:19.503918+00:00",
   "classification": "access-and-evidence-diagnostics-not-current-licence-proof",
   "direct_official_documents": {
     "projects_procedure_2025": {
@@ -52,41 +52,7 @@
     "medili_2017_historical": {
       "url": "https://www.gov.il/BlobFolder/reports/mandili-15022017/he/files_publications_units_general_medicine_mandili_15022017.pdf",
       "historical_only": true,
-      "status": 200,
-      "is_official_pdf": true,
-      "pages": 43,
-      "historical_evidence_mentions": [
-        {
-          "page": 2,
-          "term": "כירורגיה בינונית",
-          "excerpt": "פצת הדוח, הועברה אל ראש אגף רישוי מוסדות ומכשירים רפואיים המלצה להורדת סיווג המרפאה מכירורגיה בינונית לכירורגיה קטנה, עד לתיקון הליקויים, בתחום הרוקחות, הסיעוד, הפסקות הריון, המבנה והתשתיות . בברכה ד\"ר סיגל ליברנט-טאוב רותי פרוינד RN MPH ראש אגף רפואה כללית (ב"
-        },
-        {
-          "page": 4,
-          "term": "חדרי ניתוח",
-          "excerpt": "7-02 Fax: 6474855-02 תעודת הרישום של המרפאה הכירורגית תוקף תעודת רישום 1.5.2017 מספר חדרי ניתוח 1 מספר עמדות התעוררות 1 מספר הרשאות עפ\"י חוק הפסקות הריון ענפי פעילות מותרים גסטרואנטרולוגיה , כירורגיה כללית , אורתופדיה ,כירורגיה כף יד ,כירורגיה כלי דם קטנים , כ"
-        },
-        {
-          "page": 6,
-          "term": "כירורגיה בינונית",
-          "excerpt": "l Tel: 4450807-02 Fax: 6474855-02 תקציר מנהלים בקרה יזומה לצורך חידוש רישיון במרפאה לכירורגיה בינונית \"מדילי\", רח' יהודה הלוי 36 רחובות מתאריך 15.1.17 ובהתייחס להמלצות מבקרה קודמת מתאריךה- 14 בינואר 2014. 1. מינהל רפואי נבדקו: יישום חוק זכויות החולה, רשומות הר"
-        },
-        {
-          "page": 7,
-          "term": "מרדים",
-          "excerpt": "ד על כך. עגלת החייאה בכל המרפאה לא נמצאה עגלת החייאה. הוסבר ע\"י אחות אחראית, כי עגלת מרדים משמשת גם כעגלת החייאה. ז\"א, כאשר בחדר ניתוח נמצא מטופל הזקוק להרדמה אין עגלת החייאה זמינה במרפאה. חוזרים ונהלים "
-        },
-        {
-          "page": 10,
-          "term": "כירורגיה בינונית",
-          "excerpt": "מערכת מיזוג אוויר בחדרי הניתוח אספקה סטרילית בהתאם לנוהלי משרד הבריאות. הוצגה מרפאה לכירורגיה בינונית שתשתיותיה מיושנות עם מערכות חשמל , מיזוג אוויר וגזים תקינות אך דורשות מספר תיקונים. עקב אילוצי מבנה והיות המרפאה ממוקמת במבנה שלא תוכנן כמרפאה, החלוקה לאזורים"
-        },
-        {
-          "page": 13,
-          "term": "חדרי ניתוח",
-          "excerpt": "ט בולט וברור של האזורים המוגבלים, חסר פיקוח מתמיד על הנכנסים.( נהלים למניעת זיהומים בחדרי ניתוח- 24/2001 .) בחדר הניתוח קיים ציוד רב, לא תמיד חיוני לתהליך הניתוחי. נמצאו חלונות הניתנים לפתיחה במחסן ציוד, ובאזור רחצת ידיים לפני ניתוח. "
-        }
-      ]
+      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     "medili_2019_historical": {
       "url": "https://www.gov.il/BlobFolder/reports/medili-23012019/he/files_publications_units_general_medicine_medili_23012019.pdf",
@@ -704,7 +670,7 @@
     "Historical inspections do not confirm current general-anaesthesia activity or authorisation."
   ],
   "registry_api_complete": true,
-  "registry_snapshot_at_utc": "2026-12-25T20:51:47.474589+00:00",
-  "report2025_available": true,
+  "registry_snapshot_at_utc": "2026-12-26T19:43:11.169189+00:00",
+  "report2025_available": false,
   "registry_snapshot_recent_48h": true
 }
