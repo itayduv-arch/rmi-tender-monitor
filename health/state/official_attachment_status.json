@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-26T19:40:43.021115+00:00",
+  "checked_at_utc": "2026-12-27T19:59:11.548729+00:00",
   "source": "official gov.il original attachments; third-party page discovery only",
   "official_publication_page_accessible": false,
   "official_publication_html_status": 200,
@@ -30,8 +30,22 @@
     {
       "url": "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_cfb-072006-b.xlsx",
       "original_government_host": true,
-      "verified": false,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.gov.il', port=443): Read timed out. (read timeout=50)"
+      "verified": true,
+      "http_status": 200,
+      "final_host": "www.gov.il",
+      "bytes": 18301,
+      "sha256": "afb82d93d02c02c3d469bbea45f08b5aef41c5a6177b3d0628a9cb86f148a4a4",
+      "format": "xlsx",
+      "sheet_names": [
+        "מרפאות"
+      ],
+      "sheet_dimensions": [
+        {
+          "name": "מרפאות",
+          "max_row": 123,
+          "max_column": 6
+        }
+      ]
     },
     {
       "url": "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_competitive-procedure-surgical-positions-northern-district-%20faq.pdf",
@@ -237,14 +251,12 @@
       ]
     }
   ],
-  "verified_attachment_count": 3,
+  "verified_attachment_count": 4,
   "expected_known_attachment_count": 4,
-  "all_known_attachments_verified": false,
+  "all_known_attachments_verified": true,
   "newly_verified_urls": [],
   "modified_verified_urls": [],
-  "unverified_attachment_urls": [
-    "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_cfb-072006-b.xlsx"
-  ],
+  "unverified_attachment_urls": [],
   "attention_required": false,
   "first_snapshot_created": false,
   "all_publication_links_verified": false,
