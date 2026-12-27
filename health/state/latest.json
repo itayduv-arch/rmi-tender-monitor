@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-26T19:42:14.254642+00:00",
+  "checked_at_utc": "2026-12-27T19:59:48.623708+00:00",
   "source": "github-actions-ubuntu-24.04-read-only",
   "http": {
     "institutions": {
@@ -98,7 +98,7 @@
       "status": 200,
       "final_url": "https://www.gov.il/he/departments/dynamiccollectors/inspections-db",
       "content_type": "text/html; charset=utf-8",
-      "bytes_read": 58923,
+      "bytes_read": 58922,
       "is_pdf": false,
       "html_title": "מאגר בקרות משרד הבריאות | משרד הבריאות",
       "has_pdf_link": false,
@@ -109,9 +109,9 @@
       "status": 200,
       "final_url": "https://mr.gov.il/ilgstorefront/he/search?s=TENDER",
       "content_type": "text/html;charset=UTF-8",
-      "bytes_read": 695734,
+      "bytes_read": 695988,
       "is_pdf": false,
-      "html_title": "תוצאות חיפוש | נמצאו 22512 תוצאות עבור ערך במכרזים",
+      "html_title": "תוצאות חיפוש | נמצאו 22517 תוצאות עבור ערך במכרזים",
       "has_pdf_link": false,
       "has_medili": false
     },
@@ -233,6 +233,29 @@
   "browser": {
     "institutions": {
       "url": "https://registries.health.gov.il/Institutions/Institutions/1",
+      "browser_document_status": 200,
+      "page_url": "https://registries.health.gov.il/Institutions",
+      "body_text_length": 602,
+      "body_excerpt": "חזור למאגרי מידע\nמאגרי מידע של משרד הבריאות\nחיפוש\nסינון לפי:\nנקה סינון\nסוג מוסד\nשם מוסד\nמספר רישום מוסד\nמחלקה\nמחוז\nישוב\nישוב\nבעלות\nחיפוש מוסדות\nהשוואת מוסדות גריאטריים\n מוסדות\nהורד רשימה זו\nאין תוצאות\nמעודכן לתאריך: 27/12/2026\nרישוי מוסדות רפואיים מתבצע באגף לרישוי מוסדות ומכשירים רפואיים מיוחדים במשרד הבריאות. בהתאם לפקודת העם 1940 והתקנות הנובעות מהחוק, חלה חובת רישוי של מוסדות ומכשירים רפואיים.\nשם\nסוג מוסד\nישוב\nהצג:\n5\n0 מתוך 0\nאתרי המשרד\nאתר משרד הבריאות\nאודות האתר\nתנאי שימוש\nהצהרת נגישות\nצרו איתנו קשר\n\n5400* או 08-6241010\n\nבמסנג'ר\nבדוא\"ל\nבוואטסאפ\nעקבו אחרינו\n© כל הזכויות שמורות למשרד הבריאות",
+      "input_placeholders": [
+        "בחר מאגר",
+        "מוסדות",
+        "בחר סוג מוסד",
+        "הזן שם מוסד",
+        "הזן מספר רישום מוסד",
+        "בחר מחלקה",
+        "בחר ישוב",
+        "בחר בעלות",
+        "מיין לפי"
+      ],
+      "buttons": [
+        "חזור למאגרי מידע",
+        "מאגרי מידע של משרד הבריאות",
+        "חיפוש",
+        "הורד רשימה זו",
+        "למידע נוסף",
+        "סינון"
+      ],
       "institutions_api_method": "POST",
       "institutions_api_request_data": "{\"maxResult\":50,\"pageNumber\":0}",
       "institutions_api_top_type": "dict",
@@ -254,36 +277,8 @@
         "dicts_examined": 266,
         "lists_examined": 17
       },
-      "browser_document_status": 200,
-      "page_url": "https://registries.health.gov.il/Institutions",
-      "body_text_length": 4168,
-      "body_excerpt": "חזור למאגרי מידע\nמאגרי מידע של משרד הבריאות\nחיפוש\nסינון לפי:\nנקה סינון\nסוג מוסד\nשם מוסד\nמספר רישום מוסד\nמחלקה\nמחוז\nישוב\nישוב\nבעלות\nחיפוש מוסדות\nהשוואת מוסדות גריאטריים\n מוסדות\nהורד רשימה זו\nנמצאו 2,176 תוצאות\nמעודכן לתאריך: 26/12/2026\nרישוי מוסדות רפואיים מתבצע באגף לרישוי מוסדות ומכשירים רפואיים מיוחדים במשרד הבריאות. בהתאם לפקודת העם 1940 והתקנות הנובעות מהחוק, חלה חובת רישוי של מוסדות ומכשירים רפואיים.\nשם\nסוג מוסד\nישוב\nAmerican Medical Laboratories\nמספר רישום מוסד: 41770\nמעבדות/מכונים\nהרצליה\nCHOICE\nמספר רישום מוסד: 37623\nמוסדות לטיפול במשתמשים בסמים\nבני ברק\nDiamond clinic\nמספר רישום מוסד: 55717Z\nמרפאות שיניים של תאגידים\nראשון לציון\nDMC המרכז לטיפולי שיניים בע\"מ\nמספר רישום מוסד: 557RB\nמרפאות שיניים של תאגידים\nעכו\nDR.SPORT\nמספר רישום מוסד: 577F8\nתחנות לרפואת ספורט\nכפר קרע\nEDS CLINIC המרפאה ד\"ר רמי בלבנובסקי\nמספר רישום מוסד: 557SX\nמרפאות שיניים של תאגידים\nתל אביב - יפו\nGGA - גליל ג'נטיקס אנליסיס בע\"מ\nמספר רישום מוסד: 41773\nמעבדות/מכונים\nאשדוד\nHIV\nמספר רישום מוסד: 4114M\nמעבדות/מכונים\nחולון\nIVF\nמספר רישום מוסד: 4112Y\nמעבדות/מכונים\nרמת גן\nIVF\nמספר רישום מוסד: 4130M\nמעבדות/מכונים\nעפולה\nI",
-      "input_placeholders": [
-        "בחר מאגר",
-        "מוסדות",
-        "בחר סוג מוסד",
-        "הזן שם מוסד",
-        "הזן מספר רישום מוסד",
-        "בחר מחלקה",
-        "בחר ישוב",
-        "בחר בעלות",
-        "מיין לפי"
-      ],
-      "buttons": [
-        "חזור למאגרי מידע",
-        "מאגרי מידע של משרד הבריאות",
-        "חיפוש",
-        "הורד רשימה זו",
-        "למידע נוסף",
-        "סינון",
-        "1",
-        "2",
-        "3",
-        "4",
-        "..."
-      ],
       "after_medili_enter_text_length": 4168,
-      "after_medili_excerpt": "חזור למאגרי מידע\nמאגרי מידע של משרד הבריאות\nחיפוש\nסינון לפי:\nנקה סינון\nסוג מוסד\nשם מוסד\nמספר רישום מוסד\nמחלקה\nמחוז\nישוב\nישוב\nבעלות\nחיפוש מוסדות\nהשוואת מוסדות גריאטריים\n מוסדות\nהורד רשימה זו\nנמצאו 2,176 תוצאות\nמעודכן לתאריך: 26/12/2026\nרישוי מוסדות רפואיים מתבצע באגף לרישוי מוסדות ומכשירים רפואיים מיוחדים במשרד הבריאות. בהתאם לפקודת העם 1940 והתקנות הנובעות מהחוק, חלה חובת רישוי של מוסדות ומכשירים רפואיים.\nשם\nסוג מוסד\nישוב\nAmerican Medical Laboratories\nמספר רישום מוסד: 41770\nמעבדות/מכונים\nהרצליה\nCHOICE\nמספר רישום מוסד: 37623\nמוסדות לטיפול במשתמשים בסמים\nבני ברק\nDiamond clinic\nמספר רישום מוסד: 55717Z\nמרפאות שיניים של תאגידים\nראשון לציון\nDMC המרכז לטיפולי שיניים בע\"מ\nמספר רישום מוסד: 557RB\nמרפאות שיניים של תאגידים\nעכו\nDR.SPORT\nמספר רישום מוסד: 577F8\nתחנות לרפואת ספורט\nכפר קרע\nEDS CLINIC המרפאה ד\"ר רמי בלבנובסקי\nמספר רישום מוסד: 557SX\nמרפאות שיניים של תאגידים\nתל אביב - יפו\nGGA - גליל ג'נטיקס אנליסיס בע\"מ\nמספר רישום מוסד: 41773\nמעבדות/מכונים\nאשדוד\nHIV\nמספר רישום מוסד: 4114M\nמעבדות/מכונים\nחולון\nIVF\nמספר רישום מוסד: 4112Y\nמעבדות/מכונים\nרמת גן\nIVF\nמספר רישום מוסד: 4130M\nמעבדות/מכונים\nעפולה\nIVF\nמספר רישום מוסד: 4132A\nמעבדות/מכונים\nרחובות\nIVF\nמספר רישום מוסד: 41755\nמעבדות/מכונים\nראשון לציון\nIVF\nמספר רישום מוסד: 41793\nמעבדות/מכונים\nתל אביב - יפו\nIVF - היחידה לפריה חוץ גופית\nמספר רישום מוסד: 4130X\nמעבדות/מכונים\nכפר סבא\nIVF - מעבדה להפריה חוץ גופית\nמספר רישום מוסד: 4121C\nמעבדות/מכונים\nתל אביב - יפו\nMENTOR\nמספר רישום מוסד: 15645\nמוסדות לטיפול במשתמשים בסמים\nרעננה\nM דנטל קליניק\nמספר רישום מ",
+      "after_medili_excerpt": "חזור למאגרי מידע\nמאגרי מידע של משרד הבריאות\nחיפוש\nסינון לפי:\nנקה סינון\nסוג מוסד\nשם מוסד\nמספר רישום מוסד\nמחלקה\nמחוז\nישוב\nישוב\nבעלות\nחיפוש מוסדות\nהשוואת מוסדות גריאטריים\n מוסדות\nהורד רשימה זו\nנמצאו 2,177 תוצאות\nמעודכן לתאריך: 27/12/2026\nרישוי מוסדות רפואיים מתבצע באגף לרישוי מוסדות ומכשירים רפואיים מיוחדים במשרד הבריאות. בהתאם לפקודת העם 1940 והתקנות הנובעות מהחוק, חלה חובת רישוי של מוסדות ומכשירים רפואיים.\nשם\nסוג מוסד\nישוב\nAmerican Medical Laboratories\nמספר רישום מוסד: 41770\nמעבדות/מכונים\nהרצליה\nCHOICE\nמספר רישום מוסד: 37623\nמוסדות לטיפול במשתמשים בסמים\nבני ברק\nDiamond clinic\nמספר רישום מוסד: 55717Z\nמרפאות שיניים של תאגידים\nראשון לציון\nDMC המרכז לטיפולי שיניים בע\"מ\nמספר רישום מוסד: 557RB\nמרפאות שיניים של תאגידים\nעכו\nDR.SPORT\nמספר רישום מוסד: 577F8\nתחנות לרפואת ספורט\nכפר קרע\nEDS CLINIC המרפאה ד\"ר רמי בלבנובסקי\nמספר רישום מוסד: 557SX\nמרפאות שיניים של תאגידים\nתל אביב - יפו\nGGA - גליל ג'נטיקס אנליסיס בע\"מ\nמספר רישום מוסד: 41773\nמעבדות/מכונים\nאשדוד\nHIV\nמספר רישום מוסד: 4114M\nמעבדות/מכונים\nחולון\nIVF\nמספר רישום מוסד: 4112Y\nמעבדות/מכונים\nרמת גן\nIVF\nמספר רישום מוסד: 4130M\nמעבדות/מכונים\nעפולה\nIVF\nמספר רישום מוסד: 4132A\nמעבדות/מכונים\nרחובות\nIVF\nמספר רישום מוסד: 41755\nמעבדות/מכונים\nראשון לציון\nIVF\nמספר רישום מוסד: 41793\nמעבדות/מכונים\nתל אביב - יפו\nIVF - היחידה לפריה חוץ גופית\nמספר רישום מוסד: 4130X\nמעבדות/מכונים\nכפר סבא\nIVF - מעבדה להפריה חוץ גופית\nמספר רישום מוסד: 4121C\nמעבדות/מכונים\nתל אביב - יפו\nMENTOR\nמספר רישום מוסד: 15645\nמוסדות לטיפול במשתמשים בסמים\nרעננה\nM דנטל קליניק\nמספר רישום מ",
       "medili_visible": false,
       "api_requests": [
         {
@@ -303,7 +298,7 @@
         },
         {
           "status": 200,
-          "url": "https://registries.health.gov.il/api/Institutions/GetInstituteTypes",
+          "url": "https://registries.health.gov.il/api/Institutions/GetOwnerships",
           "type": "application/json; charset=utf-8"
         },
         {
@@ -313,7 +308,7 @@
         },
         {
           "status": 200,
-          "url": "https://registries.health.gov.il/api/Institutions/GetOwnerships",
+          "url": "https://registries.health.gov.il/api/Institutions/GetCities",
           "type": "application/json; charset=utf-8"
         },
         {
@@ -323,12 +318,12 @@
         },
         {
           "status": 200,
-          "url": "https://registries.health.gov.il/api/Institutions/GetInstitutesNamesAndCodes",
+          "url": "https://registries.health.gov.il/api/Institutions/GetInstituteTypes",
           "type": "application/json; charset=utf-8"
         },
         {
           "status": 200,
-          "url": "https://registries.health.gov.il/api/Institutions/GetCities",
+          "url": "https://registries.health.gov.il/api/Institutions/GetInstitutesNamesAndCodes",
           "type": "application/json; charset=utf-8"
         },
         {
@@ -365,7 +360,7 @@
           "type": "application/json; charset=utf-8"
         },
         {
-          "status": 500,
+          "status": 401,
           "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/browsingdatawebapi/v1/trends.json",
           "type": "application/json"
         },
@@ -383,58 +378,7 @@
     },
     "gov_2025_page": {
       "url": "https://www.gov.il/he/pages/licensed-inpatient-hospital-beds-dec-2025",
-      "browser_document_status": 200,
-      "page_url": "https://www.gov.il/he/pages/licensed-inpatient-hospital-beds-dec-2025",
-      "body_text_length": 4445,
-      "body_excerpt": "דלג לתוכן האתר\nשירותים\nמשרדים וגופי ממשל\nמידע\nקבלת קהל\nעברית\n1299\nלאזור האישי\nמשרד הבריאות\nשירותים ומידע\nיחידות המשרד\nקבלת קהל בלשכות בריאות\nחדש באתר\nחוזרים ונהלים\nפרסומים\nקישורים נוספים\nאגף מידע\nמיטות אשפוז ועמדות ברישוי, דצמבר 2025\nדוח זה מספק נתונים מקיפים על מיטות אשפוז ועמדות ברישוי בישראל נכון לסוף 2025. הוא מפרט מגמות לאורך השנים, מציג חלוקה גאוגרפית, ומשווה את המערכת המקומית למדינות ה-OECD.\nסוג: דוחותיחידות: אגף מידעתאריך פרסום: 22.07.2026\nשתפו:\n\nהפרסום מציג תמונת מצב מעודכנת לסוף שנת 2025 על מספר מיטות האשפוז, עמדות לרפואה דחופה, דיאליזה, לידה ופגיות במוסדות הרפואה בישראל. מתוך הממצאים עולה כי שיעור המיטות הקורטיביות בישראל (2.1 ל-1,000 תושבים) נמוך בהשוואה לממוצע ה-OECD העומד על 3.5. בסוף שנת 2025 היו בישראל 17,623 מיטות לאשפוז כללי.\n\nהמידע מבוסס על תעודות הרישוי שהאגף לרישוי מוסדות רפואה במשרד הבריאות מנפיק למוסדות הרפואה בישראל. \n\nהפרסום כולל מגמות בעשור האחרון של מספר ושיעור המיטות בסוף כל שנה לפי סוג האשפוז, וכן מידע לפי מוסד ומחלקה לסוף 2025. בנוסף, מוצג מספר בתי החולים, מספר מוסדות הסיעוד ומספר מיטות האשפוז לפי סיווג והגדרות ה-OECD והשוואה למדינות ה-OECD.\n\nעיקרי הממצא",
-      "input_placeholders": [
-        "חיפוש שירות או מידע",
-        "חיפוש באתר משרד הבריאות"
-      ],
-      "buttons": [
-        "שירותים",
-        "מידע",
-        "עברית",
-        "קישורים נוספים",
-        "עוזר ה-AI הממשלתי"
-      ],
-      "api_requests": [
-        {
-          "status": 200,
-          "url": "https://www.gov.il/ContentpageWebApi/client-config.js",
-          "type": "application/javascript"
-        },
-        {
-          "status": 200,
-          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetChatConfig",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
-          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetServices",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
-          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/contentpage/v1/api/content-pages/licensed-inpatient-hospital-beds-dec-2025",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
-          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/browsingdatawebapi/v1/trends.json",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
-          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetSharePageList",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
-          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetHeaderMoreData",
-          "type": "application/json; charset=utf-8"
-        }
-      ]
+      "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.gov.il/he/pages/licensed-inpatient-hospital-beds-dec-2025\", waiting until \"domcontentloaded\"\n"
     },
     "northern_competitive_procedure_page": {
       "url": "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district",
@@ -512,22 +456,22 @@
         },
         {
           "status": 200,
-          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetServices",
-          "type": "application/json; charset=utf-8"
-        },
-        {
-          "status": 200,
           "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetChatConfig",
           "type": "application/json; charset=utf-8"
         },
         {
           "status": 200,
-          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/browsingdatawebapi/v1/trends.json",
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/corecloud/v1/api/GetServices",
           "type": "application/json; charset=utf-8"
         },
         {
           "status": 200,
           "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/contentpage/v1/api/content-pages/competitive-procedure-surgical-positions-northern-district",
+          "type": "application/json; charset=utf-8"
+        },
+        {
+          "status": 200,
+          "url": "https://openapi-gc.digital.gov.il/pub/cio/govil/rest/browsingdatawebapi/v1/trends.json",
           "type": "application/json; charset=utf-8"
         },
         {

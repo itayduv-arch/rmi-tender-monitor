@@ -1,11 +1,16 @@
 {
-  "checked_at_utc": "2026-12-26T19:45:48.901425+00:00",
+  "checked_at_utc": "2026-12-27T20:03:31.350278+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "חובת דיווח על תרומות בתחום הבריאות תשפ\"ז- 2026",
+      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/donations-report-2026",
+      "verified_original_document": false
+    },
     {
       "title": "דוח ניטור מחוללי תחלואה נשימתית לשבוע 50 שהסתיים בתאריך 19.12.2026",
       "official_url": "https://www.gov.il/he/departments/publications/reports/flu-19122026",
@@ -59,11 +64,6 @@
     {
       "title": "לקבלת שירותי רופא יועץ בתחום התפתחות הילד",
       "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/m102-2026",
-      "verified_original_document": false
-    },
-    {
-      "title": "לרכש אוהלי שדה לחירום עבור משרד הבריאות",
-      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/m107-2026",
       "verified_original_document": false
     }
   ],
