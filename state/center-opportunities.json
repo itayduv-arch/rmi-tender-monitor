@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-29T00:38:34.234615+00:00",
+  "checked_at_utc": "2026-12-29T22:15:13.740703+00:00",
   "source_host": "apps.land.gov.il",
   "status": "ok",
   "tenders": {
@@ -1202,7 +1202,16 @@
             "FileType": "application/pdf"
           },
           {
-            "RowID": 141195,
+            "RowID": 144387,
+            "DocName": "פרסום סדר קדימות.pdf",
+            "Teur": "פרסום סדר קדימות",
+            "UpdateDate": "2026-12-29T00:00:00+02:00",
+            "PirsumType": 3,
+            "MahutMismachID": 0,
+            "FileType": "application/pdf"
+          },
+          {
+            "RowID": 144388,
             "DocName": "פסילה ושינוי סיווג.pdf",
             "Teur": "פסילה ושינוי סיווג",
             "UpdateDate": "2026-12-14T00:00:00+02:00",
@@ -1211,7 +1220,7 @@
             "FileType": "application/pdf"
           },
           {
-            "RowID": 141196,
+            "RowID": 144389,
             "DocName": "פרסום עדכון.pdf",
             "Teur": "פרסום עדכון",
             "UpdateDate": "2026-11-16T00:00:00+02:00",
@@ -1220,7 +1229,7 @@
             "FileType": "application/pdf"
           },
           {
-            "RowID": 141197,
+            "RowID": 144390,
             "DocName": "פרסום דחיית מועדים.pdf",
             "Teur": "פרסום דחיית מועדים",
             "UpdateDate": "2026-07-26T00:00:00+03:00",
@@ -1229,7 +1238,7 @@
             "FileType": "application/pdf"
           },
           {
-            "RowID": 141198,
+            "RowID": 144391,
             "DocName": "פרסום ראשון.pdf",
             "Teur": "פרסום ראשון",
             "UpdateDate": "2026-04-30T00:00:00+03:00",
@@ -1238,15 +1247,15 @@
             "FileType": "application/pdf"
           }
         ],
-        "document_count": 6,
+        "document_count": 7,
         "MichrazFullDocument": {
           "MichrazID": 20260099,
-          "Size": 595937,
+          "Size": 734523,
           "FileType": "application/pdf",
           "RowID": -1,
           "Teur": "מסמך הפרסום המלא",
           "DocName": "מסמך הפרסום המלא.pdf",
-          "UpdateDate": "2026-12-14T14:51:54.733+02:00",
+          "UpdateDate": "2026-12-29T11:25:02.963+02:00",
           "Url": null,
           "MahutMismachID": 0,
           "PirsumType": 2
