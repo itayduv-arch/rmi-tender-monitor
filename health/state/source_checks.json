@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-29T00:19:05.030489+00:00",
+  "checked_at_utc": "2026-12-29T21:56:34.571788+00:00",
   "classification": "access-and-evidence-diagnostics-not-current-licence-proof",
   "direct_official_documents": {
     "projects_procedure_2025": {
@@ -225,7 +225,7 @@
   },
   "mr_portal": {
     "listing_http_status": 200,
-    "listing_title": "תוצאות חיפוש | נמצאו 22523 תוצאות עבור ערך במכרזים",
+    "listing_title": "תוצאות חיפוש | נמצאו 22531 תוצאות עבור ערך במכרזים",
     "searches": [
       {
         "term": "כירורגיה בינונית",
@@ -608,6 +608,10 @@
             "url": "https://mr.gov.il/ilgstorefront/he/p/617634"
           },
           {
+            "text": "מימון חלקי, תכנון, הקמה ותחזוקה של פרויקט מצפה הלאום בירושלים",
+            "url": "https://mr.gov.il/ilgstorefront/he/p/4000625161"
+          },
+          {
             "text": "הכנה תכנית אדריכלית, פיקוח עליון עד קבלת אישור איכלוס לתוספת של אגף כיתות לבית ספר שבכפר הנוער כדורי",
             "url": "https://mr.gov.il/ilgstorefront/he/p/4000624164"
           },
@@ -622,10 +626,6 @@
           {
             "text": "מכרז אתגר - פלטפורמה דיגיטלית מבוססת בינה מלאכותית להקמה, הסדרה ופיתוח של עסקים קטנים",
             "url": "https://mr.gov.il/ilgstorefront/he/p/4000624828"
-          },
-          {
-            "text": "מימון חלקי, תכנון, הקמה ותחזוקה של פרויקט מצפה הלאום בירושלים",
-            "url": "https://mr.gov.il/ilgstorefront/he/p/4000625161"
           },
           {
             "text": "אישור יציאה למכרז ממוכן מהיר עבור אספקת חלב למשרד רה\"מ",
@@ -704,7 +704,7 @@
     "Historical inspections do not confirm current general-anaesthesia activity or authorisation."
   ],
   "registry_api_complete": true,
-  "registry_snapshot_at_utc": "2026-12-29T00:18:57.828022+00:00",
+  "registry_snapshot_at_utc": "2026-12-29T21:56:27.068055+00:00",
   "report2025_available": true,
   "registry_snapshot_recent_48h": true
 }
