@@ -1,11 +1,26 @@
 {
-  "checked_at_utc": "2026-12-27T20:03:31.350278+00:00",
+  "checked_at_utc": "2026-12-29T00:20:31.896742+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "סטודנט/ית (לאגף אפידמיולוגיה)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/job------81137087",
+      "verified_original_document": false
+    },
+    {
+      "title": "למשרד הבריאות דרוש/ה רכז/ת לשכה א' (בריאות הנפש) - מ\"מ עד שנה",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/job------80017428",
+      "verified_original_document": false
+    },
+    {
+      "title": "למשרד הבריאות דרושים כלכלן/ית/כלכלן/ית בכיר/ה - תכנון תקצוב ותמחור (מח\"ר 41-36) למשרה זמנית מילוי מקום עד שנה",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/job---80016472",
+      "verified_original_document": false
+    },
     {
       "title": "חובת דיווח על תרומות בתחום הבריאות תשפ\"ז- 2026",
       "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/donations-report-2026",
@@ -49,21 +64,6 @@
     {
       "title": "דוח ניטור מחוללי תחלואה נשימתית לשבוע 49 שהסתיים בתאריך 12.12.2026",
       "official_url": "https://www.gov.il/he/departments/publications/reports/flu-12122026",
-      "verified_original_document": false
-    },
-    {
-      "title": "קול קורא למחקרים מהמחקר למיזם: יזמות ברפואה מותאמת אישית",
-      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/cfb-16122026",
-      "verified_original_document": false
-    },
-    {
-      "title": "למתן שירותי ייעוץ בתחום תקשורת תומכת וחלופית",
-      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/m85-2026",
-      "verified_original_document": false
-    },
-    {
-      "title": "לקבלת שירותי רופא יועץ בתחום התפתחות הילד",
-      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/m102-2026",
       "verified_original_document": false
     }
   ],
