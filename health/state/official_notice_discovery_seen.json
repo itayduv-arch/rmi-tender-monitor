@@ -1,10 +1,12 @@
 {
-  "last_checked_at_utc": "2026-12-29T21:54:54.570259+00:00",
+  "last_checked_at_utc": "2026-12-30T21:38:56.546323+00:00",
   "seen_urls": [
+    "https://www.gov.il/BlobFolder/office/ministry_of_health/he/ministry_of_health.png",
     "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_cfb-072006-a.xlsx",
     "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_cfb-072006-b.xlsx",
     "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_competitive-procedure-surgical-positions-northern-district-%20faq.pdf",
     "https://www.gov.il/BlobFolder/publicsharing/competitive-procedure-surgical-positions-northern-district/he/files_invitation-to-tender_competitive-procedure-surgical-positions-northern-district.pdf",
+    "https://www.gov.il/OfficeLogo/menora.png",
     "https://www.gov.il/ar/departments/ministry_of_health",
     "https://www.gov.il/en/departments/ministry_of_health",
     "https://www.gov.il/es",
@@ -34,6 +36,7 @@
     "https://www.gov.il/he/government-service-branches/?officeId=104cb0f4-d65a-4692-b590-94af928c19c0&limit=10",
     "https://www.gov.il/he/pages/competitive-procedure-surgical-positions-northern-district",
     "https://www.gov.il/he/pages/gov_terms_of_use",
+    "https://www.gov.il/he/pages/gov_terms_of_use?utm_source=go.gov.il&utm_medium=referral",
     "https://www.gov.il/he/performance",
     "https://www.gov.il/he/services",
     "https://www.gov.il/he/sitemap",
@@ -45,7 +48,7 @@
     "39a820f71baa0f84f7731aaccfe9dc56ca16b5a330b79f0a12e332f3f86b0d4e",
     "77839f978d7a256507edc3b4392ade6d6e38303ff26bae63461fc84ea0a9829e"
   ],
-  "reader_sha256": "56386c47ec71b885ad1e1a5aeb129fc2bc737694a6e1f22dcd7afb069528ac96",
+  "reader_sha256": "35854a209c9e3cd652dee9c43aecbc2482e70c127bb653923c14a778e8983725",
   "secondary_conflicting_dates_seen": [
     "2027-01-16"
   ]
