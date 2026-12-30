@@ -1,11 +1,21 @@
 {
-  "checked_at_utc": "2026-12-29T21:58:10.317195+00:00",
+  "checked_at_utc": "2026-12-30T21:42:06.136315+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "למרכז הלאומי לרפואה משפטית דרוש/ה סטודנט/ית (שנא-תואר שני)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/81064883-jobs",
+      "verified_original_document": false
+    },
+    {
+      "title": "קול קורא להערות הציבור: טיוטת נוהל אישור ושימוש בכיסאות גלגלים ממונעים להנעה על ידי מלווה",
+      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/rehab-666500726",
+      "verified_original_document": false
+    },
     {
       "title": "סטודנט/ית (לאגף אפידמיולוגיה)",
       "official_url": "https://www.gov.il/he/departments/publications/drushim/job------81137087",
@@ -24,6 +34,11 @@
     {
       "title": "חובת דיווח על תרומות בתחום הבריאות תשפ\"ז- 2026",
       "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/donations-report-2026",
+      "verified_original_document": false
+    },
+    {
+      "title": "דוח ניטור מחוללי תחלואה נשימתית לשבוע 51 שהסתיים בתאריך 26.12.2026",
+      "official_url": "https://www.gov.il/he/departments/publications/reports/flu-26122026",
       "verified_original_document": false
     },
     {
@@ -49,21 +64,6 @@
     {
       "title": "וובינר עוסקים במזון חומרים הבאים במגע עם מזון (FCM) לאור אימוץ הדין האירופי",
       "official_url": "https://www.gov.il/he/departments/publications/reports/fbo-packaging-fcm-acc",
-      "verified_original_document": false
-    },
-    {
-      "title": "סטודנט/ית (בריאות הסביבה)- מחוז צפון",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs-811370755",
-      "verified_original_document": false
-    },
-    {
-      "title": "דרוש/ה אזרח/ית ותיק/ה למעבדות בריה\"צ ת\"א",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs---81111491-",
-      "verified_original_document": false
-    },
-    {
-      "title": "דוח ניטור מחוללי תחלואה נשימתית לשבוע 49 שהסתיים בתאריך 12.12.2026",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/flu-12122026",
       "verified_original_document": false
     }
   ],
