@@ -1,11 +1,36 @@
 {
-  "checked_at_utc": "2026-12-30T21:42:06.136315+00:00",
+  "checked_at_utc": "2026-12-31T21:34:07.759517+00:00",
   "source_kind": "third-party public mirror of official Ministry of Health RSS; discovery only",
   "mirror": "https://feeder.co/discover/ff5b8f88c5/gov-il-he-departments-publications",
   "original_official_feed": "https://www.gov.il/he/api/PublicationApi/rss/104cb0f4-d65a-4692-b590-94af928c19c0",
   "live_official_feed_access": false,
   "coverage_complete": false,
   "items": [
+    {
+      "title": "מכרז פנימי למשרת אחראי/ת תחנה א' יהלום מעלה אדומים, בלשכת הבריאות ירושלים (אחיות ב12-ב13)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs--80023758",
+      "verified_original_document": false
+    },
+    {
+      "title": "תחלואת מעיים זיהומית, לשבוע שמסתיים ב-26/12/2026",
+      "official_url": "https://www.gov.il/he/departments/publications/reports/maiim-26122026",
+      "verified_original_document": false
+    },
+    {
+      "title": "מנהל/ת תחום (מעקב ומידע)- מ\"מ עד שנה",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs--80016296",
+      "verified_original_document": false
+    },
+    {
+      "title": "למעבדות לבריה\"צ ת\"א דרוש/ה סטודנט/ית (שנא-תואר שני)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/job--81100073",
+      "verified_original_document": false
+    },
+    {
+      "title": "למעבדות לבריה\"צ ת\"א דרוש/ה סטודנט/ית (שנא-תואר שני)",
+      "official_url": "https://www.gov.il/he/departments/publications/drushim/job---81100073",
+      "verified_original_document": false
+    },
     {
       "title": "למרכז הלאומי לרפואה משפטית דרוש/ה סטודנט/ית (שנא-תואר שני)",
       "official_url": "https://www.gov.il/he/departments/publications/drushim/81064883-jobs",
@@ -39,31 +64,6 @@
     {
       "title": "דוח ניטור מחוללי תחלואה נשימתית לשבוע 51 שהסתיים בתאריך 26.12.2026",
       "official_url": "https://www.gov.il/he/departments/publications/reports/flu-26122026",
-      "verified_original_document": false
-    },
-    {
-      "title": "דוח ניטור מחוללי תחלואה נשימתית לשבוע 50 שהסתיים בתאריך 19.12.2026",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/flu-19122026",
-      "verified_original_document": false
-    },
-    {
-      "title": "יום עיון רגולטורי של המכון לביקורת ותקינה נובמבר 2026",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/iscp-30112026",
-      "verified_original_document": false
-    },
-    {
-      "title": "סטודנט/ית (אמ\"ר)",
-      "official_url": "https://www.gov.il/he/departments/publications/drushim/jobs----81028953",
-      "verified_original_document": false
-    },
-    {
-      "title": "קול קורא למימון מפגשי נטוורקינג ואירועים מדעיים בתחום המחלות הנדירות – רשת ERDERA",
-      "official_url": "https://www.gov.il/he/departments/publications/Call_for_bids/cfb-22122026",
-      "verified_original_document": false
-    },
-    {
-      "title": "וובינר עוסקים במזון חומרים הבאים במגע עם מזון (FCM) לאור אימוץ הדין האירופי",
-      "official_url": "https://www.gov.il/he/departments/publications/reports/fbo-packaging-fcm-acc",
       "verified_original_document": false
     }
   ],
