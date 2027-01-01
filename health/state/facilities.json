@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T21:32:24.631750+00:00",
+  "checked_at_utc": "2027-01-01T21:50:20.297187+00:00",
   "source": "official Ministry of Health registries API and official 2025 report",
   "api_url": "https://registries.health.gov.il/api/Institutions/GetInstitutions",
   "report_url": "https://www.gov.il/BlobFolder/reports/licensed-inpatient-hospital-beds-dec-2025/he/files_publications_units_info_beds2025_dec2025.pdf",
@@ -35,8 +35,8 @@
       "cityName": "נתניה",
       "districtName": "מרכז",
       "fullAddress": "גבורי ישראל 7, נתניה ",
-      "startDate": "2026-11-01T00:00:00",
-      "endDate": "2027-01-01T00:00:00",
+      "startDate": "2027-01-01T00:00:00",
+      "endDate": "2027-02-01T00:00:00",
       "status": "בתוקף",
       "ownershipName": "פרטי"
     },
@@ -83,8 +83,8 @@
       "cityName": "תל אביב - יפו",
       "districtName": "תל-אביב",
       "fullAddress": "אינשטיין 40, קניון רמת אביב, תל אביב - יפו ",
-      "startDate": "2026-12-01T00:00:00",
-      "endDate": "2027-01-01T00:00:00",
+      "startDate": "2027-01-01T00:00:00",
+      "endDate": "2027-03-01T00:00:00",
       "status": "בתוקף",
       "ownershipName": "פרטי"
     },
