@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T21:50:26.898233+00:00",
+  "checked_at_utc": "2027-01-02T20:16:57.310648+00:00",
   "classification": "access-and-evidence-diagnostics-not-current-licence-proof",
   "direct_official_documents": {
     "projects_procedure_2025": {
@@ -704,7 +704,7 @@
     "Historical inspections do not confirm current general-anaesthesia activity or authorisation."
   ],
   "registry_api_complete": true,
-  "registry_snapshot_at_utc": "2027-01-01T21:50:20.297187+00:00",
+  "registry_snapshot_at_utc": "2027-01-02T20:16:50.928859+00:00",
   "report2025_available": true,
   "registry_snapshot_recent_48h": true
 }
